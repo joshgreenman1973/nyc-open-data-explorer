@@ -3,8 +3,29 @@
 <title>NYC Open Data — catalog changes</title>
 <link>https://joshgreenman1973.github.io/nyc-open-data-explorer/changes.html</link>
 <description>Datasets the City added, removed, renamed or re-described, detected by diffing daily snapshots of the catalog.</description>
-<lastBuildDate>Sun, 29 Nov 2026 17:45:57 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 22:28:58 +0000</lastBuildDate>
 <language>en-us</language>
+<item>
+<title>Renamed: Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations</title>
+<link>https://data.cityofnewyork.us/d/i595-2byq</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/i595-2byq#renamed-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Was: Radiation Producing Equipment. Now: Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations.</description>
+</item>
+<item>
+<title>Description changed: Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations</title>
+<link>https://data.cityofnewyork.us/d/i595-2byq</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/i595-2byq#description_changed-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Before: This dataset consists of registrations for radiation producing equipment. The owner or operator of any radiation installation or of any radiation equipment in operabl... — After: This dataset contains the ID number, authorization category, registrant or licensee name, permit status, renewal term, business address and location information, expi...</description>
+</item>
+<item>
+<title>Columns changed: Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations</title>
+<link>https://data.cityofnewyork.us/d/i595-2byq</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/i595-2byq#columns_changed-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Columns added: Address_Number, Apartment_Number, Authorization_Category, Borough, Expiration_Date, ID_Number, Name, Original_Issue_Date, Permit_Status, Renewal_Term, Street_Name, Zipcode. Removed: ADDRESS, BOROUGH, Facility Type, NAME, ORIGID, ZIPCODE.</description>
+</item>
 <item>
 <title>New dataset: Natural Areas Management Activity</title>
 <link>https://data.cityofnewyork.us/d/dxg2-q42e</link>
@@ -681,27 +702,6 @@
 <title>New dataset: EZ Pass Readers 2022</title>
 <link>https://data.cityofnewyork.us/d/2dzd-mqxq</link>
 <guid isPermaLink="false">https://data.cityofnewyork.us/d/2dzd-mqxq#added-2026-10-29</guid>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-<description>E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets.</description>
-</item>
-<item>
-<title>New dataset: DOB NOW: Safety - Parking Structure Compliance Filings</title>
-<link>https://data.cityofnewyork.us/d/9ycp-w8r6</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/9ycp-w8r6#added-2026-10-29</guid>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-<description>This data set includes parking structure compliance report filings through the New York City Department of Buildings' DOB NOW: Safety - Parking Structures module.</description>
-</item>
-<item>
-<title>New dataset: EZ Pass Readers 2025</title>
-<link>https://data.cityofnewyork.us/d/5dxh-vk2s</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/5dxh-vk2s#added-2026-10-29</guid>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-<description>E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets.</description>
-</item>
-<item>
-<title>New dataset: EZ Pass Readers 2024</title>
-<link>https://data.cityofnewyork.us/d/7ank-n7rd</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/7ank-n7rd#added-2026-10-29</guid>
 <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
 <description>E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets.</description>
 </item>

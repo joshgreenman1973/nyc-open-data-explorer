@@ -1,35 +1,95 @@
 {
   "title": "NYC Open Data — Health (recently updated)",
-  "generated": "2026-11-29T17:45:57+00:00",
+  "generated": "2026-11-30T22:28:58+00:00",
   "items": [
+    {
+      "id": "rc75-m7u3",
+      "name": "COVID-19 Daily Counts of Cases, Hospitalizations, and Deaths",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-11-30T20:39:38.000Z",
+      "created": "2020-04-30T17:15:03.000Z",
+      "views": 157219,
+      "url": "https://data.cityofnewyork.us/d/rc75-m7u3"
+    },
     {
       "id": "gjm4-k24g",
       "name": "Self-Reported Drinking Water Tank Inspection Results",
       "category": "Health",
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-29T17:23:51.000Z",
+      "updated": "2026-11-30T17:28:43.000Z",
       "created": "2018-05-02T05:33:07.000Z",
-      "views": 16325,
+      "views": 16566,
       "url": "https://data.cityofnewyork.us/d/gjm4-k24g"
+    },
+    {
+      "id": "i595-2byq",
+      "name": "Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-11-30T16:31:17.000Z",
+      "created": "2020-01-17T16:36:13.000Z",
+      "views": 5016,
+      "url": "https://data.cityofnewyork.us/d/i595-2byq"
+    },
+    {
+      "id": "2ync-kihj",
+      "name": "NYC Automated External Defibrillator (AED) Map",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-11-30T16:01:38.000Z",
+      "created": "2024-08-16T19:36:19.000Z",
+      "views": 3342,
+      "url": "https://data.cityofnewyork.us/d/2ync-kihj"
+    },
+    {
+      "id": "2er2-jqsx",
+      "name": "New York City Automated External Defibrillator (AED) Inventory",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-11-30T16:01:38.000Z",
+      "created": "2024-08-15T19:15:01.000Z",
+      "views": 2635,
+      "url": "https://data.cityofnewyork.us/d/2er2-jqsx"
+    },
+    {
+      "id": "y4fw-iqfr",
+      "name": "NYC Cooling Tower Registrations",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-11-30T15:01:41.000Z",
+      "created": "2018-01-24T20:59:47.000Z",
+      "views": 34548,
+      "url": "https://data.cityofnewyork.us/d/y4fw-iqfr"
     },
     {
       "id": "9jgj-bmct",
       "name": "DOHMH Indoor Environmental Complaints",
       "category": "Health",
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-29T14:45:08.000Z",
+      "updated": "2026-11-30T14:58:12.000Z",
       "created": "2018-01-24T21:17:57.000Z",
-      "views": 27727,
+      "views": 27747,
       "url": "https://data.cityofnewyork.us/d/9jgj-bmct"
+    },
+    {
+      "id": "5ery-qagt",
+      "name": "DOHMH School Cafeteria Inspections (2020-Present)",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-11-30T11:19:22.000Z",
+      "created": "2023-03-24T21:01:27.000Z",
+      "views": 13150,
+      "url": "https://data.cityofnewyork.us/d/5ery-qagt"
     },
     {
       "id": "p937-wjvj",
       "name": "Rodent Inspection",
       "category": "Health",
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-29T11:52:27.000Z",
+      "updated": "2026-11-30T10:22:29.000Z",
       "created": "2015-11-23T16:34:42.000Z",
-      "views": 83416,
+      "views": 83482,
       "url": "https://data.cityofnewyork.us/d/p937-wjvj"
     },
     {
@@ -39,18 +99,8 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-29T00:00:27.000Z",
       "created": "2023-11-02T18:27:26.000Z",
-      "views": 8232,
+      "views": 8278,
       "url": "https://data.cityofnewyork.us/d/gy3q-4tzp"
-    },
-    {
-      "id": "rc75-m7u3",
-      "name": "COVID-19 Daily Counts of Cases, Hospitalizations, and Deaths",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-28T20:35:16.000Z",
-      "created": "2020-04-30T17:15:03.000Z",
-      "views": 157152,
-      "url": "https://data.cityofnewyork.us/d/rc75-m7u3"
     },
     {
       "id": "43nn-pn8j",
@@ -59,28 +109,8 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-27T23:09:49.000Z",
       "created": "2014-08-01T19:10:59.000Z",
-      "views": 489353,
+      "views": 498008,
       "url": "https://data.cityofnewyork.us/d/43nn-pn8j"
-    },
-    {
-      "id": "5ery-qagt",
-      "name": "DOHMH School Cafeteria Inspections (2020-Present)",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-27T11:02:57.000Z",
-      "created": "2023-03-24T21:01:27.000Z",
-      "views": 13117,
-      "url": "https://data.cityofnewyork.us/d/5ery-qagt"
-    },
-    {
-      "id": "y4fw-iqfr",
-      "name": "NYC Cooling Tower Registrations",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-26T15:01:05.000Z",
-      "created": "2018-01-24T20:59:47.000Z",
-      "views": 34525,
-      "url": "https://data.cityofnewyork.us/d/y4fw-iqfr"
     },
     {
       "id": "ud4g-9x9z",
@@ -89,7 +119,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-25T18:20:36.000Z",
       "created": "2018-08-17T14:29:39.000Z",
-      "views": 16960,
+      "views": 16996,
       "url": "https://data.cityofnewyork.us/d/ud4g-9x9z"
     },
     {
@@ -99,7 +129,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-24T15:24:48.000Z",
       "created": "2022-01-31T16:44:41.000Z",
-      "views": 74154,
+      "views": 74201,
       "url": "https://data.cityofnewyork.us/d/f7dc-2q9f"
     },
     {
@@ -109,7 +139,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-17T16:15:20.000Z",
       "created": "2022-11-01T20:45:11.000Z",
-      "views": 10514,
+      "views": 10528,
       "url": "https://data.cityofnewyork.us/d/f9wb-g8mb"
     },
     {
@@ -119,7 +149,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-04T15:36:22.000Z",
       "created": "2024-11-27T15:18:46.000Z",
-      "views": 2477,
+      "views": 2487,
       "url": "https://data.cityofnewyork.us/d/rytv-g5ui"
     },
     {
@@ -129,7 +159,7 @@
       "agency": "Department of City Planning (DCP)",
       "updated": "2026-11-02T20:07:13.000Z",
       "created": "2014-06-20T15:35:54.000Z",
-      "views": 4307,
+      "views": 4311,
       "url": "https://data.cityofnewyork.us/d/b55q-34ps"
     },
     {
@@ -139,7 +169,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-01T11:22:40.000Z",
       "created": "2020-05-15T18:01:19.000Z",
-      "views": 93246,
+      "views": 93295,
       "url": "https://data.cityofnewyork.us/d/uiay-nctu"
     },
     {
@@ -149,7 +179,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-01T11:22:40.000Z",
       "created": "2023-10-17T19:18:56.000Z",
-      "views": 11610,
+      "views": 11619,
       "url": "https://data.cityofnewyork.us/d/6vys-sfk5"
     },
     {
@@ -159,7 +189,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-10-26T12:29:09.000Z",
       "created": "2018-06-11T21:10:11.000Z",
-      "views": 5933,
+      "views": 5937,
       "url": "https://data.cityofnewyork.us/d/gfej-by6h"
     },
     {
@@ -169,7 +199,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-10-05T14:16:17.000Z",
       "created": "2016-06-01T18:54:05.000Z",
-      "views": 12998,
+      "views": 13005,
       "url": "https://data.cityofnewyork.us/d/2xir-kwzz"
     },
     {
@@ -179,7 +209,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-08-21T16:43:49.000Z",
       "created": "2018-04-23T18:08:09.000Z",
-      "views": 47437,
+      "views": 47475,
       "url": "https://data.cityofnewyork.us/d/rsgh-akpg"
     },
     {
@@ -189,7 +219,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-07-15T19:45:58.000Z",
       "created": "2018-03-07T16:26:53.000Z",
-      "views": 19096,
+      "views": 19136,
       "url": "https://data.cityofnewyork.us/d/8vwk-6iz2"
     },
     {
@@ -199,7 +229,7 @@
       "agency": "Department of Mental Health and Hygeine",
       "updated": "2026-07-15T15:20:53.000Z",
       "created": "2017-09-19T15:38:50.000Z",
-      "views": 67251,
+      "views": 67370,
       "url": "https://data.cityofnewyork.us/d/nu7n-tubp"
     },
     {
@@ -209,7 +239,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-07-15T14:14:33.000Z",
       "created": "2022-04-22T22:06:15.000Z",
-      "views": 1690,
+      "views": 1691,
       "url": "https://data.cityofnewyork.us/d/gnyq-kf2y"
     },
     {
@@ -219,7 +249,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-07-15T14:12:47.000Z",
       "created": "2021-09-16T17:05:45.000Z",
-      "views": 8859,
+      "views": 8881,
       "url": "https://data.cityofnewyork.us/d/3kfa-rvez"
     },
     {
@@ -229,28 +259,8 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-07-15T14:10:35.000Z",
       "created": "2023-01-09T17:26:51.000Z",
-      "views": 2056,
+      "views": 2057,
       "url": "https://data.cityofnewyork.us/d/v8i9-yfpr"
-    },
-    {
-      "id": "2ync-kihj",
-      "name": "NYC Automated External Defibrillator (AED) Map",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-07-15T14:05:44.000Z",
-      "created": "2024-08-16T19:36:19.000Z",
-      "views": 3329,
-      "url": "https://data.cityofnewyork.us/d/2ync-kihj"
-    },
-    {
-      "id": "2er2-jqsx",
-      "name": "New York City Automated External Defibrillator (AED) Inventory",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-07-15T14:05:44.000Z",
-      "created": "2024-08-15T19:15:01.000Z",
-      "views": 2622,
-      "url": "https://data.cityofnewyork.us/d/2er2-jqsx"
     },
     {
       "id": "da9u-wz3r",
@@ -259,7 +269,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-06-22T17:02:06.000Z",
       "created": "2018-01-24T23:04:48.000Z",
-      "views": 19608,
+      "views": 19639,
       "url": "https://data.cityofnewyork.us/d/da9u-wz3r"
     },
     {
@@ -269,7 +279,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-06-08T19:24:44.000Z",
       "created": "2013-10-25T18:14:54.000Z",
-      "views": 119288,
+      "views": 119342,
       "url": "https://data.cityofnewyork.us/d/25th-nujf"
     },
     {
@@ -279,7 +289,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-05-20T18:36:34.000Z",
       "created": "2018-12-13T20:26:21.000Z",
-      "views": 9052,
+      "views": 9067,
       "url": "https://data.cityofnewyork.us/d/4kpn-sezh"
     },
     {
@@ -299,7 +309,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-04-28T19:23:01.000Z",
       "created": "2013-11-20T16:11:45.000Z",
-      "views": 5600,
+      "views": 5606,
       "url": "https://data.cityofnewyork.us/d/7btz-mnc8"
     },
     {
@@ -309,7 +319,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-03-27T16:33:26.000Z",
       "created": "2019-04-25T16:59:11.000Z",
-      "views": 6213,
+      "views": 6215,
       "url": "https://data.cityofnewyork.us/d/rqgf-94xs"
     },
     {
@@ -319,7 +329,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-03-13T16:26:11.000Z",
       "created": "2024-08-05T14:12:47.000Z",
-      "views": 871,
+      "views": 872,
       "url": "https://data.cityofnewyork.us/d/fkec-mjr6"
     },
     {
@@ -329,7 +339,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-03-10T14:56:09.000Z",
       "created": "2018-09-28T16:21:14.000Z",
-      "views": 4569,
+      "views": 4575,
       "url": "https://data.cityofnewyork.us/d/nk7g-qeep"
     },
     {
@@ -339,7 +349,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-03-02T20:21:27.000Z",
       "created": "2017-04-19T19:00:05.000Z",
-      "views": 17877,
+      "views": 17885,
       "url": "https://data.cityofnewyork.us/d/fcau-jc6k"
     },
     {
@@ -349,7 +359,7 @@
       "agency": "No agency listed",
       "updated": "2026-03-02T20:14:52.000Z",
       "created": "2017-04-19T18:56:50.000Z",
-      "views": 4693,
+      "views": 4698,
       "url": "https://data.cityofnewyork.us/d/wffy-3iyg"
     },
     {
@@ -359,7 +369,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-01-27T19:52:17.000Z",
       "created": "2013-11-20T16:01:36.000Z",
-      "views": 286866,
+      "views": 286931,
       "url": "https://data.cityofnewyork.us/d/jb7j-dtam"
     },
     {
@@ -369,7 +379,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-01-13T18:05:25.000Z",
       "created": "2018-01-24T17:11:35.000Z",
-      "views": 6372,
+      "views": 6377,
       "url": "https://data.cityofnewyork.us/d/wymh-dvmd"
     },
     {
@@ -379,7 +389,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2025-12-16T20:18:24.000Z",
       "created": "2020-07-07T20:33:19.000Z",
-      "views": 5088,
+      "views": 5102,
       "url": "https://data.cityofnewyork.us/d/9hxz-c2kj"
     },
     {
@@ -389,7 +399,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2025-09-04T14:03:14.000Z",
       "created": "2016-03-10T20:03:33.000Z",
-      "views": 6246,
+      "views": 6252,
       "url": "https://data.cityofnewyork.us/d/72ss-25qh"
     },
     {
@@ -399,7 +409,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2025-06-24T19:35:13.000Z",
       "created": "2018-05-21T14:59:52.000Z",
-      "views": 11696,
+      "views": 11710,
       "url": "https://data.cityofnewyork.us/d/fju2-rdad"
     },
     {
@@ -409,7 +419,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2025-02-27T15:59:37.000Z",
       "created": "2020-06-12T04:28:54.000Z",
-      "views": 2366,
+      "views": 2369,
       "url": "https://data.cityofnewyork.us/d/msid-end4"
     },
     {
@@ -429,7 +439,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-11-19T17:21:24.000Z",
       "created": "2018-05-10T15:39:58.000Z",
-      "views": 2875,
+      "views": 2882,
       "url": "https://data.cityofnewyork.us/d/ax85-bzte"
     },
     {
@@ -439,7 +449,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-11-12T15:18:55.000Z",
       "created": "2019-05-01T19:00:15.000Z",
-      "views": 1436,
+      "views": 1438,
       "url": "https://data.cityofnewyork.us/d/fydx-dgvr"
     },
     {
@@ -449,7 +459,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-10-07T21:27:29.000Z",
       "created": "2020-10-19T18:29:01.000Z",
-      "views": 15074,
+      "views": 15080,
       "url": "https://data.cityofnewyork.us/d/27x4-cbi6"
     },
     {
@@ -459,7 +469,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-09-19T14:16:07.000Z",
       "created": "2024-06-17T16:19:07.000Z",
-      "views": 16609,
+      "views": 16632,
       "url": "https://data.cityofnewyork.us/d/4mhf-duep"
     },
     {
@@ -469,7 +479,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-07-03T04:07:36.000Z",
       "created": "2021-04-27T15:06:50.000Z",
-      "views": 3042,
+      "views": 3043,
       "url": "https://data.cityofnewyork.us/d/vajk-p37e"
     },
     {
@@ -479,7 +489,7 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-07-01T04:14:15.000Z",
       "created": "2021-01-11T23:30:16.000Z",
-      "views": 2246,
+      "views": 2247,
       "url": "https://data.cityofnewyork.us/d/7umd-hdjb"
     },
     {
@@ -489,18 +499,8 @@
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2024-07-01T04:03:26.000Z",
       "created": "2021-01-11T23:43:24.000Z",
-      "views": 3636,
+      "views": 3637,
       "url": "https://data.cityofnewyork.us/d/x98t-3bbk"
-    },
-    {
-      "id": "csut-3wpr",
-      "name": "New York City Community Health Survey",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2024-05-21T16:49:23.000Z",
-      "created": "2018-05-09T20:37:39.000Z",
-      "views": 33993,
-      "url": "https://data.cityofnewyork.us/d/csut-3wpr"
     }
   ]
 }

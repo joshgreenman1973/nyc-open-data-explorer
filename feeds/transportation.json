@@ -1,25 +1,195 @@
 {
   "title": "NYC Open Data — Transportation (recently updated)",
-  "generated": "2026-11-29T17:45:57+00:00",
+  "generated": "2026-11-30T22:28:58+00:00",
   "items": [
     {
       "id": "i4gi-tjb9",
       "name": "DOT Traffic Speeds",
       "category": "Transportation",
       "agency": "No agency listed",
-      "updated": "2026-11-29T17:31:17.000Z",
+      "updated": "2026-11-30T22:24:41.000Z",
       "created": "2017-04-17T18:31:04.000Z",
-      "views": 53530,
+      "views": 53822,
       "url": "https://data.cityofnewyork.us/d/i4gi-tjb9"
+    },
+    {
+      "id": "jb3k-j3gp",
+      "name": "Medallion Drivers - Active",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:25:36.000Z",
+      "created": "2013-12-26T19:23:30.000Z",
+      "views": 480027,
+      "url": "https://data.cityofnewyork.us/d/jb3k-j3gp"
+    },
+    {
+      "id": "8wbx-tsch",
+      "name": "For Hire Vehicles (FHV) - Active",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:24:46.000Z",
+      "created": "2015-07-16T17:33:32.000Z",
+      "views": 3982444,
+      "url": "https://data.cityofnewyork.us/d/8wbx-tsch"
+    },
+    {
+      "id": "td5q-ry6d",
+      "name": "Medallion Drivers – Passenger Assistance Trained",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:23:38.000Z",
+      "created": "2013-03-01T19:21:48.000Z",
+      "views": 17689,
+      "url": "https://data.cityofnewyork.us/d/td5q-ry6d"
+    },
+    {
+      "id": "5tub-eh45",
+      "name": "Street Hail Livery (SHL) Drivers - Active",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:21:52.000Z",
+      "created": "2014-08-18T18:33:15.000Z",
+      "views": 412715,
+      "url": "https://data.cityofnewyork.us/d/5tub-eh45"
+    },
+    {
+      "id": "xjfq-wh2d",
+      "name": "For Hire Vehicles (FHV) - Active Drivers",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:18:04.000Z",
+      "created": "2015-07-16T17:24:02.000Z",
+      "views": 1830791,
+      "url": "https://data.cityofnewyork.us/d/xjfq-wh2d"
+    },
+    {
+      "id": "yhuu-4pt3",
+      "name": "Street Hail Livery (SHL) Permits",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:17:42.000Z",
+      "created": "2014-10-29T17:42:50.000Z",
+      "views": 128409,
+      "url": "https://data.cityofnewyork.us/d/yhuu-4pt3"
+    },
+    {
+      "id": "rhe8-mgbb",
+      "name": "Medallion Vehicles - Authorized",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:16:19.000Z",
+      "created": "2013-03-01T19:27:08.000Z",
+      "views": 366761,
+      "url": "https://data.cityofnewyork.us/d/rhe8-mgbb"
+    },
+    {
+      "id": "jgtb-hmpg",
+      "name": "Medallion Vehicles - Inactive",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-30T20:16:10.000Z",
+      "created": "2013-05-17T17:22:00.000Z",
+      "views": 100252,
+      "url": "https://data.cityofnewyork.us/d/jgtb-hmpg"
+    },
+    {
+      "id": "ys48-9d3c",
+      "name": "Annual Overweight Load (AOL) Permits",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T20:06:20.000Z",
+      "created": "2018-10-24T14:48:41.000Z",
+      "views": 1917,
+      "url": "https://data.cityofnewyork.us/d/ys48-9d3c"
+    },
+    {
+      "id": "9ibi-dfnm",
+      "name": "Annual Overweight Load (AOL) Permits Stipulations",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T20:06:12.000Z",
+      "created": "2018-10-24T14:56:16.000Z",
+      "views": 1343,
+      "url": "https://data.cityofnewyork.us/d/9ibi-dfnm"
+    },
+    {
+      "id": "tqtj-sjs8",
+      "name": "Street Construction Permits (2022 - Present)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T20:02:18.000Z",
+      "created": "2018-12-17T18:27:24.000Z",
+      "views": 62259,
+      "url": "https://data.cityofnewyork.us/d/tqtj-sjs8"
+    },
+    {
+      "id": "gkb8-hn5i",
+      "name": "Bus Stop Assets",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-11-30T19:58:46.000Z",
+      "created": "2026-10-05T14:13:57.000Z",
+      "views": 243,
+      "url": "https://data.cityofnewyork.us/d/gkb8-hn5i"
+    },
+    {
+      "id": "vtuv-7iu3",
+      "name": "Bus Stop Accessibility Projects",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-11-30T19:58:46.000Z",
+      "created": "2026-10-05T14:20:30.000Z",
+      "views": 170,
+      "url": "https://data.cityofnewyork.us/d/vtuv-7iu3"
+    },
+    {
+      "id": "9tj3-ecrv",
+      "name": "Bus Queue Jump Traffic Signal Locations",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-11-30T19:58:40.000Z",
+      "created": "2026-09-21T15:14:33.000Z",
+      "views": 108,
+      "url": "https://data.cityofnewyork.us/d/9tj3-ecrv"
+    },
+    {
+      "id": "ps5m-zmfg",
+      "name": "Transit Signal Priority (TSP) Locations",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-11-30T19:58:37.000Z",
+      "created": "2026-10-02T15:29:39.000Z",
+      "views": 157,
+      "url": "https://data.cityofnewyork.us/d/ps5m-zmfg"
+    },
+    {
+      "id": "x9wy-ing4",
+      "name": "Street Pothole Work Orders - Closed (Dataset)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T17:36:40.000Z",
+      "created": "2020-02-25T20:50:17.000Z",
+      "views": 13436,
+      "url": "https://data.cityofnewyork.us/d/x9wy-ing4"
+    },
+    {
+      "id": "emex-8upu",
+      "name": "Street Pothole Work Orders - Closed (Map)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T17:36:40.000Z",
+      "created": "2020-02-25T21:16:08.000Z",
+      "views": 3987,
+      "url": "https://data.cityofnewyork.us/d/emex-8upu"
     },
     {
       "id": "p32s-yqxq",
       "name": "Historical Driver Application Status",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-29T17:03:07.000Z",
+      "updated": "2026-11-30T17:07:33.000Z",
       "created": "2016-06-16T18:07:19.000Z",
-      "views": 21138,
+      "views": 21151,
       "url": "https://data.cityofnewyork.us/d/p32s-yqxq"
     },
     {
@@ -27,9 +197,9 @@
       "name": "TLC New Driver Application Status",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-29T17:02:47.000Z",
+      "updated": "2026-11-30T17:04:50.000Z",
       "created": "2016-05-17T18:43:43.000Z",
-      "views": 1763737,
+      "views": 1763800,
       "url": "https://data.cityofnewyork.us/d/dpec-ucu7"
     },
     {
@@ -37,9 +207,9 @@
       "name": "Street Resurfacing Schedule",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T16:03:44.000Z",
+      "updated": "2026-11-30T16:13:57.000Z",
       "created": "2023-01-31T15:57:34.000Z",
-      "views": 32025,
+      "views": 32068,
       "url": "https://data.cityofnewyork.us/d/xnfm-u3k5"
     },
     {
@@ -47,9 +217,9 @@
       "name": "Medallion Taxi Initial Inspection Schedule",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-29T14:01:01.000Z",
+      "updated": "2026-11-30T14:15:56.000Z",
       "created": "2019-09-12T19:28:07.000Z",
-      "views": 24079,
+      "views": 24095,
       "url": "https://data.cityofnewyork.us/d/sp7n-275u"
     },
     {
@@ -57,20 +227,230 @@
       "name": "Dining Out NYC Locations",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T13:30:55.000Z",
+      "updated": "2026-11-30T13:31:09.000Z",
       "created": "2025-05-14T18:21:48.000Z",
-      "views": 9707,
+      "views": 9801,
       "url": "https://data.cityofnewyork.us/d/fpeh-f7ci"
+    },
+    {
+      "id": "478a-yykk",
+      "name": "Street Closures due to Construction Activities by Intersection",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:23:11.000Z",
+      "created": "2017-04-26T20:58:57.000Z",
+      "views": 12151,
+      "url": "https://data.cityofnewyork.us/d/478a-yykk"
+    },
+    {
+      "id": "i6b5-j7bu",
+      "name": "Street Closures due to Construction Activities by Block",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:22:27.000Z",
+      "created": "2017-04-26T20:51:19.000Z",
+      "views": 62808,
+      "url": "https://data.cityofnewyork.us/d/i6b5-j7bu"
     },
     {
       "id": "ct66-47at",
       "name": "Bicycle and Pedestrian Counts",
       "category": "Transportation",
       "agency": "No agency listed",
-      "updated": "2026-11-29T13:29:46.000Z",
+      "updated": "2026-11-30T13:20:45.000Z",
       "created": "2025-12-30T18:46:52.000Z",
-      "views": 6100,
+      "views": 6144,
       "url": "https://data.cityofnewyork.us/d/ct66-47at"
+    },
+    {
+      "id": "bryy-vqd9",
+      "name": "Protected Streets Intersection (Dataset)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:20:22.000Z",
+      "created": "2022-02-18T21:08:42.000Z",
+      "views": 6391,
+      "url": "https://data.cityofnewyork.us/d/bryy-vqd9"
+    },
+    {
+      "id": "b8yg-sprn",
+      "name": "Protected Streets Intersection (Map)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:20:22.000Z",
+      "created": "2022-02-18T21:13:13.000Z",
+      "views": 2383,
+      "url": "https://data.cityofnewyork.us/d/b8yg-sprn"
+    },
+    {
+      "id": "wyih-3nzf",
+      "name": "Protected Streets Block (Dataset)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:19:05.000Z",
+      "created": "2022-02-18T20:59:36.000Z",
+      "views": 15799,
+      "url": "https://data.cityofnewyork.us/d/wyih-3nzf"
+    },
+    {
+      "id": "i3na-cf9d",
+      "name": "Protected Streets Block (Map)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:19:05.000Z",
+      "created": "2022-02-18T21:12:34.000Z",
+      "views": 12143,
+      "url": "https://data.cityofnewyork.us/d/i3na-cf9d"
+    },
+    {
+      "id": "mvib-nh9w",
+      "name": "Parking Meters Locations and Status (Map)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:16:18.000Z",
+      "created": "2023-02-15T15:43:55.000Z",
+      "views": 63711,
+      "url": "https://data.cityofnewyork.us/d/mvib-nh9w"
+    },
+    {
+      "id": "693u-uax6",
+      "name": "Parking Meters Locations and Status",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T13:16:18.000Z",
+      "created": "2023-02-15T13:58:59.000Z",
+      "views": 59320,
+      "url": "https://data.cityofnewyork.us/d/693u-uax6"
+    },
+    {
+      "id": "6up2-gnw8",
+      "name": "Bicycle and Pedestrian Count Sensors",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-11-30T13:00:19.000Z",
+      "created": "2025-12-26T22:14:25.000Z",
+      "views": 2588,
+      "url": "https://data.cityofnewyork.us/d/6up2-gnw8"
+    },
+    {
+      "id": "ge3f-inui",
+      "name": "Bridge Hold Location Stipulations",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T12:00:47.000Z",
+      "created": "2018-10-11T15:36:26.000Z",
+      "views": 2330,
+      "url": "https://data.cityofnewyork.us/d/ge3f-inui"
+    },
+    {
+      "id": "ez4e-fazm",
+      "name": "Bus Breakdown and Delays",
+      "category": "Transportation",
+      "agency": "Department of Education (DOE)",
+      "updated": "2026-11-30T11:34:55.000Z",
+      "created": "2015-09-30T17:08:23.000Z",
+      "views": 56298,
+      "url": "https://data.cityofnewyork.us/d/ez4e-fazm"
+    },
+    {
+      "id": "cj3v-xdpd",
+      "name": "Street Construction Permits - Related Agency",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T11:32:50.000Z",
+      "created": "2018-12-27T17:42:24.000Z",
+      "views": 4336,
+      "url": "https://data.cityofnewyork.us/d/cj3v-xdpd"
+    },
+    {
+      "id": "9fnm-j6if",
+      "name": "Street Construction Permits - Fee",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T11:29:03.000Z",
+      "created": "2018-12-18T19:58:58.000Z",
+      "views": 6088,
+      "url": "https://data.cityofnewyork.us/d/9fnm-j6if"
+    },
+    {
+      "id": "gsgx-6efw",
+      "name": "Street Construction Permits - Stipulations (2020 - Present)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T11:11:46.000Z",
+      "created": "2018-12-19T19:33:11.000Z",
+      "views": 6430,
+      "url": "https://data.cityofnewyork.us/d/gsgx-6efw"
+    },
+    {
+      "id": "b4mf-rg6h",
+      "name": "Commissioner's Correspondence",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-11-30T08:19:42.000Z",
+      "created": "2018-10-10T20:06:16.000Z",
+      "views": 5145,
+      "url": "https://data.cityofnewyork.us/d/b4mf-rg6h"
+    },
+    {
+      "id": "6a2s-2t65",
+      "name": "EZ Pass Readers 2026",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-11-30T08:15:02.000Z",
+      "created": "2026-09-24T20:37:46.000Z",
+      "views": 8411,
+      "url": "https://data.cityofnewyork.us/d/6a2s-2t65"
+    },
+    {
+      "id": "jwvp-gyiq",
+      "name": "DOT Street Lights and Traffic Signals (311 Service Requests from 2010 to Present)",
+      "category": "Transportation",
+      "agency": "311",
+      "updated": "2026-11-30T02:37:55.000Z",
+      "created": "2017-10-25T20:28:13.000Z",
+      "views": 12293,
+      "url": "https://data.cityofnewyork.us/d/jwvp-gyiq"
+    },
+    {
+      "id": "rdxc-q253",
+      "name": "Street Hail Livery (SHL) Taxi Initial Inspection Schedule",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-29T23:05:50.000Z",
+      "created": "2017-03-21T21:48:56.000Z",
+      "views": 8453,
+      "url": "https://data.cityofnewyork.us/d/rdxc-q253"
+    },
+    {
+      "id": "eccv-9dzr",
+      "name": "CURRENT BASES",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-29T23:02:52.000Z",
+      "created": "2015-04-21T17:43:01.000Z",
+      "views": 134827,
+      "url": "https://data.cityofnewyork.us/d/eccv-9dzr"
+    },
+    {
+      "id": "2v9c-2k7f",
+      "name": "FHV Base Aggregate Report",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-29T23:02:28.000Z",
+      "created": "2016-04-07T16:15:02.000Z",
+      "views": 157108,
+      "url": "https://data.cityofnewyork.us/d/2v9c-2k7f"
+    },
+    {
+      "id": "ht4t-wzcm",
+      "name": "Taxi Improvement Fund (TIF) Medallion Payments",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-11-29T23:01:47.000Z",
+      "created": "2016-11-17T14:57:46.000Z",
+      "views": 23326,
+      "url": "https://data.cityofnewyork.us/d/ht4t-wzcm"
     },
     {
       "id": "i642-2fxq",
@@ -79,48 +459,8 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-29T13:15:27.000Z",
       "created": "2025-01-17T18:56:43.000Z",
-      "views": 3066,
+      "views": 3082,
       "url": "https://data.cityofnewyork.us/d/i642-2fxq"
-    },
-    {
-      "id": "6up2-gnw8",
-      "name": "Bicycle and Pedestrian Count Sensors",
-      "category": "Transportation",
-      "agency": "No agency listed",
-      "updated": "2026-11-29T13:00:19.000Z",
-      "created": "2025-12-26T22:14:25.000Z",
-      "views": 2571,
-      "url": "https://data.cityofnewyork.us/d/6up2-gnw8"
-    },
-    {
-      "id": "ge3f-inui",
-      "name": "Bridge Hold Location Stipulations",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T12:01:40.000Z",
-      "created": "2018-10-11T15:36:26.000Z",
-      "views": 2319,
-      "url": "https://data.cityofnewyork.us/d/ge3f-inui"
-    },
-    {
-      "id": "cj3v-xdpd",
-      "name": "Street Construction Permits - Related Agency",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T12:01:10.000Z",
-      "created": "2018-12-27T17:42:24.000Z",
-      "views": 4309,
-      "url": "https://data.cityofnewyork.us/d/cj3v-xdpd"
-    },
-    {
-      "id": "ez4e-fazm",
-      "name": "Bus Breakdown and Delays",
-      "category": "Transportation",
-      "agency": "Department of Education (DOE)",
-      "updated": "2026-11-29T11:34:12.000Z",
-      "created": "2015-09-30T17:08:23.000Z",
-      "views": 56201,
-      "url": "https://data.cityofnewyork.us/d/ez4e-fazm"
     },
     {
       "id": "hcv3-zacv",
@@ -129,208 +469,8 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-29T11:33:26.000Z",
       "created": "2018-12-18T19:22:11.000Z",
-      "views": 5536,
+      "views": 5544,
       "url": "https://data.cityofnewyork.us/d/hcv3-zacv"
-    },
-    {
-      "id": "9fnm-j6if",
-      "name": "Street Construction Permits - Fee",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T11:32:22.000Z",
-      "created": "2018-12-18T19:58:58.000Z",
-      "views": 6083,
-      "url": "https://data.cityofnewyork.us/d/9fnm-j6if"
-    },
-    {
-      "id": "gsgx-6efw",
-      "name": "Street Construction Permits - Stipulations (2020 - Present)",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T11:09:56.000Z",
-      "created": "2018-12-19T19:33:11.000Z",
-      "views": 6417,
-      "url": "https://data.cityofnewyork.us/d/gsgx-6efw"
-    },
-    {
-      "id": "6a2s-2t65",
-      "name": "EZ Pass Readers 2026",
-      "category": "Transportation",
-      "agency": "No agency listed",
-      "updated": "2026-11-29T08:26:57.000Z",
-      "created": "2026-09-24T20:37:46.000Z",
-      "views": 8378,
-      "url": "https://data.cityofnewyork.us/d/6a2s-2t65"
-    },
-    {
-      "id": "b4mf-rg6h",
-      "name": "Commissioner's Correspondence",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-29T08:06:51.000Z",
-      "created": "2018-10-10T20:06:16.000Z",
-      "views": 5129,
-      "url": "https://data.cityofnewyork.us/d/b4mf-rg6h"
-    },
-    {
-      "id": "jwvp-gyiq",
-      "name": "DOT Street Lights and Traffic Signals (311 Service Requests from 2010 to Present)",
-      "category": "Transportation",
-      "agency": "311",
-      "updated": "2026-11-29T02:54:28.000Z",
-      "created": "2017-10-25T20:28:13.000Z",
-      "views": 12280,
-      "url": "https://data.cityofnewyork.us/d/jwvp-gyiq"
-    },
-    {
-      "id": "rdxc-q253",
-      "name": "Street Hail Livery (SHL) Taxi Initial Inspection Schedule",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T23:09:15.000Z",
-      "created": "2017-03-21T21:48:56.000Z",
-      "views": 8445,
-      "url": "https://data.cityofnewyork.us/d/rdxc-q253"
-    },
-    {
-      "id": "eccv-9dzr",
-      "name": "CURRENT BASES",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T23:08:31.000Z",
-      "created": "2015-04-21T17:43:01.000Z",
-      "views": 134740,
-      "url": "https://data.cityofnewyork.us/d/eccv-9dzr"
-    },
-    {
-      "id": "2v9c-2k7f",
-      "name": "FHV Base Aggregate Report",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T23:08:05.000Z",
-      "created": "2016-04-07T16:15:02.000Z",
-      "views": 157055,
-      "url": "https://data.cityofnewyork.us/d/2v9c-2k7f"
-    },
-    {
-      "id": "ht4t-wzcm",
-      "name": "Taxi Improvement Fund (TIF) Medallion Payments",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T23:07:11.000Z",
-      "created": "2016-11-17T14:57:46.000Z",
-      "views": 23313,
-      "url": "https://data.cityofnewyork.us/d/ht4t-wzcm"
-    },
-    {
-      "id": "8wbx-tsch",
-      "name": "For Hire Vehicles (FHV) - Active",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:24:00.000Z",
-      "created": "2015-07-16T17:33:32.000Z",
-      "views": 3981232,
-      "url": "https://data.cityofnewyork.us/d/8wbx-tsch"
-    },
-    {
-      "id": "jb3k-j3gp",
-      "name": "Medallion Drivers - Active",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:23:26.000Z",
-      "created": "2013-12-26T19:23:30.000Z",
-      "views": 479815,
-      "url": "https://data.cityofnewyork.us/d/jb3k-j3gp"
-    },
-    {
-      "id": "td5q-ry6d",
-      "name": "Medallion Drivers – Passenger Assistance Trained",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:20:28.000Z",
-      "created": "2013-03-01T19:21:48.000Z",
-      "views": 17679,
-      "url": "https://data.cityofnewyork.us/d/td5q-ry6d"
-    },
-    {
-      "id": "5tub-eh45",
-      "name": "Street Hail Livery (SHL) Drivers - Active",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:20:04.000Z",
-      "created": "2014-08-18T18:33:15.000Z",
-      "views": 412637,
-      "url": "https://data.cityofnewyork.us/d/5tub-eh45"
-    },
-    {
-      "id": "xjfq-wh2d",
-      "name": "For Hire Vehicles (FHV) - Active Drivers",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:18:12.000Z",
-      "created": "2015-07-16T17:24:02.000Z",
-      "views": 1830343,
-      "url": "https://data.cityofnewyork.us/d/xjfq-wh2d"
-    },
-    {
-      "id": "yhuu-4pt3",
-      "name": "Street Hail Livery (SHL) Permits",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:16:12.000Z",
-      "created": "2014-10-29T17:42:50.000Z",
-      "views": 128354,
-      "url": "https://data.cityofnewyork.us/d/yhuu-4pt3"
-    },
-    {
-      "id": "rhe8-mgbb",
-      "name": "Medallion Vehicles - Authorized",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:15:42.000Z",
-      "created": "2013-03-01T19:27:08.000Z",
-      "views": 366567,
-      "url": "https://data.cityofnewyork.us/d/rhe8-mgbb"
-    },
-    {
-      "id": "jgtb-hmpg",
-      "name": "Medallion Vehicles - Inactive",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-28T20:15:38.000Z",
-      "created": "2013-05-17T17:22:00.000Z",
-      "views": 100204,
-      "url": "https://data.cityofnewyork.us/d/jgtb-hmpg"
-    },
-    {
-      "id": "tqtj-sjs8",
-      "name": "Street Construction Permits (2022 - Present)",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-28T20:01:01.000Z",
-      "created": "2018-12-17T18:27:24.000Z",
-      "views": 62162,
-      "url": "https://data.cityofnewyork.us/d/tqtj-sjs8"
-    },
-    {
-      "id": "9ibi-dfnm",
-      "name": "Annual Overweight Load (AOL) Permits Stipulations",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-28T18:17:45.000Z",
-      "created": "2018-10-24T14:56:16.000Z",
-      "views": 1333,
-      "url": "https://data.cityofnewyork.us/d/9ibi-dfnm"
-    },
-    {
-      "id": "ys48-9d3c",
-      "name": "Annual Overweight Load (AOL) Permits",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-28T18:17:32.000Z",
-      "created": "2018-10-24T14:48:41.000Z",
-      "views": 1911,
-      "url": "https://data.cityofnewyork.us/d/ys48-9d3c"
     },
     {
       "id": "dntt-gqwq",
@@ -339,7 +479,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-28T13:15:16.000Z",
       "created": "2023-09-28T14:03:06.000Z",
-      "views": 5490,
+      "views": 5512,
       "url": "https://data.cityofnewyork.us/d/dntt-gqwq"
     },
     {
@@ -349,7 +489,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-28T13:05:58.000Z",
       "created": "2023-09-28T18:55:03.000Z",
-      "views": 34419,
+      "views": 34515,
       "url": "https://data.cityofnewyork.us/d/6kbp-uz6m"
     },
     {
@@ -359,148 +499,8 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-11-28T07:00:50.000Z",
       "created": "2019-12-20T17:22:04.000Z",
-      "views": 6772,
+      "views": 6780,
       "url": "https://data.cityofnewyork.us/d/9n6h-pt9g"
-    },
-    {
-      "id": "8kuj-2n3u",
-      "name": "Exclusive Pedestrian Signal (Barnes Dance) Locations",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-27T21:34:11.000Z",
-      "created": "2022-11-07T14:41:43.000Z",
-      "views": 5398,
-      "url": "https://data.cityofnewyork.us/d/8kuj-2n3u"
-    },
-    {
-      "id": "mwzy-r7b3",
-      "name": "Exclusive Pedestrian Signal (Barnes Dance) Locations (Map)",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-27T21:34:11.000Z",
-      "created": "2022-11-16T20:38:59.000Z",
-      "views": 1349,
-      "url": "https://data.cityofnewyork.us/d/mwzy-r7b3"
-    },
-    {
-      "id": "y9b6-624z",
-      "name": "Taxicab Partition Manufacturers and Installers",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T16:01:06.000Z",
-      "created": "2018-04-12T16:30:27.000Z",
-      "views": 7022,
-      "url": "https://data.cityofnewyork.us/d/y9b6-624z"
-    },
-    {
-      "id": "h922-d8e5",
-      "name": "TLC Driver Exam Testing Center Locations",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T15:45:48.000Z",
-      "created": "2019-01-09T18:14:59.000Z",
-      "views": 30038,
-      "url": "https://data.cityofnewyork.us/d/h922-d8e5"
-    },
-    {
-      "id": "d3pp-cj56",
-      "name": "TLC Driver Exam Testing Center Locations (Map)",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T15:45:48.000Z",
-      "created": "2023-04-25T18:34:34.000Z",
-      "views": 2850,
-      "url": "https://data.cityofnewyork.us/d/d3pp-cj56"
-    },
-    {
-      "id": "ayeb-p4mv",
-      "name": "TLC Authorized Wheelchair Passenger Assistance Training Providers",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T15:30:24.000Z",
-      "created": "2016-10-27T16:48:17.000Z",
-      "views": 5054,
-      "url": "https://data.cityofnewyork.us/d/ayeb-p4mv"
-    },
-    {
-      "id": "xrcf-rh2g",
-      "name": "TLC Authorized Wheelchair Passenger Assistance Training Providers (Map)",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T15:30:24.000Z",
-      "created": "2023-04-26T18:22:20.000Z",
-      "views": 962,
-      "url": "https://data.cityofnewyork.us/d/xrcf-rh2g"
-    },
-    {
-      "id": "mzrr-g56e",
-      "name": "TLC Driver Education 24 Hour Course Provider (Map)",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T15:15:27.000Z",
-      "created": "2020-01-09T15:27:50.000Z",
-      "views": 34907,
-      "url": "https://data.cityofnewyork.us/d/mzrr-g56e"
-    },
-    {
-      "id": "wzur-rhz9",
-      "name": "TLC Driver Education 24 Hour Course Providers",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-27T15:15:27.000Z",
-      "created": "2016-10-20T17:23:38.000Z",
-      "views": 9224,
-      "url": "https://data.cityofnewyork.us/d/wzur-rhz9"
-    },
-    {
-      "id": "gx72-kirf",
-      "name": "Sidewalk Management Database - ReInspection",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-26T13:08:57.000Z",
-      "created": "2023-09-28T17:57:24.000Z",
-      "views": 1768,
-      "url": "https://data.cityofnewyork.us/d/gx72-kirf"
-    },
-    {
-      "id": "i2y3-sx2e",
-      "name": "Curb Metal Protruding Data",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-26T09:00:24.000Z",
-      "created": "2019-12-23T15:26:46.000Z",
-      "views": 2283,
-      "url": "https://data.cityofnewyork.us/d/i2y3-sx2e"
-    },
-    {
-      "id": "3r2x-bnmj",
-      "name": "Temporary Art Program",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-25T22:02:46.000Z",
-      "created": "2019-12-02T21:10:59.000Z",
-      "views": 5105,
-      "url": "https://data.cityofnewyork.us/d/3r2x-bnmj"
-    },
-    {
-      "id": "5esv-8c3f",
-      "name": "TLC Vehicles Involved in Crashes (Local Law 31)",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-25T14:30:42.000Z",
-      "created": "2024-12-11T20:12:43.000Z",
-      "views": 3274,
-      "url": "https://data.cityofnewyork.us/d/5esv-8c3f"
-    },
-    {
-      "id": "nfid-uabd",
-      "name": "Parking Regulation Locations and Signs",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-25T11:03:11.000Z",
-      "created": "2022-03-14T13:52:58.000Z",
-      "views": 35330,
-      "url": "https://data.cityofnewyork.us/d/nfid-uabd"
     }
   ]
 }

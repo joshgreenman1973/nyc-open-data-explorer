@@ -1,7 +1,66 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-11-29T17:45:57+00:00",
+ "generated": "2026-11-30T22:28:58+00:00",
  "items": [
+  {
+   "id": "i595-2byq",
+   "name": "Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations",
+   "agency": "Department of Health and Mental Hygiene (DOHMH)",
+   "category": "Health",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/i595-2byq",
+   "kind": "renamed",
+   "date": "2026-11-30",
+   "before": "Radiation Producing Equipment",
+   "after": "Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations"
+  },
+  {
+   "id": "i595-2byq",
+   "name": "Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations",
+   "agency": "Department of Health and Mental Hygiene (DOHMH)",
+   "category": "Health",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/i595-2byq",
+   "kind": "description_changed",
+   "date": "2026-11-30",
+   "before": "This dataset consists of registrations for radiation producing equipment. The owner or operator of any radiation installation or of any radiation equipment in operabl...",
+   "after": "This dataset contains the ID number, authorization category, registrant or licensee name, permit status, renewal term, business address and location information, expi...",
+   "before_len": 535,
+   "after_len": 910,
+   "diff_at": 16
+  },
+  {
+   "id": "i595-2byq",
+   "name": "Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations",
+   "agency": "Department of Health and Mental Hygiene (DOHMH)",
+   "category": "Health",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/i595-2byq",
+   "kind": "columns_changed",
+   "date": "2026-11-30",
+   "columns_added": [
+    "Address_Number",
+    "Apartment_Number",
+    "Authorization_Category",
+    "Borough",
+    "Expiration_Date",
+    "ID_Number",
+    "Name",
+    "Original_Issue_Date",
+    "Permit_Status",
+    "Renewal_Term",
+    "Street_Name",
+    "Zipcode"
+   ],
+   "columns_removed": [
+    "ADDRESS",
+    "BOROUGH",
+    "Facility Type",
+    "NAME",
+    "ORIGID",
+    "ZIPCODE"
+   ]
+  },
   {
    "id": "dxg2-q42e",
    "name": "Natural Areas Management Activity",
@@ -1433,39 +1492,6 @@
    "category": "Transportation",
    "type": "dataset",
    "url": "https://data.cityofnewyork.us/d/2dzd-mqxq",
-   "kind": "added",
-   "date": "2026-10-29",
-   "summary": "E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets."
-  },
-  {
-   "id": "9ycp-w8r6",
-   "name": "DOB NOW: Safety - Parking Structure Compliance Filings",
-   "agency": "Department of Buildings (DOB)",
-   "category": "Uncategorized",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/9ycp-w8r6",
-   "kind": "added",
-   "date": "2026-10-29",
-   "summary": "This data set includes parking structure compliance report filings through the New York City Department of Buildings' DOB NOW: Safety - Parking Structures module."
-  },
-  {
-   "id": "5dxh-vk2s",
-   "name": "EZ Pass Readers 2025",
-   "agency": "No agency listed",
-   "category": "Transportation",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/5dxh-vk2s",
-   "kind": "added",
-   "date": "2026-10-29",
-   "summary": "E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets."
-  },
-  {
-   "id": "7ank-n7rd",
-   "name": "EZ Pass Readers 2024",
-   "agency": "No agency listed",
-   "category": "Transportation",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/7ank-n7rd",
    "kind": "added",
    "date": "2026-10-29",
    "summary": "E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets."
