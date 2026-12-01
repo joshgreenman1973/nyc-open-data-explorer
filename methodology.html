@@ -99,6 +99,24 @@
   <h2>Preview drawer</h2>
   <p>"Preview" on any card opens a panel without leaving the page: agency, category, declared cadence, freshness, publish date, views and downloads; the full column list (click a column to search for every dataset with a field like it); the first five rows and total row count, fetched live from the City's SODA API (<code>resource/&lt;id&gt;.json?$limit=5</code> and <code>$select=count(*)</code>); any recent changes to the listing from the changelog; and up to five similar datasets, scored by shared tags, same agency and same category. Buttons copy the JSON API endpoint, the CSV download link, and a link to the preview itself (<code>#d=&lt;id&gt;</code>). Sample rows are only attempted for tabular items; keyless API calls are sometimes throttled, in which case the panel says so.</p>
 
+  <h2>Charts</h2>
+  <p>Every tabular dataset's preview opens with a chart. The page never downloads the data: it sends the City's SODA API one grouped query and draws what comes back, so a 20-million-row table costs the browser a few hundred numbers. "See the query" under each chart opens the exact request, and "Download these numbers" saves what was plotted.</p>
+  <p><strong>Over time</strong> counts rows per month (<code>$select=date_trunc_ym(&lt;date column&gt;), count(*)</code>, grouped by month); "Year" adds the months up. <strong>By value</strong> counts rows for the 15 most common values in a column (<code>$group=&lt;column&gt;&amp;$order=count DESC&amp;$limit=15</code>). Everything past the top 15 is summed into a gray bar from a second count of the whole table. Blank values get their own "(blank)" bar. Instead of counting rows, either view can total or average any numeric column; averages are computed as the sum divided by the number of rows with a value, so they combine correctly from months into years.</p>
+  <h3>Default choices</h3>
+  <ul>
+    <li>The date column is picked by name. Report, created, filed, issued, inspection and incident dates rank first; updated, closed, due and expiration dates rank last; columns that are blank in more than half the table drop down the list. NYPD complaint tables chart by report date (<code>RPT_DT</code>), the convention NYPD uses for its own counts, not by the date the crime is said to have occurred.</li>
+    <li>The default grouping column is also picked by name (type, category, status, borough and similar rank first). The portal publishes a "distinct values" figure for each column, but on most tables it just repeats the row count, so it is used only when it is plainly real.</li>
+    <li>Tables over 3 million rows, or whose size the portal doesn't report, start with the last two years before the latest date in the chosen column. Grouping the full 311 table by month takes the API over two minutes; two years takes about 10 seconds. "All dates" is one menu away and the chart says when a window is in force.</li>
+  </ul>
+  <h3>What gets left out, and what the chart says about it</h3>
+  <ul>
+    <li>Rows with no date, a date before 1900 or a date more than 10 years in the future are left out of time charts. When the full table is charted, the chart compares the rows it plotted with a live count of the table and says how many had no usable date if that's more than 1%.</li>
+    <li>If the earliest 0.5% of rows are spread over three or more years (typos and stray old records, usually), the chart starts where the data gets dense, says how many rows it skipped and offers to show them.</li>
+    <li>When the latest date in the data falls before the end of the last month or year, that period is drawn dashed and labeled incomplete. The latest date is fetched live (<code>max(&lt;column&gt;)</code>), because the portal's cached figure can be years stale.</li>
+    <li>The y-axis starts at zero; a checkbox fits it to the data instead and says that this makes changes look bigger.</li>
+    <li>A chart counts rows. In event tables (311 requests, crashes, complaints) a row is a thing that happened. In lists (licensed vehicles, buildings, job titles) a row is an entry, and a date column may record when the entry was made, renewed or expires. Every count chart says this, and the dataset's description is the place to check.</li>
+  </ul>
+
   <h2>Favorites</h2>
   <p>Click the heart on any dataset card to save it to your favorites. Favorites are stored in your browser's <code>localStorage</code> — there's no account, no login and no data sent to any server. Favorites don't sync across devices or browsers. If you clear your browser data, they're gone. The "My favorite datasets" section appears at the top of the page whenever you have any.</p>
 

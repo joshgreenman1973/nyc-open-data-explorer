@@ -643,6 +643,8 @@
   }
   function closeDrawer() {
     if (!drawer.el || drawer.el.hidden) return;
+    if (drawer.chart) { drawer.chart.dispose(); drawer.chart = null; }
+    state.chartSpec = null;
     drawer.el.hidden = true; drawer.backdrop.hidden = true;
     document.body.classList.remove("drawer-open");
     state.openId = null; syncURL();
@@ -707,6 +709,7 @@
         <button type="button" class="dr-btn" data-copy="${escapeAttr(location.origin + location.pathname + "#d=" + encodeURIComponent(d.i))}">Copy link to this preview</button>
       </div>
       ${twins.length ? `<p class="dr-twins">Also published as ${twins.map((t) => `<a href="https://data.cityofnewyork.us/d/${encodeURIComponent(t.i)}" target="_blank" rel="noopener">${escapeHTML(t.t)}: ${escapeHTML(t.n)}</a>`).join("; ")}.</p>` : ""}
+      ${(d.t === "dataset" || d.t === "filter") && window.NYC_CHART ? `<section class="dr-sec dr-chart" id="dr-chart"></section>` : ""}
       <section class="dr-sec" id="dr-sample"><h3>Sample rows</h3><p class="dr-muted">Loading…</p></section>
       <section class="dr-sec"><h3>Columns <small>${cols.length ? `(${cols.length})` : ""}</small></h3>
         ${cols.length ? `<div class="dr-cols">${cols.map((c) => `<button type="button" class="tag-mini col-chip" data-col="${escapeAttr(c)}" title="Find every dataset with a column named like this">${escapeHTML(c)}</button>`).join("")}</div>` : `<p class="dr-muted">The portal lists no columns for this ${escapeHTML(d.t || "item")}.</p>`}
@@ -729,6 +732,19 @@
     drawer.body.querySelectorAll(".tag-mini[data-tag]").forEach((b) => b.addEventListener("click", () => {
       closeDrawer(); state.activeTags.add(b.dataset.tag); renderTagCloud(); render(); syncURL();
     }));
+
+    // Chart: the City's API does the counting; the spec rides in the URL as c=…
+    if (drawer.chart) { drawer.chart.dispose(); drawer.chart = null; }
+    const chartSec = document.getElementById("dr-chart");
+    if (chartSec) {
+      const initial = state.chartSpec && state.chartSpecFor === d.i ? state.chartSpec : null;
+      if (!initial) state.chartSpec = null;
+      drawer.chart = window.NYC_CHART.mount(chartSec, d, {
+        color: getComputedStyle(drawer.el).borderLeftColor,
+        initial,
+        onChange: (spec) => { state.chartSpec = spec; state.chartSpecFor = d.i; syncURL(); },
+      });
+    }
 
     // Sample rows + row count (tabular datasets only; keyless SODA calls, so failures are soft)
     const sample = document.getElementById("dr-sample");
@@ -1002,6 +1018,7 @@
     if (state.picksOnly) params.set("picks", "1");
     if (state.favsOnly) params.set("favs", "1");
     if (state.openId) params.set("d", state.openId);
+    if (state.openId && state.chartSpec && state.chartSpecFor === state.openId) params.set("c", state.chartSpec);
     const hash = params.toString();
     const newUrl = hash ? `#${hash}` : window.location.pathname;
     if (("#" + hash) !== window.location.hash) {
@@ -1027,6 +1044,7 @@
     if (params.get("picks") === "1") { state.picksOnly = true; els.picksOnly.checked = true; }
     if (params.get("favs") === "1") { state.favsOnly = true; if (els.favsOnly) els.favsOnly.checked = true; }
     if (params.get("d")) state.openId = params.get("d");
+    if (params.get("d") && params.get("c")) { state.chartSpec = params.get("c"); state.chartSpecFor = params.get("d"); }
   }
 
   // ---------- Init ----------
