@@ -37,6 +37,15 @@ jobs:
       - name: Public dataset requests (help desk log)
         run: python build/helpdesk.py
 
+      # Compare page: refetch recent months daily, rebuild every month of every source on Sundays.
+      # A failure keeps yesterday's files and shows as a failed step; it doesn't block the commit.
+      - name: Indicators for the compare page
+        run: |
+          pip install --quiet shapely==2.0.7
+          if [ "$(date -u +%u)" = "7" ]; then python build/indicators.py --full; else python build/indicators.py; fi
+        continue-on-error: true
+        timeout-minutes: 150
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"

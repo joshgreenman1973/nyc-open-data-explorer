@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare — NYC Open Data Explorer</title>
+<meta name="description" content="Put City measures side by side over time, for New York City, a borough or any of the 59 community districts, counted by month from the City's own open data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  :root { --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; }
+  .cp-hero { padding: 28px 0 6px; }
+  .cp-hero h2 { font-family: var(--font-display); font-size: 30px; margin: 0 0 6px; }
+  .cp-hero p { color: var(--ink-soft); max-width: 760px; margin: 0 0 10px; font-size: 15px; }
+  .cp-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; margin: 14px 0 18px; position: sticky; top: 0; z-index: 5; }
+  .cp-controls label { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; color: var(--ink-mute); }
+  .cp-controls select { font: inherit; font-size: 13.5px; color: var(--ink); padding: 6px 8px; border: 1px solid var(--rule); border-radius: 5px; background: var(--surface); max-width: 260px; }
+  .cp-ind { display: flex; gap: 6px; align-items: center; }
+  .cp-ind .sw { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+  .cp-seg { display: inline-flex; border: 1px solid var(--ink); border-radius: 5px; overflow: hidden; }
+  .cp-seg button { font: inherit; font-size: 13px; padding: 6px 10px; border: 0; background: var(--surface); color: var(--ink); cursor: pointer; }
+  .cp-seg button + button { border-left: 1px solid var(--ink); }
+  .cp-seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .cp-check { flex-direction: row !important; align-items: center; gap: 6px !important; font-size: 13px !important; color: var(--ink-soft) !important; padding-bottom: 6px; }
+  .cp-status { font-size: 13px; color: var(--ink-mute); margin: 0 0 10px; min-height: 1em; }
+  .cp-notes { margin: 0 0 12px; }
+  .cp-notes p { margin: 0 0 4px; font-size: 13px; color: var(--ink-soft); max-width: 900px; }
+  .cp-chart { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px 8px; margin-bottom: 12px; position: relative; }
+  .cp-chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+  .cp-chart-head h3 { margin: 0; font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .cp-chart-head h3 .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .cp-read { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .cp-read b { color: var(--ink); font-weight: 600; }
+  .cp-sub { font-size: 12px; color: var(--ink-mute); margin: 2px 0 4px; }
+  .cp-warn { font-size: 12px; color: #8a4b00; margin: 4px 0 0; }
+  .cp-plot svg { display: block; overflow: visible; touch-action: pan-y; }
+  .cp-grid { stroke: var(--rule); stroke-width: 1; }
+  .cp-base { stroke: var(--ink-mute); stroke-width: 1; }
+  .cp-ylab { font-size: 10.5px; fill: var(--ink-mute); text-anchor: end; font-variant-numeric: tabular-nums; }
+  .cp-xlab { font-size: 10.5px; fill: var(--ink-mute); text-anchor: middle; }
+  .cp-dlab { font-size: 11.5px; font-weight: 600; fill: var(--ink); }
+  .cp-cross { stroke: var(--ink-mute); stroke-width: 1; stroke-dasharray: 2 3; }
+  .cp-tip { position: absolute; top: 44px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 12px; padding: 6px 9px; border-radius: 4px; pointer-events: none; white-space: nowrap; z-index: 3; font-variant-numeric: tabular-nums; }
+  .cp-tip[hidden] { display: none; }
+  .cp-tip div { display: flex; gap: 6px; align-items: center; }
+  .cp-tip i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .cp-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; margin: 4px 0 6px; }
+  .cp-legend span { display: inline-flex; gap: 6px; align-items: center; }
+  .cp-legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+  .cp-zero { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; color: var(--ink-soft); margin: 2px 0 14px; }
+  .cp-zero span { color: var(--ink-mute); }
+  .cp-tools { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; font-size: 13px; margin: 4px 0 22px; }
+  .cp-tools .link-btn { font-size: 13px; padding: 0; color: var(--focus); }
+  .cp-tw { max-height: 360px; overflow: auto; margin-top: 8px; }
+  .cp-tw td.num, .cp-tw th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cp-defs { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 26px; }
+  .cp-def { background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--rule); border-radius: 8px; padding: 12px 14px; font-size: 13.5px; }
+  .cp-def h4 { margin: 0 0 6px; font-size: 14.5px; }
+  .cp-def p { margin: 0 0 8px; color: var(--ink-soft); line-height: 1.5; }
+  .cp-def ul { margin: 0 0 8px; padding-left: 18px; color: var(--ink-soft); }
+  .cp-def li { margin-bottom: 4px; line-height: 1.45; }
+  .cp-def .src { font-size: 12.5px; color: var(--ink-mute); }
+  .cp-foot { font-size: 12.5px; color: var(--ink-mute); max-width: 760px; margin: 10px 0 40px; }
+  @media (max-width: 640px) {
+    .cp-controls { position: static; }
+    .cp-controls select { max-width: 100%; }
+    .cp-hero h2 { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <h1>
+      <a href="index.html" title="Back to the explorer">New York City Open Data Explorer</a>
+      <small>A clearer, colorful map of every dataset the City publishes</small>
+    </h1>
+    <nav>
+      <a href="index.html">Explorer</a>
+      <a href="changes.html">What changed</a>
+      <a href="requests.html">What people ask for</a>
+      <a href="methodology.html#compare">Methodology</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cp-hero">
+    <h2>Compare</h2>
+    <p id="cp-lede">Put up to three City measures side by side over time, for the whole city, a borough or any of the 59 community districts. Each is counted by month from the City's own open data, and checked against the figures the agencies publish.</p>
+  </section>
+
+  <div class="cp-controls" id="cp-controls" aria-label="Chart settings"></div>
+  <p class="cp-status" id="cp-status" role="status">Loading…</p>
+  <div class="cp-notes" id="cp-notes"></div>
+  <div id="cp-charts"></div>
+  <div id="cp-zero-wrap"></div>
+  <div class="cp-tools" id="cp-tools"></div>
+  <h3 style="font-family:var(--font-display);font-size:20px;margin:0 0 10px">What these count</h3>
+  <div class="cp-defs" id="cp-defs"></div>
+  <p class="cp-foot">Counts come from the City's open data, grouped by month and by community district each morning. A district is where the event happened, as the City's data records it. Places outside the 59 districts (big parks, airports) count toward their borough and the city; records with no location count toward the city only. <a href="methodology.html#compare">How each indicator is built and checked</a>.</p>
+</main>
+
+<script src="js/compare.js"></script>
+</body>
+</html>

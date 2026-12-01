@@ -23,7 +23,7 @@
 <header class="site">
   <div class="wrap">
     <h1><a href="index.html" style="color:inherit;text-decoration:none">New York City Open Data Explorer</a><small>Methodology</small></h1>
-    <nav><a href="index.html">Back to explorer</a></nav>
+    <nav><a href="index.html">Back to explorer</a> <a href="compare.html">Compare</a></nav>
   </div>
 </header>
 
@@ -115,6 +115,41 @@
     <li>When the latest date in the data falls before the end of the last month or year, that period is drawn dashed and labeled incomplete. The latest date is fetched live (<code>max(&lt;column&gt;)</code>), because the portal's cached figure can be years stale.</li>
     <li>The y-axis starts at zero; a checkbox fits it to the data instead and says that this makes changes look bigger.</li>
     <li>A chart counts rows. In event tables (311 requests, crashes, complaints) a row is a thing that happened. In lists (licensed vehicles, buildings, job titles) a row is an entry, and a date column may record when the entry was made, renewed or expires. Every count chart says this, and the dataset's description is the place to check.</li>
+  </ul>
+
+  <h2 id="compare">Compare</h2>
+  <p><a href="compare.html">Compare</a> puts up to three indicators side by side over time for New York City, a borough or one of the 59 community districts. It doesn't chart arbitrary datasets against each other. Each indicator is on a hand-checked list (<code>build/indicators.json</code>) that names the table, the date column, the exact rows counted and what the count does and doesn't capture. Every morning <code>build/indicators.py</code> counts each one by month and district and saves the result (<code>data/indicators/</code>), so the page loads without querying the City.</p>
+  <h3>How rows are placed in districts</h3>
+  <ul>
+    <li><strong>The portal's own district column.</strong> For tables with a mapped location, the City's portal adds a hidden "computed region" column that places every row in a community district. NYPD complaints, NYPD arrests and 311 are grouped by that column on the City's servers (<code>:@computed_region_f5dn_yrer</code>, looked up against the portal's Community Districts layer).</li>
+    <li><strong>The agency's community-board field.</strong> HPD violations and marshals' evictions carry no computed region, so they use the community board each agency records.</li>
+    <li><strong>Points matched here.</strong> The shootings and crash tables have neither, so the build downloads each record's latitude and longitude and finds the district shape it falls in, using the same district shapes as the portal's column. The shootings table has its latitude and longitude columns swapped; the build swaps them back.</li>
+  </ul>
+  <p>Big parks, airports and other places outside the 59 districts count toward their borough and the city. Records with no usable location count toward the city only. Each indicator's card on the compare page gives the share of its records that land in a district.</p>
+  <h3>Stitching and refreshing</h3>
+  <p>NYPD publishes complaints and arrests as a historic table (through the end of last year) plus a current-year table updated quarterly. The build ends the historic series where the current-year table begins (Jan. 1, 2026, at the moment), so nothing is double-counted. Big tables are queried one calendar year at a time; a single all-years query on 311 times out. Each day the build refetches the last three months of any table the portal says has changed. On Sundays it rebuilds every month of every source. A source that returns nothing for a period it should cover stops that indicator, keeps the previous day's file and fails the step visibly.</p>
+  <h3>Checked against published figures</h3>
+  <p>Where an agency publishes a citywide total, the build's count was compared with it before the indicator went on the list:</p>
+  <table>
+    <tr><th>Indicator</th><th>Built here</th><th>Published</th><th>Source</th></tr>
+    <tr><td>Major felony complaints, 2025</td><td>121,756</td><td>121,542</td><td><a href="https://www.nyc.gov/site/nypd/news/PR001/nypd-safest-year-ever-gun-violence-fewest-shooting-incidents-shooting-victims">NYPD, January 2026</a></td></tr>
+    <tr><td>Major felony complaints, 2024</td><td>123,862</td><td>123,744 (original); 125,026 (revised)</td><td><a href="https://www.nyc.gov/site/nypd/news/pr001/crime-down-across-new-york-city-in-2024">NYPD, January 2025</a></td></tr>
+    <tr><td>Shooting incidents, 2025</td><td>688</td><td>688</td><td><a href="https://www.nyc.gov/site/nypd/news/PR001/nypd-safest-year-ever-gun-violence-fewest-shooting-incidents-shooting-victims">NYPD, January 2026</a></td></tr>
+    <tr><td>Shooting incidents, 2024</td><td>904</td><td>904</td><td>Same</td></tr>
+    <tr><td>Residential evictions, 2025</td><td>17,791</td><td>17,746</td><td><a href="https://www.nyc.gov/assets/hra/downloads/pdf/services/civiljustice/FY25-OCJ-Annual-Report-Addendum.pdf">HRA Office of Civil Justice</a></td></tr>
+    <tr><td>Residential evictions, 2024</td><td>15,461</td><td>15,566</td><td>Same</td></tr>
+    <tr><td>HPD class C violations, 2025</td><td>281,049</td><td>279,136</td><td><a href="https://www.nyc.gov/assets/hpd/downloads/pdfs/services/certification-of-corrections-cy25.pdf">HPD certification of corrections report, 2025</a></td></tr>
+    <tr><td>HPD class C violations, 2024</td><td>301,303</td><td>298,043</td><td>Same</td></tr>
+  </table>
+  <p>Small gaps are expected: agencies revise their figures after publishing, and NYPD revised past rape counts after New York broadened the legal definition of rape in September 2024, while its open data was not revised. Arrests, crashes and the 311 indicators have no published citywide total to check against; for those, the build's citywide figure equals a direct count of the same rows in the City's table.</p>
+  <h3>Reading the charts</h3>
+  <ul>
+    <li><strong>Separate charts</strong> give each indicator its own scale, stacked on a shared timeline. Hovering any chart shows the same month on all of them.</li>
+    <li><strong>On one scale</strong> sets each indicator's average in a base year to 100 and plots change from there. There is never a chart with two y-axes, the easiest way to make unrelated lines look connected.</li>
+    <li><strong>12-month total</strong> (the default) adds up the 12 months ending each month. It removes seasonal swings (no-heat complaints in winter, noise in summer) and steadies small district counts. "Each month" shows the raw monthly count.</li>
+    <li>A month the data hasn't finished covering is drawn dashed and called incomplete. Y-axes start at zero, with a checkbox to fit them to the data instead.</li>
+    <li>Counts are not adjusted for population. Comparing one place's lines over time doesn't need it, but comparing districts with each other does, which is the next step for this page.</li>
+    <li>Two lines moving together doesn't mean one causes the other. Many of these measures rise and fall with the same things: season, police deployment, how readily people call 311.</li>
   </ul>
 
   <h2>Favorites</h2>

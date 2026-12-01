@@ -1,0 +1,365 @@
+{
+ "districts": [
+  {
+   "cd": "101",
+   "boro": "Manhattan",
+   "num": 1,
+   "name": "Battery Park City, Tribeca"
+  },
+  {
+   "cd": "102",
+   "boro": "Manhattan",
+   "num": 2,
+   "name": "Greenwich Village, Soho"
+  },
+  {
+   "cd": "103",
+   "boro": "Manhattan",
+   "num": 3,
+   "name": "Lower East Side, Chinatown"
+  },
+  {
+   "cd": "104",
+   "boro": "Manhattan",
+   "num": 4,
+   "name": "Chelsea, Clinton"
+  },
+  {
+   "cd": "105",
+   "boro": "Manhattan",
+   "num": 5,
+   "name": "Midtown Business District"
+  },
+  {
+   "cd": "106",
+   "boro": "Manhattan",
+   "num": 6,
+   "name": "Stuyvesant Town, Turtle Bay"
+  },
+  {
+   "cd": "107",
+   "boro": "Manhattan",
+   "num": 7,
+   "name": "West Side, Upper West Side"
+  },
+  {
+   "cd": "108",
+   "boro": "Manhattan",
+   "num": 8,
+   "name": "Upper East Side"
+  },
+  {
+   "cd": "109",
+   "boro": "Manhattan",
+   "num": 9,
+   "name": "Manhattanville, Hamilton Heights"
+  },
+  {
+   "cd": "110",
+   "boro": "Manhattan",
+   "num": 10,
+   "name": "Central Harlem"
+  },
+  {
+   "cd": "111",
+   "boro": "Manhattan",
+   "num": 11,
+   "name": "East Harlem"
+  },
+  {
+   "cd": "112",
+   "boro": "Manhattan",
+   "num": 12,
+   "name": "Washington Heights, Inwood"
+  },
+  {
+   "cd": "201",
+   "boro": "Bronx",
+   "num": 1,
+   "name": "Melrose, Mott Haven, Port Morris"
+  },
+  {
+   "cd": "202",
+   "boro": "Bronx",
+   "num": 2,
+   "name": "Hunts Point, Longwood"
+  },
+  {
+   "cd": "203",
+   "boro": "Bronx",
+   "num": 3,
+   "name": "Morrisania, Crotona Park East"
+  },
+  {
+   "cd": "204",
+   "boro": "Bronx",
+   "num": 4,
+   "name": "Highbridge, Concourse Village"
+  },
+  {
+   "cd": "205",
+   "boro": "Bronx",
+   "num": 5,
+   "name": "University Hts., Fordham, Mt. Hope"
+  },
+  {
+   "cd": "206",
+   "boro": "Bronx",
+   "num": 6,
+   "name": "East Tremont, Belmont"
+  },
+  {
+   "cd": "207",
+   "boro": "Bronx",
+   "num": 7,
+   "name": "Bedford Park, Norwood, Fordham"
+  },
+  {
+   "cd": "208",
+   "boro": "Bronx",
+   "num": 8,
+   "name": "Riverdale, Kingsbridge, Marble Hill"
+  },
+  {
+   "cd": "209",
+   "boro": "Bronx",
+   "num": 9,
+   "name": "Soundview, Parkchester"
+  },
+  {
+   "cd": "210",
+   "boro": "Bronx",
+   "num": 10,
+   "name": "Throgs Nk., Co-op City, Pelham Bay"
+  },
+  {
+   "cd": "211",
+   "boro": "Bronx",
+   "num": 11,
+   "name": "Pelham Pkwy, Morris Park, Laconia"
+  },
+  {
+   "cd": "212",
+   "boro": "Bronx",
+   "num": 12,
+   "name": "Wakefield, Williamsbridge"
+  },
+  {
+   "cd": "301",
+   "boro": "Brooklyn",
+   "num": 1,
+   "name": "Williamsburg, Greenpoint"
+  },
+  {
+   "cd": "302",
+   "boro": "Brooklyn",
+   "num": 2,
+   "name": "Brooklyn Heights, Fort Greene"
+  },
+  {
+   "cd": "303",
+   "boro": "Brooklyn",
+   "num": 3,
+   "name": "Bedford Stuyvesant"
+  },
+  {
+   "cd": "304",
+   "boro": "Brooklyn",
+   "num": 4,
+   "name": "Bushwick"
+  },
+  {
+   "cd": "305",
+   "boro": "Brooklyn",
+   "num": 5,
+   "name": "East New York, Starrett City"
+  },
+  {
+   "cd": "306",
+   "boro": "Brooklyn",
+   "num": 6,
+   "name": "Park Slope, Carroll Gardens"
+  },
+  {
+   "cd": "307",
+   "boro": "Brooklyn",
+   "num": 7,
+   "name": "Sunset Park, Windsor Terrace"
+  },
+  {
+   "cd": "308",
+   "boro": "Brooklyn",
+   "num": 8,
+   "name": "Crown Heights North"
+  },
+  {
+   "cd": "309",
+   "boro": "Brooklyn",
+   "num": 9,
+   "name": "Crown Heights South, Wingate"
+  },
+  {
+   "cd": "310",
+   "boro": "Brooklyn",
+   "num": 10,
+   "name": "Bay Ridge, Dyker Heights"
+  },
+  {
+   "cd": "311",
+   "boro": "Brooklyn",
+   "num": 11,
+   "name": "Bensonhurst, Bath Beach"
+  },
+  {
+   "cd": "312",
+   "boro": "Brooklyn",
+   "num": 12,
+   "name": "Borough Park, Ocean Parkway"
+  },
+  {
+   "cd": "313",
+   "boro": "Brooklyn",
+   "num": 13,
+   "name": "Coney Island, Brighton Beach"
+  },
+  {
+   "cd": "314",
+   "boro": "Brooklyn",
+   "num": 14,
+   "name": "Flatbush, Midwood"
+  },
+  {
+   "cd": "315",
+   "boro": "Brooklyn",
+   "num": 15,
+   "name": "Sheepshead Bay, Gerritsen Beach"
+  },
+  {
+   "cd": "316",
+   "boro": "Brooklyn",
+   "num": 16,
+   "name": "Brownsville, Ocean Hill"
+  },
+  {
+   "cd": "317",
+   "boro": "Brooklyn",
+   "num": 17,
+   "name": "East Flatbush, Rugby, Farragut"
+  },
+  {
+   "cd": "318",
+   "boro": "Brooklyn",
+   "num": 18,
+   "name": "Canarsie, Flatlands"
+  },
+  {
+   "cd": "401",
+   "boro": "Queens",
+   "num": 1,
+   "name": "Astoria, Long Island City"
+  },
+  {
+   "cd": "402",
+   "boro": "Queens",
+   "num": 2,
+   "name": "Sunnyside, Woodside"
+  },
+  {
+   "cd": "403",
+   "boro": "Queens",
+   "num": 3,
+   "name": "Jackson Heights, North Corona"
+  },
+  {
+   "cd": "404",
+   "boro": "Queens",
+   "num": 4,
+   "name": "Elmhurst, South Corona"
+  },
+  {
+   "cd": "405",
+   "boro": "Queens",
+   "num": 5,
+   "name": "Ridgewood, Glendale, Maspeth"
+  },
+  {
+   "cd": "406",
+   "boro": "Queens",
+   "num": 6,
+   "name": "Forest Hills, Rego Park"
+  },
+  {
+   "cd": "407",
+   "boro": "Queens",
+   "num": 7,
+   "name": "Flushing, Bay Terrace"
+  },
+  {
+   "cd": "408",
+   "boro": "Queens",
+   "num": 8,
+   "name": "Fresh Meadows, Briarwood"
+  },
+  {
+   "cd": "409",
+   "boro": "Queens",
+   "num": 9,
+   "name": "Woodhaven, Richmond Hill"
+  },
+  {
+   "cd": "410",
+   "boro": "Queens",
+   "num": 10,
+   "name": "Ozone Park, Howard Beach"
+  },
+  {
+   "cd": "411",
+   "boro": "Queens",
+   "num": 11,
+   "name": "Bayside, Douglaston, Little Neck"
+  },
+  {
+   "cd": "412",
+   "boro": "Queens",
+   "num": 12,
+   "name": "Jamaica, St. Albans, Hollis"
+  },
+  {
+   "cd": "413",
+   "boro": "Queens",
+   "num": 13,
+   "name": "Queens Village, Rosedale"
+  },
+  {
+   "cd": "414",
+   "boro": "Queens",
+   "num": 14,
+   "name": "The Rockaways, Broad Channel"
+  },
+  {
+   "cd": "501",
+   "boro": "Staten Island",
+   "num": 1,
+   "name": "Stapleton, Port Richmond"
+  },
+  {
+   "cd": "502",
+   "boro": "Staten Island",
+   "num": 2,
+   "name": "New Springville, South Beach"
+  },
+  {
+   "cd": "503",
+   "boro": "Staten Island",
+   "num": 3,
+   "name": "Tottenville, Woodrow, Great Kills"
+  }
+ ],
+ "boroughs": {
+  "1": "Manhattan",
+  "2": "Bronx",
+  "3": "Brooklyn",
+  "4": "Queens",
+  "5": "Staten Island"
+ }
+}

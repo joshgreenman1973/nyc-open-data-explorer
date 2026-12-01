@@ -1,0 +1,171 @@
+{
+  "_readme": "Hand-checked indicators for compare.html. Each is counted by month and community district by build/indicators.py. geo.kind: 'region' = the portal's own community-district column (point-in-polygon done by Socrata); 'board' = the agency's community-board field; 'points' = latitude/longitude matched to district shapes here. A source with stitch_to ends where that dataset begins (NYPD historic + year-to-date tables).",
+  "indicators": [
+    {
+      "id": "major-felonies",
+      "label": "Major felony complaints",
+      "short": "Major felonies",
+      "topic": "Public safety",
+      "unit": "complaints",
+      "what": "Crime complaints NYPD recorded for the seven major felonies: murder and non-negligent manslaughter, rape, robbery, felony assault, burglary, grand larceny and grand larceny of a motor vehicle. Dated by the day the complaint was reported.",
+      "caveats": [
+        "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+        "New York broadened the legal definition of rape in September 2024, so rape complaints rise from then on. NYPD has revised its published past totals to the new definition; this open data has not been revised, so earlier years here run slightly below NYPD's current figures.",
+        "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
+      ],
+      "sources": [
+        {"dataset": "qgea-i56i", "date": "rpt_dt", "from": "2006-01-01", "stitch_to": "5uac-w243",
+         "where": "ofns_desc in ('MURDER & NON-NEGL. MANSLAUGHTER','RAPE','ROBBERY','FELONY ASSAULT','BURGLARY','GRAND LARCENY','GRAND LARCENY OF MOTOR VEHICLE')",
+         "geo": {"kind": "region"}},
+        {"dataset": "5uac-w243", "date": "rpt_dt",
+         "where": "ofns_desc in ('MURDER & NON-NEGL. MANSLAUGHTER','RAPE','ROBBERY','FELONY ASSAULT','BURGLARY','GRAND LARCENY','GRAND LARCENY OF MOTOR VEHICLE')",
+         "geo": {"kind": "region"}}
+      ]
+    },
+    {
+      "id": "shootings",
+      "label": "Shooting incidents",
+      "short": "Shootings",
+      "topic": "Public safety",
+      "unit": "incidents",
+      "what": "Shooting incidents NYPD recorded, one per incident regardless of how many people were hit. Dated by the day of the shooting.",
+      "caveats": [
+        "Small numbers: many districts have zero or one shooting in a month, so month-to-month swings in a single district mean little. Use the 12-month view.",
+        "The table's latitude and longitude columns are swapped; the build corrects that before matching shootings to districts."
+      ],
+      "sources": [
+        {"dataset": "5ucz-vwe8", "date": "occur_date", "from": "2006-01-01",
+         "geo": {"kind": "points", "lat": "latitude", "lon": "longitude"}}
+      ]
+    },
+    {
+      "id": "arrests",
+      "label": "Arrests",
+      "short": "Arrests",
+      "topic": "Public safety",
+      "unit": "arrests",
+      "what": "Every arrest NYPD made, for any charge. Dated by the day of the arrest.",
+      "caveats": [
+        "Arrests measure police activity as much as crime: they rise and fall with enforcement priorities.",
+        "NYPD's current-year table is updated quarterly."
+      ],
+      "sources": [
+        {"dataset": "8h9b-rp9u", "date": "arrest_date", "from": "2006-01-01", "stitch_to": "uip8-fykc", "geo": {"kind": "region"}},
+        {"dataset": "uip8-fykc", "date": "arrest_date", "geo": {"kind": "region"}}
+      ]
+    },
+    {
+      "id": "crashes",
+      "label": "Motor vehicle crashes",
+      "short": "Crashes",
+      "topic": "Streets",
+      "unit": "crashes",
+      "what": "Crashes reported to NYPD on the MV-104 form: every crash with an injury or death, or at least $1,000 in damage. Dated by the day of the crash.",
+      "caveats": [
+        "About one crash in nine has no usable location and counts only toward the citywide total.",
+        "Crashes on highways are matched to whichever district the location falls in."
+      ],
+      "sources": [
+        {"dataset": "h9gi-nx95", "date": "crash_date", "from": "2012-07-01",
+         "geo": {"kind": "points", "lat": "latitude", "lon": "longitude"}}
+      ]
+    },
+    {
+      "id": "noise-311",
+      "label": "Noise complaints to 311",
+      "short": "Noise (311)",
+      "topic": "Quality of life",
+      "unit": "complaints",
+      "what": "311 noise complaints about homes, streets and sidewalks, businesses, vehicles, parks and houses of worship. Excludes helicopter noise. The same complaint types as the disorder index's noise strand.",
+      "caveats": [
+        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+      ],
+      "sources": [
+        {"dataset": "erm2-nwe9", "date": "created_date", "from": "2020-01-01", "geo": {"kind": "region"},
+         "split": {"field": "complaint_type", "values": ["Noise - Residential", "Noise - Street/Sidewalk", "Noise - Commercial", "Noise - Vehicle", "Noise", "Noise - Park", "Noise - House of Worship"]}}
+      ]
+    },
+    {
+      "id": "rodents-311",
+      "label": "Rat and rodent complaints to 311",
+      "short": "Rodents (311)",
+      "topic": "Quality of life",
+      "unit": "complaints",
+      "what": "311 complaints about rat and mouse sightings and conditions attracting rodents (complaint type: Rodent).",
+      "caveats": [
+        "Complaints, not inspections: the disorder index found districts where inspectors find many rats but residents rarely call, and the reverse.",
+        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+      ],
+      "sources": [
+        {"dataset": "erm2-nwe9", "date": "created_date", "from": "2020-01-01", "geo": {"kind": "region"},
+         "split": {"field": "complaint_type", "values": ["Rodent"]}}
+      ]
+    },
+    {
+      "id": "homeless-311",
+      "label": "Street homelessness complaints to 311",
+      "short": "Street homelessness (311)",
+      "topic": "Quality of life",
+      "unit": "complaints",
+      "what": "311 reports of encampments and requests for outreach to homeless people in public places (complaint types: Encampment, Homeless Person Assistance).",
+      "caveats": [
+        "Counts calls, not people. Outreach campaigns and encampment sweeps can change how often people call.",
+        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+      ],
+      "sources": [
+        {"dataset": "erm2-nwe9", "date": "created_date", "from": "2020-01-01", "geo": {"kind": "region"},
+         "split": {"field": "complaint_type", "values": ["Encampment", "Homeless Person Assistance"]}}
+      ]
+    },
+    {
+      "id": "heat-311",
+      "label": "No-heat and no-hot-water complaints to 311",
+      "short": "No heat (311)",
+      "topic": "Housing",
+      "unit": "complaints",
+      "what": "311 complaints that an apartment has no heat or no hot water (complaint type: HEAT/HOT WATER), which go to the Department of Housing Preservation and Development.",
+      "caveats": [
+        "Strongly seasonal: most come during heat season, Oct. 1 to May 31. Use the 12-month view to compare years.",
+        "One building outage can produce dozens of complaints from different tenants.",
+        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+      ],
+      "sources": [
+        {"dataset": "erm2-nwe9", "date": "created_date", "from": "2020-01-01", "geo": {"kind": "region"},
+         "split": {"field": "complaint_type", "values": ["HEAT/HOT WATER"]}}
+      ]
+    },
+    {
+      "id": "hpd-class-c",
+      "label": "Immediately hazardous housing violations",
+      "short": "Class C violations",
+      "topic": "Housing",
+      "unit": "violations",
+      "what": "Class C housing code violations — the immediately hazardous category, such as no heat or hot water, lead-based paint, rodents or missing window guards — issued by HPD inspectors. Dated by the day the violation notice was issued. District is HPD's own community-board field.",
+      "caveats": [
+        "Violations follow inspections, and inspections mostly follow tenant complaints, so this also reflects who complains.",
+        "A single building can receive hundreds of violations at once."
+      ],
+      "sources": [
+        {"dataset": "wvxf-dwi5", "date": "novissueddate", "from": "2010-01-01", "where": "class = 'C'",
+         "geo": {"kind": "board", "boro": "boroid", "board": "communityboard"}}
+      ]
+    },
+    {
+      "id": "evictions",
+      "label": "Residential evictions",
+      "short": "Evictions",
+      "topic": "Housing",
+      "unit": "evictions",
+      "what": "Residential evictions carried out by City marshals (possessions and ejectments). Dated by the day the eviction was executed. District is the community-board field in the marshals' data.",
+      "caveats": [
+        "Counts evictions carried out, not cases filed. Most cases never reach this point.",
+        "Pandemic moratoriums stopped nearly all evictions from March 2020 to January 2022."
+      ],
+      "sources": [
+        {"dataset": "6z8x-wfk4", "date": "executed_date", "from": "2017-01-01", "where": "residential_commercial_ind = 'Residential'",
+         "geo": {"kind": "board", "boro": "borough", "board": "community_board"}}
+      ]
+    }
+  ]
+}
