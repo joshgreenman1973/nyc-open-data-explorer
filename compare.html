@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Compare — NYC Open Data Explorer</title>
-<meta name="description" content="Put City measures side by side over time, for New York City, a borough or any of the 59 community districts, counted by month from the City's own open data.">
+<meta name="description" content="Put City measures side by side over time, or plot the 59 community districts against each other per resident, counted from the City's own open data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -62,6 +62,17 @@
   .cp-def ul { margin: 0 0 8px; padding-left: 18px; color: var(--ink-soft); }
   .cp-def li { margin-bottom: 4px; line-height: 1.45; }
   .cp-def .src { font-size: 12.5px; color: var(--ink-mute); }
+  .cp-rho { font-size: 13px; color: var(--ink-soft); margin: 4px 0 4px; max-width: 820px; }
+  .cp-axt { font-size: 11.5px; fill: var(--ink-soft); font-weight: 500; }
+  .cp-plab { font-size: 11px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+  .cp-blab { font-size: 11px; fill: var(--ink-soft); text-anchor: end; }
+  .cp-blab.hl { fill: var(--ink); font-weight: 600; }
+  .cp-bval { font-size: 11px; fill: var(--ink); font-variant-numeric: tabular-nums; }
+  .cp-dlegend i.dot { width: 10px; height: 10px; border-radius: 50%; background: #2a78d6; }
+  .cp-dlegend i.dot.open { background: var(--surface); border: 2px solid #2a78d6; width: 10px; height: 10px; box-sizing: border-box; }
+  .cp-dlegend i.dot.hl { background: #eb6834; }
+  .cp-dlegend i.dot.sm { width: 6px; height: 6px; opacity: .7; }
+  .cp-dlegend i.dot.lg { width: 14px; height: 14px; opacity: .7; margin-left: -2px; }
   .cp-foot { font-size: 12.5px; color: var(--ink-mute); max-width: 760px; margin: 10px 0 40px; }
   @media (max-width: 640px) {
     .cp-controls { position: static; }

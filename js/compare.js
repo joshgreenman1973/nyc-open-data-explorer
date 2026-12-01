@@ -9,7 +9,8 @@
   const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const AP_MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
-  const DEFAULT = { ids: ["major-felonies", "arrests", null], place: "city", view: "sep", roll: true, since: "all", zero: true, base: null };
+  const DEFAULT = { ids: ["major-felonies", "arrests", null], place: "city", view: "sep", roll: true, since: "all", zero: true, base: null,
+    mode: "time", period: "last", rate: true, jobs: true };
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = (n) => (n == null || !isFinite(n) ? "–" : Math.round(n).toLocaleString("en-US"));
@@ -21,6 +22,8 @@
     if (a >= 1e3) return +(n / 1e3).toFixed(1) + "K";
     return String(+n.toFixed(a < 10 && !Number.isInteger(n) ? 1 : 0));
   }
+  // "Class C violations" -> "class C violations"; leaves "HPD ..." alone
+  const lowerFirst = (t) => (/^[A-Z][a-z]/.test(t) ? t[0].toLowerCase() + t.slice(1) : t);
   const monthLabel = (k) => `${MONTHS[+k.slice(5, 7) - 1]} ${k.slice(0, 4)}`;
   const dayLabel = (iso) => `${AP_MON[+iso.slice(5, 7) - 1]} ${+iso.slice(8, 10)}, ${iso.slice(0, 4)}`;
   function addMonths(ym, n) {
@@ -31,7 +34,7 @@
   function monthRange(a, b) { const out = []; for (let c = a; c <= b; c = addMonths(c, 1)) out.push(c); return out; }
 
   const st = Object.assign({}, DEFAULT, { ids: DEFAULT.ids.slice() });
-  let INDEX = null, DIST = null;
+  let INDEX = null, DIST = null, POP = null;
   const cache = new Map();
   const $ = (id) => document.getElementById(id);
 
@@ -45,6 +48,10 @@
     if (p.get("s")) st.since = p.get("s");
     if (p.get("z") === "0") st.zero = false;
     if (p.get("b")) st.base = p.get("b");
+    if (p.get("m") === "d") st.mode = "dist";
+    if (p.get("y")) st.period = p.get("y");
+    if (p.get("n") === "0") st.rate = false;
+    if (p.get("j") === "0") st.jobs = false;
   }
   function writeURL() {
     const p = new URLSearchParams();
@@ -55,6 +62,13 @@
     if (st.since !== "all") p.set("s", st.since);
     if (!st.zero) p.set("z", "0");
     if (st.base) p.set("b", st.base);
+    if (st.mode === "dist") {
+      p.set("m", "d");
+      if (st.period !== "last") p.set("y", st.period);
+      if (!st.rate) p.set("n", "0");
+      if (!st.jobs) p.set("j", "0");
+      ["v", "r", "s", "z", "b"].forEach((k) => p.delete(k));
+    }
     history.replaceState(null, "", "#" + p.toString());
   }
 
@@ -75,23 +89,38 @@
   function drawControls() {
     const opt = (v, label, cur) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${esc(label)}</option>`;
     const topics = [...new Set(INDEX.indicators.map((i) => i.topic))];
+    const dist = st.mode === "dist";
+    const DLAB = ["Across", "Up", "Dot size"];
     const indSelect = (slot) => {
       const cur = st.ids[slot];
       const taken = st.ids.filter((x, j) => x && j !== slot);
-      return `<label>Indicator ${slot + 1}<span class="cp-ind"><span class="sw" style="background:${COLORS[slot]}"></span><select data-slot="${slot}">
+      return `<label>${dist ? DLAB[slot] : `Indicator ${slot + 1}`}<span class="cp-ind">${dist ? "" : `<span class="sw" style="background:${COLORS[slot]}"></span>`}<select data-slot="${slot}">
         ${slot > 0 ? opt("", "None", cur || "") : ""}
         ${topics.map((t) => `<optgroup label="${esc(t)}">${INDEX.indicators.filter((i) => i.topic === t).map((i) => `<option value="${esc(i.id)}"${i.id === cur ? " selected" : ""}${taken.includes(i.id) ? " disabled" : ""}>${esc(i.short)}</option>`).join("")}</optgroup>`).join("")}
       </select></span></label>`;
     };
     const boros = Object.entries(DIST.boroughs);
-    const placeSel = `<label>Place<select id="cp-place">
-      ${opt("city", "New York City", st.place)}
+    const placeSel = `<label>${dist ? "Highlight" : "Place"}<select id="cp-place">
+      ${opt("city", dist ? "Nothing" : "New York City", st.place)}
       <optgroup label="Boroughs">${boros.map(([c, n]) => opt("boro" + c, n, st.place)).join("")}</optgroup>
       ${boros.map(([c, n]) => `<optgroup label="${esc(n)} community districts">${DIST.districts.filter((d) => d.cd[0] === c).map((d) => opt(d.cd, `${n} ${d.num}: ${d.name}`, st.place)).join("")}</optgroup>`).join("")}
     </select></label>`;
     const years = [];
     for (let y = 2006; y <= new Date().getFullYear() - 1; y++) years.push(String(y));
-    $("cp-controls").innerHTML = `
+    const modeSeg = `<label>View<span class="cp-seg" role="group" aria-label="View">
+        <button type="button" data-mode="time" aria-pressed="${!dist}">Over time</button>
+        <button type="button" data-mode="dist" aria-pressed="${dist}">Across districts</button>
+      </span></label>`;
+    if (dist) {
+      $("cp-controls").innerHTML = `${modeSeg}
+        ${[0, 1, 2].map(indSelect).join("")}
+        ${placeSel}
+        <label>Measure<span class="cp-seg" role="group" aria-label="Per resident or total">
+          <button type="button" data-rate="1" aria-pressed="${st.rate}">Per resident</button>
+          <button type="button" data-rate="0" aria-pressed="${!st.rate}">Total count</button>
+        </span></label>
+        <label>Period<select id="cp-period">${(DPERIODS || []).map((p) => opt(p.key, p.label, st.period)).join("")}</select></label>`;
+    } else $("cp-controls").innerHTML = `${modeSeg}
       ${[0, 1, 2].map(indSelect).join("")}
       ${placeSel}
       <label>Show<span class="cp-seg" role="group" aria-label="Chart layout">
@@ -109,6 +138,12 @@
       st.base = null; update();
     }));
     $("cp-place").addEventListener("change", (e) => { st.place = e.target.value; update(); });
+    $("cp-controls").querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => { st.mode = b.dataset.mode; update(); }));
+    if (dist) {
+      $("cp-period").addEventListener("change", (e) => { st.period = e.target.value; update(); });
+      $("cp-controls").querySelectorAll("[data-rate]").forEach((b) => b.addEventListener("click", () => { st.rate = b.dataset.rate === "1"; update(); }));
+      return;
+    }
     $("cp-since").addEventListener("change", (e) => { st.since = e.target.value; st.base = null; update(); });
     $("cp-controls").querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => { st.view = b.dataset.view; update(); }));
     $("cp-controls").querySelectorAll("[data-roll]").forEach((b) => b.addEventListener("click", () => { st.roll = b.dataset.roll === "1"; update(); }));
@@ -148,16 +183,27 @@
   }
 
   // ---------- Update ----------
+  let DPERIODS = null;
   async function update() {
-    writeURL();
-    drawControls();
+    if (st.mode === "dist" && !st.ids[1] && st.ids[2]) { st.ids[1] = st.ids[2]; st.ids[2] = null; }
     const ids = st.ids.filter(Boolean);
     $("cp-status").textContent = "Loading…";
     let docs;
-    try { docs = await Promise.all(ids.map(getInd)); }
-    catch (e) { $("cp-status").textContent = `Couldn't load the data (${e.message}).`; return; }
+    try {
+      docs = await Promise.all(ids.map(getInd));
+      if (st.mode === "dist" && !POP) POP = await fetch("data/indicators/population.json").then((r) => { if (!r.ok) throw new Error(`population: HTTP ${r.status}`); return r.json(); });
+    } catch (e) { writeURL(); drawControls(); $("cp-status").textContent = `Couldn't load the data (${e.message}).`; return; }
     const slots = st.ids.map((id) => (id ? docs[ids.indexOf(id)] : null));
     const active = slots.map((d, i) => d && { doc: d, slot: i }).filter(Boolean);
+    if (st.mode === "dist") {
+      DPERIODS = distPeriods(active.map((a) => a.doc));
+      if (!DPERIODS.some((p) => p.key === st.period)) st.period = "last";
+      writeURL(); drawControls();
+      $("cp-zero-wrap").innerHTML = "";
+      return drawDistricts(active);
+    }
+    writeURL();
+    drawControls();
 
     // time domain: union for separate charts, overlap for one scale
     const starts = active.map((a) => a.doc.start), ends = active.map((a) => a.doc.end);
@@ -199,7 +245,7 @@
     if (st.view === "idx") notes.push(`“On one scale” sets each indicator's average in the base year to 100, so the lines show change, not size. 120 means 20% above that indicator's own base-year level. Only the months all ${series.length > 1 ? "selected indicators" : "of it"} cover are shown.`);
     if (/^\d{3}$/.test(st.place)) {
       const low = series.filter((s) => (s.doc.share_in_districts || 1) < 0.97);
-      if (low.length) notes.push(`For a single district: ${low.map((s) => `${Math.round(100 * (1 - s.doc.share_in_districts))}% of ${esc(s.doc.short.toLowerCase())} records have no district (no location, or a place outside the 59 districts)`).join("; ")}, so district counts run slightly low.`);
+      if (low.length) notes.push(`For a single district: ${low.map((s) => `${Math.round(100 * (1 - s.doc.share_in_districts))}% of ${esc(lowerFirst(s.doc.short))} records have no district (no location, or a place outside the 59 districts)`).join("; ")}, so district counts run slightly low.`);
     }
     $("cp-notes").innerHTML = notes.map((n) => `<p>${n}</p>`).join("");
   }
@@ -368,6 +414,259 @@
     series.forEach((s, k) => { s.idx = rows[k].idx; });
   }
 
+  // ---------- Across districts ----------
+  const completeEnd = (doc) => (partialInfo(doc) ? addMonths(doc.end, -1) : doc.end);
+  function distPeriods(docs) {
+    const start = docs.map((d) => d.start).sort().slice(-1)[0];
+    const end = docs.map(completeEnd).sort()[0];
+    const out = [];
+    if (addMonths(end, -11) >= start) out.push({ key: "last", label: `Latest 12 months, to ${monthLabel(end)}`, from: addMonths(end, -11), to: end });
+    for (let y = +end.slice(0, 4); y >= +start.slice(0, 4); y--) {
+      if (`${y}-01` >= start && `${y}-12` <= end) out.push({ key: String(y), label: String(y), from: `${y}-01`, to: `${y}-12` });
+    }
+    return out;
+  }
+  function windowSum(doc, key, from, to) {
+    const own = monthRange(doc.start, doc.end), arr = doc.series[key];
+    if (!arr) return null;
+    let s = 0;
+    for (let i = 0; i < own.length; i++) if (own[i] >= from && own[i] <= to) { if (arr[i] == null) return null; s += arr[i]; }
+    return s;
+  }
+  function ranks(v) {
+    const idx = v.map((x, i) => [x, i]).sort((a, b) => a[0] - b[0]), r = new Array(v.length);
+    for (let i = 0; i < idx.length;) { let j = i; while (j + 1 < idx.length && idx[j + 1][0] === idx[i][0]) j++; for (let k = i; k <= j; k++) r[idx[k][1]] = (i + j) / 2 + 1; i = j + 1; }
+    return r;
+  }
+  function spearman(a, b) {
+    const ra = ranks(a), rb = ranks(b), n = a.length, ma = (n + 1) / 2;
+    let num = 0, da = 0, db = 0;
+    for (let i = 0; i < n; i++) { num += (ra[i] - ma) * (rb[i] - ma); da += (ra[i] - ma) ** 2; db += (rb[i] - ma) ** 2; }
+    return da && db ? num / Math.sqrt(da * db) : 0;
+  }
+  const isJobs = (cd) => POP.districts[cd] && POP.districts[cd].jobs > POP.districts[cd].residents;
+  const dLabel = (d) => `${d.boro} ${d.num}`;
+  const listWords = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
+
+  function drawDistricts(active) {
+    const per = DPERIODS.find((p) => p.key === st.period);
+    const host = $("cp-charts");
+    if (!per) {
+      $("cp-status").textContent = "These indicators don't share 12 complete months, so there's no common period to compare.";
+      host.innerHTML = ""; $("cp-notes").innerHTML = ""; $("cp-tools").innerHTML = ""; drawDefs(active); return;
+    }
+    // one measure per indicator: count, and rate per 1,000 (or per 100,000 when typical rates are under one per 1,000)
+    const ms = active.map((a) => {
+      const counts = DIST.districts.map((d) => windowSum(a.doc, d.cd, per.from, per.to));
+      const r1k = DIST.districts.map((d, i) => (counts[i] == null ? null : (1000 * counts[i]) / POP.districts[d.cd].residents));
+      const sorted = r1k.filter((x) => x != null).sort((x, y) => x - y);
+      const per100k = sorted.length && sorted[Math.floor(sorted.length / 2)] < 1;
+      const mult = per100k ? 100 : 1;
+      return Object.assign({}, a, { counts, rates: r1k.map((x) => (x == null ? null : x * mult)), base: per100k ? "100,000" : "1,000" });
+    });
+    const val = (m, i) => (st.rate ? m.rates[i] : m.counts[i]);
+    const unitTxt = (m) => (st.rate ? `${m.doc.unit} per ${m.base} residents` : `${m.doc.unit}`);
+    const fmtV = (m, v) => (v == null ? "–" : st.rate ? (v < 10 ? fmt1(v) : fmt(v)) : fmt(v));
+    const rows = DIST.districts.map((d, i) => ({ d, i, jobs: isJobs(d.cd), vals: ms.map((m) => val(m, i)) }))
+      .filter((r) => r.vals.every((v) => v != null))
+      .filter((r) => st.jobs || !st.rate || !r.jobs);
+    const jobsList = DIST.districts.filter((d) => isJobs(d.cd));
+    const periodTxt = per.key === "last" ? `${monthLabel(per.from)} to ${monthLabel(per.to)}` : `${per.key}`;
+    $("cp-status").textContent = `${rows.length === 59 ? "The 59" : rows.length + " of the 59"} community districts, ${per.key === "last" ? periodTxt : "in " + periodTxt}. ${st.rate ? "Rates use each district's 2020 census population." : "Total counts, not adjusted for population."}`;
+
+    // notes
+    const notes = [];
+    if (st.rate) notes.push(`${listWords(jobsList.map(dLabel))} have more jobs than residents, so commuters and visitors push their per-resident rates up. They're drawn as open circles.`);
+    else notes.push("Totals mostly track how many people live and work in a district. “Per resident” is usually the fairer comparison.");
+    const low = ms.filter((m) => (m.doc.share_in_districts || 1) < 0.97);
+    if (low.length) notes.push(`${low.map((m) => `${Math.round(100 * (1 - m.doc.share_in_districts))}% of ${esc(lowerFirst(m.doc.short))} records have no district`).join("; ")}, so district figures run low and the districts don't add up to the citywide total.`);
+    if (ms.some((m) => m.doc.id.endsWith("-311"))) notes.push("311 indicators count complaints, not conditions. They partly measure who is likely to call.");
+    $("cp-notes").innerHTML = notes.map((n) => `<p>${n}</p>`).join("");
+
+    const hl = st.place;
+    const hlMatch = (d) => (hl === "city" ? false : hl.startsWith("boro") ? d.cd[0] === hl.slice(4) : d.cd === hl);
+    const dimOthers = hl.startsWith("boro");
+
+    if (ms.length === 1) drawBars(host, ms[0], rows, val, unitTxt, fmtV, hlMatch, dimOthers);
+    else drawScatter(host, ms, rows, unitTxt, fmtV, hlMatch, dimOthers);
+
+    if (st.rate) {
+      const w = $("cp-zero-wrap");
+      w.innerHTML = `<label class="cp-zero"><input type="checkbox" ${st.jobs ? "checked" : ""}> Include the ${jobsList.length} districts with more jobs than residents</label>`;
+      w.querySelector("input").addEventListener("change", (e) => { st.jobs = e.target.checked; update(); });
+    }
+    drawDistTools(ms, rows, per, unitTxt);
+    drawDefs(ms);
+  }
+
+  const axTitle = (m) => (st.rate ? `${m.doc.short} per ${m.base} residents` : `${m.doc.short}, total`);
+  function axisTicks(max) { const t = niceTicks(0, max || 1, 5); return { ticks: t, top: t[t.length - 1] }; }
+
+  function drawScatter(host, ms, rows, unitTxt, fmtV, hlMatch, dimOthers) {
+    const [mx, my, mz] = ms;
+    const xs = rows.map((r) => r.vals[0]), ys = rows.map((r) => r.vals[1]);
+    const rho = rows.length > 4 ? spearman(xs, ys) : null;
+    const a = rho == null ? 0 : Math.abs(rho);
+    const how = a < 0.4 ? "loosely" : a < 0.7 ? "moderately" : "closely";
+    const rel = a < 0.2 ? "barely move together" : rho < 0 ? `move in opposite directions, ${how}` : `move together ${how}`;
+    const rhoTxt = rho == null ? "" : `Across these ${rows.length} districts, ${esc(lowerFirst(mx.doc.short))} and ${esc(lowerFirst(my.doc.short))} ${rel} (rank correlation ${rho < 0 ? "−" : ""}${Math.abs(rho).toFixed(2)}). That doesn't show that one causes the other: both often track how dense, poor or busy a district is.`;
+    host.innerHTML = `<div class="cp-chart">
+      <div class="cp-chart-head"><h3>${esc(my.doc.short)} and ${esc(lowerFirst(mx.doc.short))}${mz ? `, sized by ${esc(lowerFirst(mz.doc.short))}` : ""}</h3></div>
+      <p class="cp-rho">${rhoTxt}</p>
+      <div class="cp-legend cp-dlegend">
+        <span><i class="dot"></i>Community district</span>
+        ${st.rate && st.jobs ? `<span><i class="dot open"></i>More jobs than residents</span>` : ""}
+        ${rows.some((r) => hlMatch(r.d)) ? `<span><i class="dot hl"></i>${esc(placeName(st.place))}</span>` : ""}
+        ${mz ? `<span><i class="dot sm"></i><i class="dot lg"></i>Bigger dot: ${st.rate ? `higher ${esc(lowerFirst(mz.doc.short))} rate` : `more ${esc(lowerFirst(mz.doc.short))}`}</span>` : ""}
+      </div>
+      <div class="cp-plot"></div>
+      <div class="cp-tip" hidden></div>
+    </div>`;
+    const plot = host.querySelector(".cp-plot");
+    const W = Math.max(300, Math.round(plot.clientWidth) || 800);
+    const H = Math.round(Math.min(540, Math.max(320, W * 0.6)));
+    const m = { l: 52, r: 18, t: 12, b: 42 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const ax = axisTicks(Math.max(...xs)), ay = axisTicks(Math.max(...ys));
+    const X = (v) => m.l + (v / ax.top) * iw, Y = (v) => m.t + ih - (v / ay.top) * ih;
+    const zmax = mz ? Math.max(...rows.map((r) => r.vals[2])) : 0;
+    const R = (r) => (mz ? Math.max(2.5, 14 * Math.sqrt((r.vals[2] || 0) / (zmax || 1))) : 5);
+    const pts = rows.map((r) => ({ r, x: X(r.vals[0]), y: Y(r.vals[1]), rad: R(r), hl: hlMatch(r.d) }));
+    const order = pts.slice().sort((p, q) => (p.hl - q.hl) || (q.rad - p.rad));
+    // labels: the highlighted district, then the dots farthest out on either axis
+    const rx = ranks(xs), ry = ranks(ys);
+    const extreme = pts.map((p, i) => ({ p, s: Math.max(rx[i], ry[i]) })).sort((p, q) => q.s - p.s).map((e) => e.p);
+    const want = pts.filter((p) => p.hl && !dimOthers).concat(extreme.filter((p) => !dimOthers || p.hl).slice(0, 4));
+    const placed = [], labels = [];
+    for (const p of want) {
+      if (labels.some((l) => l.p === p)) continue;
+      const txt = dLabel(p.r.d), w = txt.length * 6.3 + 4, h = 13;
+      // right of the dot; above it when there's no room on the right
+      let lx = p.x + p.rad + 4, ly = p.y + 3.5, anchor = "start";
+      if (lx + w > m.l + iw) { anchor = "end"; lx = Math.min(p.x + w / 2, m.l + iw); ly = p.y - p.rad - 5; }
+      const x0 = anchor === "start" ? lx : lx - w;
+      const box = { x0, x1: x0 + w, y0: ly - 12.5, y1: ly + 0.5 };
+      if (placed.some((b) => !(box.x1 < b.x0 || box.x0 > b.x1 || box.y1 < b.y0 || box.y0 > b.y1))) continue;
+      placed.push(box); labels.push({ p, txt, lx, ly, anchor });
+    }
+    const dotSvg = (p) => {
+      const dim = dimOthers && !p.hl, open = p.r.jobs && st.rate, color = p.hl ? "#eb6834" : "#2a78d6";
+      return open
+        ? `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.rad.toFixed(1)}" fill="var(--surface)" stroke="${color}" stroke-width="2" opacity="${dim ? 0.22 : 1}"/>`
+        : `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.rad.toFixed(1)}" fill="${color}" fill-opacity="${mz ? 0.7 : 0.85}" stroke="var(--surface)" stroke-width="1.5" opacity="${dim ? 0.22 : 1}"/>`;
+    };
+    plot.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="Scatter plot of ${rows.length} districts; the numbers are in the table below">
+      ${ay.ticks.map((t) => `<line x1="${m.l}" x2="${m.l + iw}" y1="${Y(t)}" y2="${Y(t)}" class="${t === 0 ? "cp-base" : "cp-grid"}"/><text x="${m.l - 6}" y="${Y(t) + 3.5}" class="cp-ylab">${compact(t)}</text>`).join("")}
+      ${ax.ticks.map((t) => `${t ? `<line x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${m.t + ih}" class="cp-grid"/>` : `<line x1="${X(0)}" x2="${X(0)}" y1="${m.t}" y2="${m.t + ih}" class="cp-base"/>`}<text x="${X(t)}" y="${m.t + ih + 15}" class="cp-xlab">${compact(t)}</text>`).join("")}
+      <text x="${m.l + iw}" y="${H - 4}" class="cp-axt" text-anchor="end">${esc(axTitle(mx))} →</text>
+      <text x="${m.l + 4}" y="${m.t + 11}" class="cp-axt">↑ ${esc(axTitle(my))}</text>
+      ${order.map(dotSvg).join("")}
+      ${labels.map((l) => `<text x="${l.lx.toFixed(1)}" y="${l.ly.toFixed(1)}" text-anchor="${l.anchor}" class="cp-plab">${esc(l.txt)}</text>`).join("")}
+      <circle class="cp-ring" r="0" fill="none" stroke="var(--ink)" stroke-width="1.5" visibility="hidden"/>
+      <rect class="cp-hit" x="0" y="0" width="${W}" height="${H}" fill="transparent"/>
+    </svg>`;
+    const svg = plot.querySelector("svg"), tip = host.querySelector(".cp-tip"), ring = svg.querySelector(".cp-ring");
+    const near = (ev) => {
+      const rc = svg.getBoundingClientRect(), k = W / rc.width;
+      const x = (ev.clientX - rc.left) * k, y = (ev.clientY - rc.top) * k;
+      let best = null, bd = 1e9;
+      for (const p of pts) { const dd = Math.hypot(p.x - x, p.y - y) - p.rad; if (dd < bd) { bd = dd; best = p; } }
+      return bd < 22 ? best : null;
+    };
+    const show = (ev) => {
+      const p = near(ev);
+      if (!p) { tip.hidden = true; ring.setAttribute("visibility", "hidden"); return; }
+      ring.setAttribute("cx", p.x); ring.setAttribute("cy", p.y); ring.setAttribute("r", p.rad + 3); ring.setAttribute("visibility", "visible");
+      const pop = POP.districts[p.r.d.cd];
+      tip.innerHTML = `<strong>${esc(dLabel(p.r.d))}: ${esc(p.r.d.name)}</strong>
+        ${ms.map((mm, k) => `<div>${esc(mm.doc.short)}: ${fmtV(mm, p.r.vals[k])}${st.rate ? ` per ${mm.base} <span style="opacity:.75">(${fmt(mm.counts[p.r.i])} total)</span>` : ""}</div>`).join("")}
+        <div style="opacity:.75">${fmt(pop.residents)} residents${p.r.jobs ? `, ${fmt(pop.jobs)} jobs` : ""}</div>`;
+      tip.hidden = false;
+      const rc = svg.getBoundingClientRect(), k = rc.width / W, box = tip.parentElement.getBoundingClientRect();
+      const ox = rc.left - box.left, oy = rc.top - box.top;
+      tip.style.left = ox + Math.min(Math.max(p.x * k, 120), rc.width - 120) + "px";
+      tip.style.top = oy + p.y * k + p.rad * k + 10 + "px";
+    };
+    const hit = svg.querySelector(".cp-hit");
+    hit.addEventListener("mousemove", show);
+    hit.addEventListener("mouseleave", () => { tip.hidden = true; ring.setAttribute("visibility", "hidden"); });
+    hit.addEventListener("touchstart", (e) => show(e.touches[0]), { passive: true });
+  }
+
+  function drawBars(host, mm, rows, val, unitTxt, fmtV, hlMatch, dimOthers) {
+    const sorted = rows.slice().sort((p, q) => q.vals[0] - p.vals[0]);
+    host.innerHTML = `<div class="cp-chart">
+      <div class="cp-chart-head"><h3>${esc(mm.doc.label)}, by district</h3></div>
+      <div class="cp-sub">${esc(unitTxt(mm))}, highest first. Pick a second indicator under “Up” to plot one against the other.</div>
+      <div class="cp-plot"></div>
+      <div class="cp-tip" hidden></div>
+    </div>`;
+    const plot = host.querySelector(".cp-plot");
+    const W = Math.max(300, Math.round(plot.clientWidth) || 800);
+    const wide = W > 560, row = 15, labW = wide ? 250 : 92;
+    const m = { l: labW, r: 46, t: 20, b: 6 }, iw = W - m.l - m.r, H = m.t + sorted.length * row + m.b;
+    const ax = axisTicks(sorted.length ? sorted[0].vals[0] : 1);
+    const X = (v) => m.l + (v / ax.top) * iw;
+    const name = (d) => { const s = wide ? `${dLabel(d)}: ${d.name}` : dLabel(d); return s.length > 40 ? s.slice(0, 39) + "…" : s; };
+    plot.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="Districts ranked by ${esc(lowerFirst(mm.doc.short))}; the numbers are in the table below">
+      ${ax.ticks.map((t) => `<line x1="${X(t)}" x2="${X(t)}" y1="${m.t - 4}" y2="${H - m.b}" class="${t === 0 ? "cp-base" : "cp-grid"}"/><text x="${X(t)}" y="${m.t - 8}" class="cp-xlab">${compact(t)}</text>`).join("")}
+      ${sorted.map((r, k) => {
+        const y = m.t + k * row, hlit = hlMatch(r.d), dim = dimOthers && !hlit;
+        const w = Math.max(1, X(r.vals[0]) - m.l), color = hlit ? "#eb6834" : "#2a78d6";
+        const bar = r.jobs && st.rate
+          ? `<rect x="${m.l}" y="${y + 3}" width="${w}" height="9" rx="2" fill="var(--surface)" stroke="${color}" stroke-width="1.5"/>`
+          : `<rect x="${m.l}" y="${y + 3}" width="${w}" height="9" rx="2" fill="${color}"/>`;
+        const showVal = k === 0 || hlit;
+        return `<g opacity="${dim ? 0.25 : 1}" data-k="${k}"><text x="${m.l - 8}" y="${y + 11}" class="cp-blab${hlit ? " hl" : ""}">${esc(name(r.d))}</text>${bar}${showVal ? `<text x="${m.l + w + 5}" y="${y + 11}" class="cp-bval">${fmtV(mm, r.vals[0])}</text>` : ""}</g>`;
+      }).join("")}
+      <rect class="cp-hit" x="0" y="${m.t}" width="${W}" height="${sorted.length * row}" fill="transparent"/>
+    </svg>`;
+    const svg = plot.querySelector("svg"), tip = host.querySelector(".cp-tip");
+    const show = (ev) => {
+      const rc = svg.getBoundingClientRect(), k = W / rc.width;
+      const i = Math.floor(((ev.clientY - rc.top) * k - m.t) / row);
+      const r = sorted[i];
+      if (!r) { tip.hidden = true; return; }
+      const pop = POP.districts[r.d.cd];
+      tip.innerHTML = `<strong>${esc(dLabel(r.d))}: ${esc(r.d.name)}</strong><div>${esc(mm.doc.short)}: ${fmtV(mm, r.vals[0])}${st.rate ? ` per ${mm.base} <span style="opacity:.75">(${fmt(mm.counts[r.i])} total)</span>` : ""}</div><div style="opacity:.75">Rank ${i + 1} of ${sorted.length} · ${fmt(pop.residents)} residents${r.jobs ? `, ${fmt(pop.jobs)} jobs` : ""}</div>`;
+      tip.hidden = false;
+      const box = tip.parentElement.getBoundingClientRect(), ox = rc.left - box.left, oy = rc.top - box.top;
+      tip.style.left = ox + Math.min(Math.max(X(r.vals[0]) / k, 140), rc.width - 140) + "px";
+      tip.style.top = oy + (m.t + (i + 1) * row) / k + 6 + "px";
+    };
+    const hit = svg.querySelector(".cp-hit");
+    hit.addEventListener("mousemove", show);
+    hit.addEventListener("mouseleave", () => { tip.hidden = true; });
+    hit.addEventListener("touchstart", (e) => show(e.touches[0]), { passive: true });
+  }
+
+  function drawDistTools(ms, rows, per, unitTxt) {
+    const head = ["District", "Name", "Residents (2020)"].concat(ms.flatMap((m) => [m.doc.short + " (count)"].concat([`${m.doc.short} per ${m.base} residents`])));
+    const body = rows.slice().sort((p, q) => q.vals[ms.length > 1 ? 1 : 0] - p.vals[ms.length > 1 ? 1 : 0])
+      .map((r) => [dLabel(r.d), r.d.name + (r.jobs ? " (more jobs than residents)" : ""), POP.districts[r.d.cd].residents].concat(ms.flatMap((m) => [m.counts[r.i], m.rates[r.i] == null ? null : +m.rates[r.i].toFixed(2)])));
+    $("cp-tools").innerHTML = `<button type="button" class="link-btn" id="cp-csv">Download these numbers (CSV)</button>
+      <button type="button" class="link-btn" id="cp-link">Copy a link to this comparison</button>
+      <details id="cp-table"><summary style="cursor:pointer;color:var(--focus)">Show as a table</summary><div class="cp-tw"></div></details>`;
+    const q = (v) => (typeof v === "string" && /[",]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v == null ? "" : v);
+    $("cp-csv").addEventListener("click", () => {
+      const meta = `# 59 community districts; ${per.key === "last" ? monthLabel(per.from) + " to " + monthLabel(per.to) : per.key}; residents from the 2020 census; source: NYC Open Data via ${location.origin}${location.pathname}`;
+      const csv = [meta, head.map(q).join(",")].concat(body.map((r) => r.map(q).join(","))).join("\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+      a.download = `compare-districts-${st.ids.filter(Boolean).join("-")}-${per.key}.csv`;
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+    $("cp-link").addEventListener("click", (e) => {
+      const b = e.target, url = location.href;
+      const done = () => { b.textContent = "Copied"; setTimeout(() => { b.textContent = "Copy a link to this comparison"; }, 1200); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => window.prompt("Copy this link:", url)); else window.prompt("Copy this link:", url);
+    });
+    const det = $("cp-table");
+    det.addEventListener("toggle", () => {
+      if (!det.open) return;
+      det.querySelector(".cp-tw").innerHTML = `<table class="dr-table"><thead><tr>${head.map((h, i) => `<th class="${i > 1 ? "num" : ""}">${esc(h)}</th>`).join("")}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((v, i) => `<td class="${i > 1 ? "num" : ""}">${i < 2 ? esc(v) : (typeof v === "number" && !Number.isInteger(v) ? fmt1(v) : fmt(v))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    });
+  }
+
   // ---------- Table, CSV ----------
   function drawTools(series, M) {
     const head = ["Month"].concat(series.flatMap((s) => [s.doc.short].concat(st.view === "idx" && s.idx ? [s.doc.short + " (index)"] : [])));
@@ -427,7 +726,7 @@
     applyURL();
     const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
     const n = INDEX.indicators.length;
-    $("cp-lede").textContent = `Put up to three of these ${n < 10 ? WORDS[n] : n} City measures side by side over time, for the whole city, a borough or any of the 59 community districts. Each is counted by month from the City's own open data.`;
+    $("cp-lede").textContent = `Put up to three of these ${n < 10 ? WORDS[n] : n} City measures side by side over time, for the whole city, a borough or any of the 59 community districts, or plot the districts against each other per resident. Each is counted by month from the City's own open data.`;
     update();
     let t;
     window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(update, 200); });

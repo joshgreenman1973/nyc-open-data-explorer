@@ -15,7 +15,7 @@ Live: https://joshgreenman1973.github.io/nyc-open-data-explorer/
 - **Overdue flag** — compares each dataset's agency-declared update frequency with its actual last update
 - **Column search** — `col:bbl` finds every dataset with a BBL field; column names are also fuzzy-searched
 - **Charts** — every tabular dataset's preview opens with a chart (over time or by value), counted live by the City's API (`js/chart.js`)
-- **Compare** — up to three hand-checked indicators over time for the city, a borough or any of the 59 community districts (`compare.html`, `build/indicators.py`, `build/indicators.json`)
+- **Compare** — up to three hand-checked indicators over time for the city, a borough or any of the 59 community districts, or the 59 districts plotted against each other per resident (`compare.html`, `build/indicators.py`, `build/indicators.json`, `build/population.py`)
 - **Preview drawer** — columns, live sample rows + row count, copy-API/CSV buttons, similar datasets, recent listing changes, without leaving the page
 - **What people ask for** — the City's own log of public dataset requests (`requests.html`, plus a rail summary): what New Yorkers asked it to publish, what the agency answered and the 558 requests sitting past the City's 60-day deadline
 - Table/map twins collapsed into one card; stalled feeds flagged instead of shown as zero in the weekly cards
@@ -31,6 +31,7 @@ nyc-open-data-explorer/
 │   ├── weekly_stats.py         # "Week in city data" cards, with stall detection
 │   ├── news_match.py           # Headlines -> datasets (Google News, Bing fallback)
 │   ├── indicators.json         # Hand-edited list of compare-page indicators (what each counts, from where)
+│   ├── population.py           # One-time: 2020 residents and 2024 jobs per community district (needs CENSUS_API_KEY)
 │   └── indicators.py           # Counts each indicator by month x community district -> data/indicators/
 ├── data/
 │   ├── catalog.json            # Full archive (descriptions, columns, all fields)

@@ -1,0 +1,376 @@
+{
+ "generated": "2026-12-01",
+ "residents_source": {
+  "name": "2020 census, P.L. 94-171 redistricting data (P1_001N, total population)",
+  "url": "https://api.census.gov/data/2020/dec/pl",
+  "geography": "Census tracts added up to City Planning's Community District Tabulation Areas, using City Planning's 2020 tract equivalency",
+  "equivalency": "https://data.cityofnewyork.us/d/hm78-6dwm",
+  "city_total": 8804190,
+  "in_districts": 8803186,
+  "in_parks_and_airports": 1004
+ },
+ "jobs_source": {
+  "name": "Census Bureau LEHD Origin-Destination Employment Statistics (LODES 8), 2024, jobs by workplace",
+  "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ny/wac/ny_wac_S000_JT00_2024.csv.gz",
+  "year": 2024,
+  "city_total": 4835447,
+  "in_parks_and_airports": 59535,
+  "note": "Jobs covered by unemployment insurance plus federal civilian jobs; excludes most self-employed people."
+ },
+ "districts": {
+  "101": {
+   "residents": 78390,
+   "jobs": 368673,
+   "jobs_per_resident": 4.7,
+   "area_name": "MN01 Financial District-Tribeca (CD 1 Equivalent)"
+  },
+  "102": {
+   "residents": 92445,
+   "jobs": 180350,
+   "jobs_per_resident": 1.95,
+   "area_name": "MN02 Greenwich Village-SoHo (CD 2 Equivalent)"
+  },
+  "103": {
+   "residents": 163141,
+   "jobs": 67227,
+   "jobs_per_resident": 0.41,
+   "area_name": "MN03 Lower East Side-Chinatown (CD 3 Equivalent)"
+  },
+  "104": {
+   "residents": 129265,
+   "jobs": 226469,
+   "jobs_per_resident": 1.75,
+   "area_name": "MN04 Chelsea-Hell's Kitchen (CD 4 Approximation)"
+  },
+  "105": {
+   "residents": 58789,
+   "jobs": 938315,
+   "jobs_per_resident": 15.96,
+   "area_name": "MN05 Midtown-Flatiron-Union Square (CD 5 Approximation)"
+  },
+  "106": {
+   "residents": 160425,
+   "jobs": 328392,
+   "jobs_per_resident": 2.05,
+   "area_name": "MN06 East Midtown-Murray Hill (CD 6 Approximation)"
+  },
+  "107": {
+   "residents": 224215,
+   "jobs": 88622,
+   "jobs_per_resident": 0.4,
+   "area_name": "MN07 Upper West Side (CD 7 Approximation)"
+  },
+  "108": {
+   "residents": 231983,
+   "jobs": 154148,
+   "jobs_per_resident": 0.66,
+   "area_name": "MN08 Upper East Side-Roosevelt Island (CD 8 Equivalent)"
+  },
+  "109": {
+   "residents": 110458,
+   "jobs": 58205,
+   "jobs_per_resident": 0.53,
+   "area_name": "MN09 Morningside Heights-Hamilton Heights (CD 9 Equivalent)"
+  },
+  "110": {
+   "residents": 130440,
+   "jobs": 26918,
+   "jobs_per_resident": 0.21,
+   "area_name": "MN10 Harlem (CD 10 Equivalent)"
+  },
+  "111": {
+   "residents": 125771,
+   "jobs": 58246,
+   "jobs_per_resident": 0.46,
+   "area_name": "MN11 East Harlem (CD 11 Equivalent)"
+  },
+  "112": {
+   "residents": 180206,
+   "jobs": 49924,
+   "jobs_per_resident": 0.28,
+   "area_name": "MN12 Washington Heights-Inwood (CD 12 Equivalent)"
+  },
+  "201": {
+   "residents": 100369,
+   "jobs": 46332,
+   "jobs_per_resident": 0.46,
+   "area_name": "BX01 Melrose-Mott Haven-Port Morris (CD 1 Approximation)"
+  },
+  "202": {
+   "residents": 55420,
+   "jobs": 28106,
+   "jobs_per_resident": 0.51,
+   "area_name": "BX02 Longwood-Hunts Point (CD 2 Approximation)"
+  },
+  "203": {
+   "residents": 92352,
+   "jobs": 17690,
+   "jobs_per_resident": 0.19,
+   "area_name": "BX03 Morrisania-Crotona Park East (CD 3 Approximation)"
+  },
+  "204": {
+   "residents": 151523,
+   "jobs": 23547,
+   "jobs_per_resident": 0.16,
+   "area_name": "BX04 Highbridge-Concourse (CD 4 Approximation)"
+  },
+  "205": {
+   "residents": 135880,
+   "jobs": 18870,
+   "jobs_per_resident": 0.14,
+   "area_name": "BX05 Morris Heights-Mount Hope (CD 5 Approximation)"
+  },
+  "206": {
+   "residents": 88122,
+   "jobs": 27108,
+   "jobs_per_resident": 0.31,
+   "area_name": "BX06 Tremont-Belmont-West Farms (CD 6 Approximation)"
+  },
+  "207": {
+   "residents": 145525,
+   "jobs": 40630,
+   "jobs_per_resident": 0.28,
+   "area_name": "BX07 Fordham-Bedford Park-Norwood (CD 7 Approximation)"
+  },
+  "208": {
+   "residents": 106511,
+   "jobs": 22861,
+   "jobs_per_resident": 0.21,
+   "area_name": "BX08 Riverdale-Kingsbridge-Marble Hill (CD 8 Approximation)"
+  },
+  "209": {
+   "residents": 186667,
+   "jobs": 30021,
+   "jobs_per_resident": 0.16,
+   "area_name": "BX09 Soundview-Parkchester (CD 9 Approximation)"
+  },
+  "210": {
+   "residents": 132323,
+   "jobs": 31238,
+   "jobs_per_resident": 0.24,
+   "area_name": "BX10 Co-op City-Throgs Neck (CD 10 Approximation)"
+  },
+  "211": {
+   "residents": 121824,
+   "jobs": 42064,
+   "jobs_per_resident": 0.35,
+   "area_name": "BX11 Pelham Parkway-Morris Park (CD 11 Approximation)"
+  },
+  "212": {
+   "residents": 160741,
+   "jobs": 21950,
+   "jobs_per_resident": 0.14,
+   "area_name": "BX12 Wakefield-Williamsbridge-Eastchester (CD 12 Approximation)"
+  },
+  "301": {
+   "residents": 204125,
+   "jobs": 119382,
+   "jobs_per_resident": 0.58,
+   "area_name": "BK01 Williamsburg-Greenpoint (CD 1 Equivalent)"
+  },
+  "302": {
+   "residents": 127650,
+   "jobs": 185521,
+   "jobs_per_resident": 1.45,
+   "area_name": "BK02 Downtown Brooklyn-Fort Greene (CD 2 Approximation)"
+  },
+  "303": {
+   "residents": 173842,
+   "jobs": 34412,
+   "jobs_per_resident": 0.2,
+   "area_name": "BK03 Bedford-Stuyvesant (CD 3 Approximation)"
+  },
+  "304": {
+   "residents": 120747,
+   "jobs": 44506,
+   "jobs_per_resident": 0.37,
+   "area_name": "BK04 Bushwick (CD 4 Equivalent)"
+  },
+  "305": {
+   "residents": 201682,
+   "jobs": 44605,
+   "jobs_per_resident": 0.22,
+   "area_name": "BK05 East New York-Cypress Hills (CD 5 Approximation)"
+  },
+  "306": {
+   "residents": 116571,
+   "jobs": 42438,
+   "jobs_per_resident": 0.36,
+   "area_name": "BK06 Park Slope-Carroll Gardens (CD 6 Approximation)"
+  },
+  "307": {
+   "residents": 133706,
+   "jobs": 68064,
+   "jobs_per_resident": 0.51,
+   "area_name": "BK07 Sunset Park-Windsor Terrace (CD 7 Approximation)"
+  },
+  "308": {
+   "residents": 108805,
+   "jobs": 16589,
+   "jobs_per_resident": 0.15,
+   "area_name": "BK08 Crown Heights (North) (CD 8 Approximation)"
+  },
+  "309": {
+   "residents": 100103,
+   "jobs": 21805,
+   "jobs_per_resident": 0.22,
+   "area_name": "BK09 Crown Heights (South) (CD 9 Approximation)"
+  },
+  "310": {
+   "residents": 134319,
+   "jobs": 33102,
+   "jobs_per_resident": 0.25,
+   "area_name": "BK10 Bay Ridge-Dyker Heights (CD 10 Approximation)"
+  },
+  "311": {
+   "residents": 198527,
+   "jobs": 51298,
+   "jobs_per_resident": 0.26,
+   "area_name": "BK11 Bensonhurst-Bath Beach (CD 11 Approximation)"
+  },
+  "312": {
+   "residents": 210432,
+   "jobs": 99722,
+   "jobs_per_resident": 0.47,
+   "area_name": "BK12 Borough Park-Kensington (CD 12 Approximation)"
+  },
+  "313": {
+   "residents": 113451,
+   "jobs": 55030,
+   "jobs_per_resident": 0.49,
+   "area_name": "BK13 Coney Island-Brighton Beach (CD 13 Approximation)"
+  },
+  "314": {
+   "residents": 162410,
+   "jobs": 44616,
+   "jobs_per_resident": 0.27,
+   "area_name": "BK14 Flatbush-Midwood (CD 14 Approximation)"
+  },
+  "315": {
+   "residents": 163346,
+   "jobs": 66352,
+   "jobs_per_resident": 0.41,
+   "area_name": "BK15 Sheepshead Bay-Gravesend (East) (CD 15 Approximation)"
+  },
+  "316": {
+   "residents": 98422,
+   "jobs": 14395,
+   "jobs_per_resident": 0.15,
+   "area_name": "BK16 Ocean Hill-Brownsville (CD 16 Approximation)"
+  },
+  "317": {
+   "residents": 163916,
+   "jobs": 24300,
+   "jobs_per_resident": 0.15,
+   "area_name": "BK17 East Flatbush (CD 17 Approximation)"
+  },
+  "318": {
+   "residents": 203984,
+   "jobs": 42593,
+   "jobs_per_resident": 0.21,
+   "area_name": "BK18 Canarsie-Flatlands (CD 18 Approximation)"
+  },
+  "401": {
+   "residents": 196803,
+   "jobs": 92498,
+   "jobs_per_resident": 0.47,
+   "area_name": "QN01 Astoria-Queensbridge (CD 1 Equivalent)"
+  },
+  "402": {
+   "residents": 137718,
+   "jobs": 101593,
+   "jobs_per_resident": 0.74,
+   "area_name": "QN02 Long Island City-Sunnyside-Woodside (CD 2 Approximation)"
+  },
+  "403": {
+   "residents": 178855,
+   "jobs": 34499,
+   "jobs_per_resident": 0.19,
+   "area_name": "QN03 Jackson Heights-East Elmhurst (CD 3 Approximation)"
+  },
+  "404": {
+   "residents": 181686,
+   "jobs": 34779,
+   "jobs_per_resident": 0.19,
+   "area_name": "QN04 Elmhurst-Corona (CD 4 Approximation)"
+  },
+  "405": {
+   "residents": 179294,
+   "jobs": 44396,
+   "jobs_per_resident": 0.25,
+   "area_name": "QN05 Ridgewood-Maspeth-Middle Village (CD 5 Approximation)"
+  },
+  "406": {
+   "residents": 119706,
+   "jobs": 61287,
+   "jobs_per_resident": 0.51,
+   "area_name": "QN06 Forest Hills-Rego Park (CD 6 Approximation)"
+  },
+  "407": {
+   "residents": 270930,
+   "jobs": 105638,
+   "jobs_per_resident": 0.39,
+   "area_name": "QN07 Flushing-Murray Hill-Whitestone (CD 7 Approximation)"
+  },
+  "408": {
+   "residents": 157986,
+   "jobs": 50876,
+   "jobs_per_resident": 0.32,
+   "area_name": "QN08 Fresh Meadows-Hillcrest-Briarwood (CD 8 Approximation)"
+  },
+  "409": {
+   "residents": 151872,
+   "jobs": 38634,
+   "jobs_per_resident": 0.25,
+   "area_name": "QN09 Kew Gardens-Richmond Hill-Woodhaven (CD 9 Approximation)"
+  },
+  "410": {
+   "residents": 130378,
+   "jobs": 18945,
+   "jobs_per_resident": 0.15,
+   "area_name": "QN10 South Ozone Park-Howard Beach (CD 10 Approximation)"
+  },
+  "411": {
+   "residents": 122366,
+   "jobs": 32947,
+   "jobs_per_resident": 0.27,
+   "area_name": "QN11 Auburndale-Bayside-Douglaston (CD 11 Approximation)"
+  },
+  "412": {
+   "residents": 257759,
+   "jobs": 43593,
+   "jobs_per_resident": 0.17,
+   "area_name": "QN12 Jamaica-St. Albans-Hollis (CD 12 Approximation)"
+  },
+  "413": {
+   "residents": 199648,
+   "jobs": 51444,
+   "jobs_per_resident": 0.26,
+   "area_name": "QN13 Queens Village-Bellerose-Rosedale (CD 13 Approximation)"
+  },
+  "414": {
+   "residents": 124161,
+   "jobs": 21746,
+   "jobs_per_resident": 0.18,
+   "area_name": "QN14 The Rockaways (CD 14 Equivalent)"
+  },
+  "501": {
+   "residents": 189663,
+   "jobs": 41292,
+   "jobs_per_resident": 0.22,
+   "area_name": "SI01 North Shore (CD 1 Equivalent)"
+  },
+  "502": {
+   "residents": 141050,
+   "jobs": 71950,
+   "jobs_per_resident": 0.51,
+   "area_name": "SI02 Mid-Island (CD 2 Approximation)"
+  },
+  "503": {
+   "residents": 164488,
+   "jobs": 25159,
+   "jobs_per_resident": 0.15,
+   "area_name": "SI03 South Shore (CD 3 Approximation)"
+  }
+ }
+}
