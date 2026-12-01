@@ -7,6 +7,7 @@ and compare them with data/indicators/<id>.json.
 Exit code 1 if any year differs. Run it after changing build/indicators.json.
 """
 import json
+import re
 import sys
 import urllib.parse
 from pathlib import Path
@@ -25,9 +26,10 @@ def direct_count(src, year, lo_bound, hi_bound):
     split_where = None
     if sp:
         split_where = f"{sp['field']} in (" + ",".join("'" + v.replace("'", "''") + "'" for v in sp["values"]) + ")"
-    rows = B.soql(src["dataset"], **{"$select": "count(*) as n",
+    measure = f"sum({src['sum']})" if src.get("sum") else "count(*)"
+    rows = B.soql(src["dataset"], **{"$select": f"{measure} as n",
                                      "$where": B.where_join(f"{d} >= '{lo}T00:00:00' and {d} < '{hi}T00:00:00'", src.get("where"), split_where)})
-    return int(rows[0]["n"])
+    return int(float(rows[0].get("n") or 0))
 
 
 def main():
@@ -49,9 +51,13 @@ def main():
             for s in ind["sources"]:
                 meta = by_src[s["dataset"]]
                 direct += direct_count(s, y, meta["from"], meta["to"] or "9999-12-31")
-            ok = built == direct
+            idx = [i for i, m in enumerate(months) if m.startswith(y)]
+            geo_ok = all(sum(sum(doc["series"][k][i] or 0 for i in idx) for k in doc["series"] if re.fullmatch(pre + r"(\d+|_none)", k)) == built
+                         for pre in ("p", "c"))
+            ok = built == direct and geo_ok
             bad += not ok
-            print(f"{'OK  ' if ok else 'DIFF'} {ind['id']:16} {y}: built {built:>9,}  direct {direct:>9,}")
+            print(f"{'OK  ' if ok else 'DIFF'} {ind['id']:22} {y}: built {built:>9,}  direct {direct:>9,}"
+                  f"{'' if geo_ok else '  (precinct or council totals don’t add up)'}")
     sys.exit(1 if bad else 0)
 
 

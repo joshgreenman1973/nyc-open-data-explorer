@@ -361,5 +361,603 @@
   "3": "Brooklyn",
   "4": "Queens",
   "5": "Staten Island"
- }
+ },
+ "precincts": [
+  {
+   "key": "p1",
+   "num": 1,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p5",
+   "num": 5,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p6",
+   "num": 6,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p7",
+   "num": 7,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p9",
+   "num": 9,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p10",
+   "num": 10,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p13",
+   "num": 13,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p14",
+   "num": 14,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p17",
+   "num": 17,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p18",
+   "num": 18,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p19",
+   "num": 19,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p20",
+   "num": 20,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p22",
+   "num": 22,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p23",
+   "num": 23,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p24",
+   "num": 24,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p25",
+   "num": 25,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p26",
+   "num": 26,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p28",
+   "num": 28,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p30",
+   "num": 30,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p32",
+   "num": 32,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p33",
+   "num": 33,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p34",
+   "num": 34,
+   "boro": "Manhattan"
+  },
+  {
+   "key": "p40",
+   "num": 40,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p41",
+   "num": 41,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p42",
+   "num": 42,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p43",
+   "num": 43,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p44",
+   "num": 44,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p45",
+   "num": 45,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p46",
+   "num": 46,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p47",
+   "num": 47,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p48",
+   "num": 48,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p49",
+   "num": 49,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p50",
+   "num": 50,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p52",
+   "num": 52,
+   "boro": "Bronx"
+  },
+  {
+   "key": "p60",
+   "num": 60,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p61",
+   "num": 61,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p62",
+   "num": 62,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p63",
+   "num": 63,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p66",
+   "num": 66,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p67",
+   "num": 67,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p68",
+   "num": 68,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p69",
+   "num": 69,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p70",
+   "num": 70,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p71",
+   "num": 71,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p72",
+   "num": 72,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p73",
+   "num": 73,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p75",
+   "num": 75,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p76",
+   "num": 76,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p77",
+   "num": 77,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p78",
+   "num": 78,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p79",
+   "num": 79,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p81",
+   "num": 81,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p83",
+   "num": 83,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p84",
+   "num": 84,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p88",
+   "num": 88,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p90",
+   "num": 90,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p94",
+   "num": 94,
+   "boro": "Brooklyn"
+  },
+  {
+   "key": "p100",
+   "num": 100,
+   "boro": "Queens"
+  },
+  {
+   "key": "p101",
+   "num": 101,
+   "boro": "Queens"
+  },
+  {
+   "key": "p102",
+   "num": 102,
+   "boro": "Queens"
+  },
+  {
+   "key": "p103",
+   "num": 103,
+   "boro": "Queens"
+  },
+  {
+   "key": "p104",
+   "num": 104,
+   "boro": "Queens"
+  },
+  {
+   "key": "p105",
+   "num": 105,
+   "boro": "Queens"
+  },
+  {
+   "key": "p106",
+   "num": 106,
+   "boro": "Queens"
+  },
+  {
+   "key": "p107",
+   "num": 107,
+   "boro": "Queens"
+  },
+  {
+   "key": "p108",
+   "num": 108,
+   "boro": "Queens"
+  },
+  {
+   "key": "p109",
+   "num": 109,
+   "boro": "Queens"
+  },
+  {
+   "key": "p110",
+   "num": 110,
+   "boro": "Queens"
+  },
+  {
+   "key": "p111",
+   "num": 111,
+   "boro": "Queens"
+  },
+  {
+   "key": "p112",
+   "num": 112,
+   "boro": "Queens"
+  },
+  {
+   "key": "p113",
+   "num": 113,
+   "boro": "Queens"
+  },
+  {
+   "key": "p114",
+   "num": 114,
+   "boro": "Queens"
+  },
+  {
+   "key": "p115",
+   "num": 115,
+   "boro": "Queens"
+  },
+  {
+   "key": "p116",
+   "num": 116,
+   "boro": "Queens"
+  },
+  {
+   "key": "p120",
+   "num": 120,
+   "boro": "Staten Island"
+  },
+  {
+   "key": "p121",
+   "num": 121,
+   "boro": "Staten Island"
+  },
+  {
+   "key": "p122",
+   "num": 122,
+   "boro": "Staten Island"
+  },
+  {
+   "key": "p123",
+   "num": 123,
+   "boro": "Staten Island"
+  }
+ ],
+ "council": [
+  {
+   "key": "c1",
+   "num": 1
+  },
+  {
+   "key": "c2",
+   "num": 2
+  },
+  {
+   "key": "c3",
+   "num": 3
+  },
+  {
+   "key": "c4",
+   "num": 4
+  },
+  {
+   "key": "c5",
+   "num": 5
+  },
+  {
+   "key": "c6",
+   "num": 6
+  },
+  {
+   "key": "c7",
+   "num": 7
+  },
+  {
+   "key": "c8",
+   "num": 8
+  },
+  {
+   "key": "c9",
+   "num": 9
+  },
+  {
+   "key": "c10",
+   "num": 10
+  },
+  {
+   "key": "c11",
+   "num": 11
+  },
+  {
+   "key": "c12",
+   "num": 12
+  },
+  {
+   "key": "c13",
+   "num": 13
+  },
+  {
+   "key": "c14",
+   "num": 14
+  },
+  {
+   "key": "c15",
+   "num": 15
+  },
+  {
+   "key": "c16",
+   "num": 16
+  },
+  {
+   "key": "c17",
+   "num": 17
+  },
+  {
+   "key": "c18",
+   "num": 18
+  },
+  {
+   "key": "c19",
+   "num": 19
+  },
+  {
+   "key": "c20",
+   "num": 20
+  },
+  {
+   "key": "c21",
+   "num": 21
+  },
+  {
+   "key": "c22",
+   "num": 22
+  },
+  {
+   "key": "c23",
+   "num": 23
+  },
+  {
+   "key": "c24",
+   "num": 24
+  },
+  {
+   "key": "c25",
+   "num": 25
+  },
+  {
+   "key": "c26",
+   "num": 26
+  },
+  {
+   "key": "c27",
+   "num": 27
+  },
+  {
+   "key": "c28",
+   "num": 28
+  },
+  {
+   "key": "c29",
+   "num": 29
+  },
+  {
+   "key": "c30",
+   "num": 30
+  },
+  {
+   "key": "c31",
+   "num": 31
+  },
+  {
+   "key": "c32",
+   "num": 32
+  },
+  {
+   "key": "c33",
+   "num": 33
+  },
+  {
+   "key": "c34",
+   "num": 34
+  },
+  {
+   "key": "c35",
+   "num": 35
+  },
+  {
+   "key": "c36",
+   "num": 36
+  },
+  {
+   "key": "c37",
+   "num": 37
+  },
+  {
+   "key": "c38",
+   "num": 38
+  },
+  {
+   "key": "c39",
+   "num": 39
+  },
+  {
+   "key": "c40",
+   "num": 40
+  },
+  {
+   "key": "c41",
+   "num": 41
+  },
+  {
+   "key": "c42",
+   "num": 42
+  },
+  {
+   "key": "c43",
+   "num": 43
+  },
+  {
+   "key": "c44",
+   "num": 44
+  },
+  {
+   "key": "c45",
+   "num": 45
+  },
+  {
+   "key": "c46",
+   "num": 46
+  },
+  {
+   "key": "c47",
+   "num": 47
+  },
+  {
+   "key": "c48",
+   "num": 48
+  },
+  {
+   "key": "c49",
+   "num": 49
+  },
+  {
+   "key": "c50",
+   "num": 50
+  },
+  {
+   "key": "c51",
+   "num": 51
+  }
+ ]
 }

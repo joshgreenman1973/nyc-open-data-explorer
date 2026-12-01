@@ -671,6 +671,11 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => window.prompt("Copy this link:", text));
     else window.prompt("Copy this link:", text);
   }
+  let compareIndex = null;
+  function compareIndicators() {
+    if (!compareIndex) compareIndex = fetch("data/indicators/index.json").then((r) => (r.ok ? r.json() : { indicators: [] })).then((j) => j.indicators || []).catch(() => []);
+    return compareIndex;
+  }
   async function openDrawer(id, silent) {
     const d = state.catalog.datasets.find((x) => x.i === id);
     if (!d || !drawer.el) return;
@@ -708,6 +713,7 @@
         <button type="button" class="dr-btn" data-copy="${escapeAttr(csv)}">Copy CSV link</button>` : ""}
         <button type="button" class="dr-btn" data-copy="${escapeAttr(location.origin + location.pathname + "#d=" + encodeURIComponent(d.i))}">Copy link to this preview</button>
       </div>
+      <p class="dr-compare" id="dr-compare" hidden></p>
       ${twins.length ? `<p class="dr-twins">Also published as ${twins.map((t) => `<a href="https://data.cityofnewyork.us/d/${encodeURIComponent(t.i)}" target="_blank" rel="noopener">${escapeHTML(t.t)}: ${escapeHTML(t.n)}</a>`).join("; ")}.</p>` : ""}
       ${(d.t === "dataset" || d.t === "filter") && window.NYC_CHART ? `<section class="dr-sec dr-chart" id="dr-chart"></section>` : ""}
       <section class="dr-sec" id="dr-sample"><h3>Sample rows</h3><p class="dr-muted">Loading…</p></section>
@@ -732,6 +738,16 @@
     drawer.body.querySelectorAll(".tag-mini[data-tag]").forEach((b) => b.addEventListener("click", () => {
       closeDrawer(); state.activeTags.add(b.dataset.tag); renderTagCloud(); render(); syncURL();
     }));
+
+    // Compare page: link the checked indicators built from this table
+    compareIndicators().then((list) => {
+      if (token !== drawer.reqToken) return;
+      const mine = list.filter((x) => (x.sources || []).some((s) => s.dataset === d.i));
+      const el = document.getElementById("dr-compare");
+      if (!el || !mine.length) return;
+      el.innerHTML = `On the compare page: ${mine.map((x) => `<a href="compare.html#i=${encodeURIComponent(x.id)}">${escapeHTML(mine.length > 3 ? x.short : x.label)}</a>`).join(", ")}. Counted by month and by district, precinct and council district (<a href="methodology.html#compare">how</a>).`;
+      el.hidden = false;
+    });
 
     // Chart: the City's API does the counting; the spec rides in the URL as c=…
     if (drawer.chart) { drawer.chart.dispose(); drawer.chart = null; }

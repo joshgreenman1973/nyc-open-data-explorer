@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:13:44+00:00",
+ "generated": "2026-12-01T23:26:23+00:00",
  "indicators": [
   {
    "id": "major-felonies",
@@ -19,7 +19,145 @@
    "gaps": [],
    "share_in_districts": 0.9946,
    "share_no_location": 0.0002,
+   "share_in_precincts": 0.9997,
+   "share_in_council": 0.9998,
+   "geo_version": 2,
    "total": 2299187,
+   "sources": [
+    {
+     "dataset": "qgea-i56i",
+     "name": "NYPD Complaint Data Historic",
+     "date": "rpt_dt",
+     "from": "2006-01-01",
+     "to": "2026-01-01",
+     "latest": "2025-12-31",
+     "rows_updated": 1777392609,
+     "geo": "region"
+    },
+    {
+     "dataset": "5uac-w243",
+     "name": "NYPD Complaint Data Current (Year To Date)",
+     "date": "rpt_dt",
+     "from": "2026-01-01",
+     "to": null,
+     "latest": "2026-09-30",
+     "rows_updated": 1793913650,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "robberies",
+   "label": "Robbery complaints",
+   "short": "Robberies",
+   "unit": "complaints",
+   "topic": "Public safety",
+   "what": "Robberies NYPD recorded: taking property by force or the threat of force. One of the seven major felonies. Dated by the day the complaint was reported.",
+   "caveats": [
+    "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+    "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
+   ],
+   "start": "2006-01",
+   "end": "2026-09",
+   "latest_date": "2026-09-30",
+   "gaps": [],
+   "share_in_districts": 0.9944,
+   "share_no_location": 0.0002,
+   "share_in_precincts": 0.9999,
+   "share_in_council": 0.9999,
+   "geo_version": 2,
+   "total": 356687,
+   "sources": [
+    {
+     "dataset": "qgea-i56i",
+     "name": "NYPD Complaint Data Historic",
+     "date": "rpt_dt",
+     "from": "2006-01-01",
+     "to": "2026-01-01",
+     "latest": "2025-12-31",
+     "rows_updated": 1777392609,
+     "geo": "region"
+    },
+    {
+     "dataset": "5uac-w243",
+     "name": "NYPD Complaint Data Current (Year To Date)",
+     "date": "rpt_dt",
+     "from": "2026-01-01",
+     "to": null,
+     "latest": "2026-09-30",
+     "rows_updated": 1793913650,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "felony-assaults",
+   "label": "Felony assault complaints",
+   "short": "Felony assaults",
+   "unit": "complaints",
+   "topic": "Public safety",
+   "what": "Felony assaults NYPD recorded: assaults causing serious injury or involving a weapon, and assaults on certain workers such as police officers, transit workers and nurses. One of the seven major felonies. Dated by the day the complaint was reported.",
+   "caveats": [
+    "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+    "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
+   ],
+   "start": "2006-01",
+   "end": "2026-09",
+   "latest_date": "2026-09-30",
+   "gaps": [],
+   "share_in_districts": 0.9961,
+   "share_no_location": 0.0001,
+   "share_in_precincts": 0.9999,
+   "share_in_council": 0.9999,
+   "geo_version": 2,
+   "total": 446006,
+   "sources": [
+    {
+     "dataset": "qgea-i56i",
+     "name": "NYPD Complaint Data Historic",
+     "date": "rpt_dt",
+     "from": "2006-01-01",
+     "to": "2026-01-01",
+     "latest": "2025-12-31",
+     "rows_updated": 1777392609,
+     "geo": "region"
+    },
+    {
+     "dataset": "5uac-w243",
+     "name": "NYPD Complaint Data Current (Year To Date)",
+     "date": "rpt_dt",
+     "from": "2026-01-01",
+     "to": null,
+     "latest": "2026-09-30",
+     "rows_updated": 1793913650,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "burglaries",
+   "label": "Burglary complaints",
+   "short": "Burglaries",
+   "unit": "complaints",
+   "topic": "Public safety",
+   "what": "Burglaries NYPD recorded: entering a building unlawfully to commit a crime, in homes and businesses. One of the seven major felonies. Dated by the day the complaint was reported.",
+   "caveats": [
+    "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+    "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
+   ],
+   "start": "2006-01",
+   "end": "2026-09",
+   "latest_date": "2026-09-30",
+   "gaps": [],
+   "share_in_districts": 0.9971,
+   "share_no_location": 0.0002,
+   "share_in_precincts": 0.9999,
+   "share_in_council": 0.9999,
+   "geo_version": 2,
+   "total": 331444,
    "sources": [
     {
      "dataset": "qgea-i56i",
@@ -61,6 +199,9 @@
    "gaps": [],
    "share_in_districts": 0.9974,
    "share_no_location": 0.0002,
+   "share_in_precincts": 1.0,
+   "share_in_council": 0.9998,
+   "geo_version": 2,
    "total": 24477,
    "sources": [
     {
@@ -93,6 +234,9 @@
    "gaps": [],
    "share_in_districts": 0.9939,
    "share_no_location": 0.0012,
+   "share_in_precincts": 1.0,
+   "share_in_council": 0.9989,
+   "geo_version": 2,
    "total": 6478960,
    "sources": [
     {
@@ -135,6 +279,9 @@
    "gaps": [],
    "share_in_districts": 0.8721,
    "share_no_location": 0.1122,
+   "share_in_precincts": 0.891,
+   "share_in_council": 0.891,
+   "geo_version": 2,
    "total": 2309514,
    "sources": [
     {
@@ -146,6 +293,219 @@
      "latest": "2026-11-28",
      "rows_updated": 1796135810,
      "geo": "points"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "crash-injuries",
+   "label": "People injured in crashes",
+   "short": "Crash injuries",
+   "unit": "people injured",
+   "topic": "Streets",
+   "what": "Pedestrians, cyclists and motorists recorded as injured on NYPD crash reports. Dated by the day of the crash.",
+   "caveats": [
+    "About one crash in nine has no usable location and counts only toward the citywide total."
+   ],
+   "start": "2012-07",
+   "end": "2026-11",
+   "latest_date": "2026-11-28",
+   "gaps": [],
+   "share_in_districts": 0.8748,
+   "share_no_location": 0.105,
+   "share_in_precincts": 0.8986,
+   "share_in_council": 0.8986,
+   "geo_version": 2,
+   "total": 781812,
+   "sources": [
+    {
+     "dataset": "h9gi-nx95",
+     "name": "Motor Vehicle Collisions - Crashes",
+     "date": "crash_date",
+     "from": "2012-07-01",
+     "to": null,
+     "latest": "2026-11-28",
+     "rows_updated": 1796135810,
+     "geo": "points"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "crash-deaths",
+   "label": "People killed in crashes",
+   "short": "Crash deaths",
+   "unit": "people killed",
+   "topic": "Streets",
+   "what": "Pedestrians, cyclists and motorists recorded as killed on NYPD crash reports. Dated by the day of the crash.",
+   "caveats": [
+    "This table counts more deaths than the City's official traffic-death figure in the Mayor's Management Report: 231 against 214 in fiscal 2025 (July 2024 to June 2025) and 296 against 277 in fiscal 2024. For the official number, use the \u201cTraffic deaths (MMR)\u201d line.",
+    "Small numbers: most districts have a handful a year, so single months and single years jump around.",
+    "About one crash in nine has no usable location and counts only toward the citywide total."
+   ],
+   "start": "2012-07",
+   "end": "2026-11",
+   "latest_date": "2026-11-28",
+   "gaps": [],
+   "share_in_districts": 0.8426,
+   "share_no_location": 0.1286,
+   "share_in_precincts": 0.8748,
+   "share_in_council": 0.8748,
+   "geo_version": 2,
+   "total": 3755,
+   "sources": [
+    {
+     "dataset": "h9gi-nx95",
+     "name": "Motor Vehicle Collisions - Crashes",
+     "date": "crash_date",
+     "from": "2012-07-01",
+     "to": null,
+     "latest": "2026-11-28",
+     "rows_updated": 1796135810,
+     "geo": "points"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "illegal-parking-311",
+   "label": "Illegal parking complaints to 311",
+   "short": "Illegal parking (311)",
+   "unit": "complaints",
+   "topic": "Streets",
+   "what": "311 complaints about illegally parked vehicles: blocked hydrants, bike lanes, crosswalks and sidewalks, double parking, commercial vehicles overnight and the like. Blocked driveways are a separate indicator.",
+   "caveats": [
+    "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+    "Complaints roughly tripled from 2020, a pandemic year, to 2025 (194,281 to 577,257).",
+    "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+   ],
+   "start": "2020-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-30",
+   "gaps": [],
+   "share_in_districts": 0.9915,
+   "share_no_location": 0.007,
+   "share_in_precincts": 0.9931,
+   "share_in_council": 0.9931,
+   "geo_version": 2,
+   "total": 3061733,
+   "sources": [
+    {
+     "dataset": "erm2-nwe9",
+     "name": "311 Service Requests from 2020 to Present",
+     "date": "created_date",
+     "from": "2020-01-01",
+     "to": null,
+     "latest": "2026-11-30",
+     "rows_updated": 1796094311,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "blocked-driveway-311",
+   "label": "Blocked driveway complaints to 311",
+   "short": "Blocked driveways (311)",
+   "unit": "complaints",
+   "topic": "Streets",
+   "what": "311 complaints about a vehicle blocking a driveway.",
+   "caveats": [
+    "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+    "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+   ],
+   "start": "2020-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-30",
+   "gaps": [],
+   "share_in_districts": 0.9982,
+   "share_no_location": 0.0016,
+   "share_in_precincts": 0.9985,
+   "share_in_council": 0.9985,
+   "geo_version": 2,
+   "total": 1115126,
+   "sources": [
+    {
+     "dataset": "erm2-nwe9",
+     "name": "311 Service Requests from 2020 to Present",
+     "date": "created_date",
+     "from": "2020-01-01",
+     "to": null,
+     "latest": "2026-11-30",
+     "rows_updated": 1796094311,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "abandoned-vehicles-311",
+   "label": "Abandoned and derelict vehicle complaints to 311",
+   "short": "Abandoned vehicles (311)",
+   "unit": "complaints",
+   "topic": "Streets",
+   "what": "311 complaints about abandoned vehicles (no plates, or parked and untouched for a long time) and derelict vehicles, two complaint types that 311 keeps side by side.",
+   "caveats": [
+    "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+    "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+   ],
+   "start": "2020-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-30",
+   "gaps": [],
+   "share_in_districts": 0.9556,
+   "share_no_location": 0.0432,
+   "share_in_precincts": 0.9569,
+   "share_in_council": 0.9569,
+   "geo_version": 2,
+   "total": 717087,
+   "sources": [
+    {
+     "dataset": "erm2-nwe9",
+     "name": "311 Service Requests from 2020 to Present",
+     "date": "created_date",
+     "from": "2020-01-01",
+     "to": null,
+     "latest": "2026-11-30",
+     "rows_updated": 1796094311,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "street-condition-311",
+   "label": "Street condition complaints to 311",
+   "short": "Street conditions (311)",
+   "unit": "complaints",
+   "topic": "Streets",
+   "what": "311 complaints about the roadway: potholes, cave-ins, defective street hardware and similar problems.",
+   "caveats": [
+    "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+    "Potholes peak in late winter and early spring, so single months swing widely.",
+    "About a quarter of these complaints have no usable location, so they count toward the citywide total but not toward any district, precinct or council district.",
+    "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+   ],
+   "start": "2020-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-30",
+   "gaps": [],
+   "share_in_districts": 0.7456,
+   "share_no_location": 0.248,
+   "share_in_precincts": 0.7526,
+   "share_in_council": 0.7526,
+   "geo_version": 2,
+   "total": 530194,
+   "sources": [
+    {
+     "dataset": "erm2-nwe9",
+     "name": "311 Service Requests from 2020 to Present",
+     "date": "created_date",
+     "from": "2020-01-01",
+     "to": null,
+     "latest": "2026-11-30",
+     "rows_updated": 1796094311,
+     "geo": "region"
     }
    ],
    "updated": "2026-12-01"
@@ -167,6 +527,9 @@
    "gaps": [],
    "share_in_districts": 0.9913,
    "share_no_location": 0.005,
+   "share_in_precincts": 0.9952,
+   "share_in_council": 0.9952,
+   "geo_version": 2,
    "total": 5107073,
    "sources": [
     {
@@ -199,6 +562,9 @@
    "gaps": [],
    "share_in_districts": 0.9929,
    "share_no_location": 0.0065,
+   "share_in_precincts": 0.9935,
+   "share_in_council": 0.9935,
+   "geo_version": 2,
    "total": 246016,
    "sources": [
     {
@@ -231,6 +597,9 @@
    "gaps": [],
    "share_in_districts": 0.981,
    "share_no_location": 0.0134,
+   "share_in_precincts": 0.9868,
+   "share_in_council": 0.9868,
+   "geo_version": 2,
    "total": 486606,
    "sources": [
     {
@@ -242,6 +611,113 @@
      "latest": "2026-11-30",
      "rows_updated": 1796094311,
      "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "dirty-conditions-311",
+   "label": "Dirty conditions and dumping complaints to 311",
+   "short": "Dirty conditions (311)",
+   "unit": "complaints",
+   "topic": "Quality of life",
+   "what": "311 complaints about dirty sidewalks, streets and lots and about illegal dumping.",
+   "caveats": [
+    "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+    "311 renamed and split these complaint types in 2021 (\u201cDirty Conditions\u201d became \u201cDirty Condition,\u201d and part of \u201cSanitation Condition\u201d became \u201cIllegal Dumping\u201d). The old and new names are counted together so the series continues, but some complaints may have moved in or out of these types at the switch.",
+    "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+   ],
+   "start": "2020-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-30",
+   "gaps": [],
+   "share_in_districts": 0.973,
+   "share_no_location": 0.0258,
+   "share_in_precincts": 0.9743,
+   "share_in_council": 0.9743,
+   "geo_version": 2,
+   "total": 607299,
+   "sources": [
+    {
+     "dataset": "erm2-nwe9",
+     "name": "311 Service Requests from 2020 to Present",
+     "date": "created_date",
+     "from": "2020-01-01",
+     "to": null,
+     "latest": "2026-11-30",
+     "rows_updated": 1796094311,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "graffiti-311",
+   "label": "Graffiti complaints to 311",
+   "short": "Graffiti (311)",
+   "unit": "complaints",
+   "topic": "Quality of life",
+   "what": "311 complaints about graffiti on buildings, storefronts and other property.",
+   "caveats": [
+    "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+    "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+   ],
+   "start": "2020-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-30",
+   "gaps": [],
+   "share_in_districts": 0.9671,
+   "share_no_location": 0.0324,
+   "share_in_precincts": 0.9678,
+   "share_in_council": 0.9678,
+   "geo_version": 2,
+   "total": 103227,
+   "sources": [
+    {
+     "dataset": "erm2-nwe9",
+     "name": "311 Service Requests from 2020 to Present",
+     "date": "created_date",
+     "from": "2020-01-01",
+     "to": null,
+     "latest": "2026-11-30",
+     "rows_updated": 1796094311,
+     "geo": "region"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "rat-inspections",
+   "label": "Initial rat inspections that found rats",
+   "short": "Rat inspections failed",
+   "unit": "inspections",
+   "topic": "Quality of life",
+   "what": "Health Department initial inspections of a property that failed for signs of active rats (with or without other problems). Follow-up compliance inspections aren't counted. Dated by the day of the inspection.",
+   "caveats": [
+    "This counts where inspectors went as well as where rats are: inspections follow both 311 complaints and the Health Department's own block-by-block sweeps in targeted neighborhoods.",
+    "Initial inspections of all kinds fell from 176,472 in 2019 to 55,961 in 2020 and 67,441 in 2021, then returned to 167,175 in 2022. The dip and the jump in this series mostly follow how much inspecting was done.",
+    "Starts in 2010."
+   ],
+   "start": "2010-01",
+   "end": "2026-11",
+   "latest_date": "2026-11-28",
+   "gaps": [],
+   "share_in_districts": 0.973,
+   "share_no_location": 0.0267,
+   "share_in_precincts": 0.9734,
+   "share_in_council": 0.9734,
+   "geo_version": 2,
+   "total": 337876,
+   "sources": [
+    {
+     "dataset": "p937-wjvj",
+     "name": "Rodent Inspection",
+     "date": "inspection_date",
+     "from": "2010-01-01",
+     "to": null,
+     "latest": "2026-11-28",
+     "rows_updated": 1796121578,
+     "geo": "points"
     }
    ],
    "updated": "2026-12-01"
@@ -264,6 +740,9 @@
    "gaps": [],
    "share_in_districts": 0.9998,
    "share_no_location": 0.0001,
+   "share_in_precincts": 0.9999,
+   "share_in_council": 0.9999,
+   "geo_version": 2,
    "total": 1723874,
    "sources": [
     {
@@ -296,6 +775,9 @@
    "gaps": [],
    "share_in_districts": 0.9998,
    "share_no_location": 0.0,
+   "share_in_precincts": 0.9999,
+   "share_in_council": 0.9999,
+   "geo_version": 2,
    "total": 2436444,
    "sources": [
     {
@@ -328,6 +810,9 @@
    "gaps": [],
    "share_in_districts": 0.9357,
    "share_no_location": 0.0,
+   "share_in_precincts": 0.9357,
+   "share_in_council": 0.9357,
+   "geo_version": 2,
    "total": 125870,
    "sources": [
     {
@@ -338,6 +823,43 @@
      "to": null,
      "latest": "2026-11-27",
      "rows_updated": 1796129522,
+     "geo": "board"
+    }
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "affordable-units",
+   "label": "Affordable homes completed",
+   "short": "Affordable homes",
+   "unit": "homes",
+   "topic": "Housing",
+   "what": "Income-restricted homes in buildings the City financed or required, counted toward its housing plans since 2014, by the month the building was completed. Each building's \u201ccounted units.\u201d District is HPD's own community-board field.",
+   "caveats": [
+    "Counts only homes the City counts toward its housing plans, not all new housing.",
+    "HPD publishes no location for about one building in four, mostly small ones: 2,692 of the 242,256 homes counted as of Dec. 1, 2026. Those homes count toward their community district but not toward a precinct or council district.",
+    "Completion dates fill in after the fact, so recent months rise as HPD updates the table.",
+    "Starts in 2014."
+   ],
+   "start": "2014-01",
+   "end": "2026-08",
+   "latest_date": "2026-08-21",
+   "gaps": [],
+   "share_in_districts": 1.0,
+   "share_no_location": 0.0,
+   "share_in_precincts": 0.9889,
+   "share_in_council": 0.9889,
+   "geo_version": 2,
+   "total": 242256,
+   "sources": [
+    {
+     "dataset": "hg8x-zxpr",
+     "name": "Affordable Housing Production by Building",
+     "date": "building_completion_date",
+     "from": "2014-01-01",
+     "to": null,
+     "latest": "2026-08-21",
+     "rows_updated": 1790796111,
      "geo": "board"
     }
    ],

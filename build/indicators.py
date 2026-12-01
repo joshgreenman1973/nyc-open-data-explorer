@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Count each indicator in build/indicators.json by month and community district.
+"""Count each indicator in build/indicators.json by month and place (community district, police precinct, council district).
 
 Writes data/indicators/<id>.json, data/indicators/index.json and
 data/indicators/districts.json for compare.html.
 
     python build/indicators.py            # daily: refetch recent months of sources that changed
     python build/indicators.py --full     # rebuild every month of every source
+    python build/indicators.py --full-ids a,b   # rebuild every month of these; refresh the rest as usual
+    python build/indicators.py --full-part 0/3  # rebuild every month of one third of the tables (Sundays)
     python build/indicators.py --only shootings,evictions
 
 The City's API does the grouping wherever it can. Big tables are fetched one
@@ -27,6 +29,7 @@ from collections import defaultdict
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "build" / "indicators.json"
 OUT = ROOT / "data" / "indicators"
@@ -34,6 +37,7 @@ BASE = "https://data.cityofnewyork.us"
 CD_REGION = "f5dn-yrer"          # the portal's Community Districts region (what :@computed_region_f5dn_yrer points at)
 CD_NAMES = "xi7c-iiu2"           # New York City Population By Community Districts (has district names)
 REFRESH_MONTHS = 3
+GEO_VERSION = 2                  # 2: precincts and council districts added; older files are rebuilt in full
 PAGE = 50000
 
 BORO_NAME = {"1": "Manhattan", "2": "Bronx", "3": "Brooklyn", "4": "Queens", "5": "Staten Island"}
@@ -105,8 +109,16 @@ def year_chunks(lo, hi):
 
 
 # ---------- Geography ----------
+# Community districts: the portal's district column (region), the agency's community-board field
+# (board) or the record's location (points); unchanged since the first build, and checked.
+# Police precincts and council districts: always the record's location, matched to current
+# boundaries in build/geo.py, so every table is placed the same way.
+import geo  # noqa: E402  (build/geo.py)
+
 _region_map = None
-_shapes = None
+_place_cache = {}
+PCT_SET = set()          # filled from the precinct layer at first use
+LIMIT = 500000
 
 
 def region_map():
@@ -118,21 +130,6 @@ def region_map():
         if len(_region_map) < 59:
             raise RuntimeError(f"district region lookup returned only {len(_region_map)} rows")
     return _region_map
-
-
-def shapes():
-    global _shapes
-    if _shapes is None:
-        from shapely.geometry import shape
-        from shapely.strtree import STRtree
-        rows = soql(CD_REGION, **{"$select": "borocd, the_geom", "$limit": 500})
-        geoms, codes = [], []
-        for r in rows:
-            if r.get("the_geom"):
-                geoms.append(shape(r["the_geom"]))
-                codes.append(str(int(float(r["borocd"]))))
-        _shapes = (STRtree(geoms), geoms, codes)
-    return _shapes
 
 
 def cd_bucket(borocd, boro=None):
@@ -149,8 +146,11 @@ def cd_bucket(borocd, boro=None):
 def board_to_cd(boro_raw, board_raw):
     b = str(boro_raw or "").strip().upper()
     b = BORO_CODE.get(b, b if b in BORO_NAME else None)
+    raw = str(board_raw or "").strip()
+    if "-" in raw:                  # 'QN-08' (HPD's housing production table)
+        raw = raw.rsplit("-", 1)[1]
     try:
-        n = int(float(str(board_raw).strip()))
+        n = int(float(raw))
     except (TypeError, ValueError):
         n = None
     if b and n and 1 <= n <= CD_COUNT[b]:
@@ -158,83 +158,125 @@ def board_to_cd(boro_raw, board_raw):
     return cd_bucket(None, b)
 
 
-# ---------- Fetchers: return {(month, bucket, split_value): n} ----------
+def coords(la, lo):
+    """(lat, lon) floats inside the city's bounding box, fixing swapped columns, else None."""
+    try:
+        la, lo = float(la), float(lo)
+    except (TypeError, ValueError):
+        return None
+    if la < 0 < lo:              # swapped columns (the shootings table)
+        la, lo = lo, la
+    if not (40.4 < la < 41.0 and -74.3 < lo < -73.6):
+        return None
+    return la, lo
+
+
+def place(la, lo):
+    """(district from location, precinct key, council key) for raw lat/lon strings."""
+    key = (la, lo)
+    hit = _place_cache.get(key)
+    if hit is None:
+        c = coords(la, lo)
+        if c is None:
+            hit = ("none", "p_none", "c_none")
+        else:
+            cd = geo.locate("cd", c[1], c[0], near=False)
+            pct = geo.locate("pct", c[1], c[0])
+            cc = geo.locate("cc", c[1], c[0])
+            hit = (cd_bucket(cd) if cd else "none", "p" + pct if pct else "p_none", "c" + cc if cc else "c_none")
+        _place_cache[key] = hit
+    return hit
+
+
+# ---------- Fetcher: returns {(month, bucket, split_value): n} ----------
 def where_join(*parts):
     return " and ".join(f"({p})" for p in parts if p)
 
 
-def fetch_grouped(src, lo, hi, split_values):
-    """Region or board sources: the API groups by month and district."""
-    d = src["date"]
-    win = f"{d} >= '{lo}T00:00:00' and {d} < '{hi}T00:00:00'"
-    sp = src.get("split")
-    split_where = None
-    if sp:
-        vals = ",".join("'" + v.replace("'", "''") + "'" for v in sorted(split_values))
-        split_where = f"{sp['field']} in ({vals})"
-    geo = src["geo"]
-    if geo["kind"] == "region":
-        geo_sel, geo_grp = ":@computed_region_f5dn_yrer as g", "g"
-    else:
-        geo_sel, geo_grp = f"{geo['boro']} as gb, {geo['board']} as gc", "gb, gc"
-    sel = f"date_trunc_ym({d}) as m, {geo_sel}" + (f", {sp['field']} as k" if sp else "") + ", count(*) as n"
-    grp = f"m, {geo_grp}" + (", k" if sp else "")
-    rows = soql(src["dataset"], **{"$select": sel, "$where": where_join(win, src.get("where"), split_where),
-                                   "$group": grp, "$limit": 500000})
-    out = defaultdict(int)
-    rmap = region_map() if geo["kind"] == "region" else None
-    for r in rows:
-        if not r.get("m"):
-            continue
-        if rmap is not None:
-            b = cd_bucket(rmap.get(str(r.get("g")))) if r.get("g") is not None else "none"
-        else:
-            b = board_to_cd(r.get("gb"), r.get("gc"))
-        out[(month_key(r["m"]), b, r.get("k") if sp else None)] += int(r["n"])
+def split_where_for(sp, values):
+    if not sp:
+        return None
+    return f"{sp['field']} in (" + ",".join("'" + v.replace("'", "''") + "'" for v in sorted(values)) + ")"
+
+
+def quarter_chunks(lo, hi):
+    out, cur = [], lo
+    while cur < hi:
+        y, m = int(cur[:4]), int(cur[5:7])
+        qm = ((m - 1) // 3 + 1) * 3 + 1
+        nxt = f"{y + (qm > 12):04d}-{(qm - 1) % 12 + 1:02d}-01"
+        out.append((cur, min(nxt, hi)))
+        cur = nxt
     return out
 
 
-def fetch_points(src, lo, hi):
-    """Points sources: page through raw rows and match each to a district shape here."""
-    from shapely.geometry import Point
-    tree, geoms, codes = shapes()
+def fetch(src, lo, hi, split_values, sums=()):
+    """The API groups by month, district fields and exact coordinates; places are matched here.
+    Counts rows, and in the same pass totals each column in sums. Keys: (month, place, split value, measure),
+    where measure is None for the row count or the summed column's name."""
+    if not PCT_SET:
+        PCT_SET.update(geo.layer("pct")[2])
     d, g = src["date"], src["geo"]
-    win = f"{d} >= '{lo}T00:00:00' and {d} < '{hi}T00:00:00'"
+    la_col, lo_col = g.get("lat", "latitude"), g.get("lon", "longitude")
+    sp = src.get("split")
+    sums = sorted(sums)
+    measures = ["count(*) as n"] + [f"sum({c}) as s{i}" for i, c in enumerate(sums)]
+    if g["kind"] == "region":
+        geo_sel, geo_grp = [":@computed_region_f5dn_yrer as g"], ["g"]
+    elif g["kind"] == "board":
+        geo_sel, geo_grp = [f"{g['boro']} as gb", f"{g['board']} as gc"], ["gb", "gc"]
+    else:
+        geo_sel, geo_grp = [], []
+    if g.get("precinct"):          # NYPD tables: the precinct NYPD recorded
+        geo_sel, geo_grp = geo_sel + [f"{g['precinct']} as gp"], geo_grp + ["gp"]
+    sel = ", ".join([f"date_trunc_ym({d}) as m"] + geo_sel + [f"{la_col} as la", f"{lo_col} as lo"]
+                    + ([f"{sp['field']} as k"] if sp else []) + measures)
+    grp = ", ".join(["m"] + geo_grp + ["la", "lo"] + (["k"] if sp else []))
     out = defaultdict(int)
-    cache = {}
-    offset = 0
-    while True:
-        rows = soql(src["dataset"], **{"$select": f"{d} as dt, {g['lat']} as la, {g['lon']} as lo",
-                                       "$where": where_join(win, src.get("where")),
-                                       "$order": ":id", "$limit": PAGE, "$offset": offset})
+    rmap = region_map() if g["kind"] == "region" else None
+
+    def run(clo, chi, depth=0):
+        win = f"{d} >= '{clo}T00:00:00' and {d} < '{chi}T00:00:00'"
+        rows = soql(src["dataset"], **{"$select": sel, "$where": where_join(win, src.get("where"), split_where_for(sp, split_values)),
+                                       "$group": grp, "$limit": LIMIT})
+        if len(rows) >= LIMIT:
+            months = month_range(clo[:7], add_months(chi[:7], -1))
+            if len(months) < 2 or depth > 3:
+                raise RuntimeError(f"{src['dataset']} {clo}: more than {LIMIT:,} groups")
+            mid = months[len(months) // 2] + "-01"
+            run(clo, mid, depth + 1)
+            run(mid, chi, depth + 1)
+            return
         for r in rows:
-            if not r.get("dt"):
+            if not r.get("m") or r.get("n") in (None, ""):
                 continue
-            m = month_key(r["dt"])
-            try:
-                la, lo_ = float(r["la"]), float(r["lo"])
-            except (KeyError, TypeError, ValueError):
-                out[(m, "none", None)] += 1
+            vals = [(None, int(float(r["n"])))] + [(c, int(float(r.get(f"s{i}") or 0))) for i, c in enumerate(sums)]
+            vals = [(c, n) for c, n in vals if n]
+            if not vals:
                 continue
-            if la < 0 < lo_:              # swapped columns (the shootings table)
-                la, lo_ = lo_, la
-            if not (40.4 < la < 41.0 and -74.3 < lo_ < -73.6):
-                out[(m, "none", None)] += 1
-                continue
-            key = (round(la, 5), round(lo_, 5))
-            b = cache.get(key)
-            if b is None:
-                p = Point(lo_, la)
-                b = "none"
-                for i in tree.query(p):
-                    if geoms[i].covers(p):
-                        b = cd_bucket(codes[i])
-                        break
-                cache[key] = b
-            out[(m, b, None)] += 1
-        if len(rows) < PAGE:
-            break
-        offset += PAGE
+            m = month_key(r["m"])
+            cd_loc, pk, ck = place(r.get("la"), r.get("lo"))
+            if rmap is not None:
+                cd = cd_bucket(rmap.get(str(r.get("g")))) if r.get("g") is not None else "none"
+            elif g["kind"] == "board":
+                cd = board_to_cd(r.get("gb"), r.get("gc"))
+            else:
+                cd = cd_loc
+            if g.get("precinct"):
+                try:
+                    pk = "p" + str(int(float(r.get("gp"))))
+                    if pk[1:] not in PCT_SET:
+                        pk = "p_none"
+                except (TypeError, ValueError):
+                    pk = "p_none"
+            k = r.get("k") if sp else None
+            for c, n in vals:
+                out[(m, cd, k, c)] += n
+                out[(m, pk, k, c)] += n
+                out[(m, ck, k, c)] += n
+
+    for clo, chi in quarter_chunks(lo, hi):
+        run(clo, chi)
     return out
 
 
@@ -294,14 +336,18 @@ def assemble(ind, counts, covered, latest, sources_meta, today):
     start, end = months_with[0], months_with[-1]
     months = month_range(start, end)
     buckets = DISTRICTS + [f"b{b}" for b in BORO_NAME] + ["none"]
+    pcts = ["p" + c for c in sorted(set(geo.layer("pct")[2]), key=int)] + ["p_none"]
+    ccs = ["c" + c for c in sorted(set(geo.layer("cc")[2]), key=int)] + ["c_none"]
     series = {}
-    for b in buckets:
+    for b in buckets + pcts + ccs:
         series[b] = [counts.get((m, b), 0) if m in covered else None for m in months]
     for code in BORO_NAME:
         cds = [c for c in DISTRICTS if c[0] == code] + [f"b{code}"]
         series[f"boro{code}"] = [None if m not in covered else sum(series[c][i] for c in cds) for i, m in enumerate(months)]
     series["city"] = [None if m not in covered else sum(series[b][i] for b in buckets) for i, m in enumerate(months)]
     total = sum(v for v in series["city"] if v)
+    in_pct = sum(sum(v for v in series[c] if v) for c in pcts[:-1])
+    in_cc = sum(sum(v for v in series[c] if v) for c in ccs[:-1])
     in_cd = sum(sum(v for v in series[c] if v) for c in DISTRICTS)
     no_loc = sum(v for v in series["none"] if v)
     # trim empty leading months (a source can start before its first row)
@@ -319,6 +365,9 @@ def assemble(ind, counts, covered, latest, sources_meta, today):
         "start": start, "end": end, "latest_date": latest, "gaps": gaps,
         "share_in_districts": round(in_cd / total, 4) if total else None,
         "share_no_location": round(no_loc / total, 4) if total else None,
+        "share_in_precincts": round(in_pct / total, 4) if total else None,
+        "share_in_council": round(in_cc / total, 4) if total else None,
+        "geo_version": GEO_VERSION,
         "total": total,
         "sources": sources_meta,
         "updated": today,
@@ -330,6 +379,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="refetch every month of every source")
     ap.add_argument("--only", help="comma-separated indicator ids")
+    ap.add_argument("--full-ids", help="comma-separated indicator ids to refetch whole; the rest refresh as usual")
+    ap.add_argument("--full-part", help="K/N: refetch whole the indicators in part K of N (by table); the rest refresh as usual")
     args = ap.parse_args()
 
     reg = json.loads(REGISTRY.read_text())
@@ -363,6 +414,15 @@ def main():
                     s["_from_auto"] = other["_to_auto"]
 
     # Plan each (indicator, source): which window to (re)fetch
+    full_ids = set((args.full_ids or "").split(",")) - {""}
+    if args.full_part:
+        # Each indicator's first table goes in one part, round-robin by table id, so a weekly run
+        # rebuilding one part covers every table every N weeks without hitting the job's time limit.
+        k, n = (int(x) for x in args.full_part.split("/"))
+        tables = sorted({i["sources"][0]["dataset"] for i in inds})
+        part = {t: j % n for j, t in enumerate(tables)}
+        full_ids |= {i["id"] for i in inds if part[i["sources"][0]["dataset"]] == k}
+        log(f"full rebuild, part {k} of {n}: {', '.join(sorted(full_ids))}")
     plans = []   # (ind, src_index, lo, hi, full_window)
     existing = {ind["id"]: load_existing(ind["id"]) for ind in inds}
     for ind in inds:
@@ -372,7 +432,7 @@ def main():
             lo, hi = source_window(s, today)
             prev = old_src.get(s["dataset"])
             changed = not prev or prev.get("rows_updated") != metas[s["dataset"]]["rows_updated"]
-            if args.full or not old or not prev or prev.get("from") != lo or (s.get("_to_auto") and prev.get("to") != s["_to_auto"]):
+            if args.full or ind["id"] in full_ids or not old or old.get("geo_version") != GEO_VERSION or not prev or prev.get("from") != lo or (s.get("_to_auto") and prev.get("to") != s["_to_auto"]):
                 plans.append((ind, si, lo, hi, True))
             elif changed:
                 if s.get("_to_auto"):          # closed historic table changed: refetch it whole
@@ -387,6 +447,7 @@ def main():
     for p in plans:
         ind, si, lo, hi, full = p
         s = ind["sources"][si]
+        # counts and sums of the same rows share a pass (crashes, crash injuries and crash deaths)
         key = (s["dataset"], s["date"], json.dumps(s["geo"], sort_keys=True), s.get("where"),
                (s.get("split") or {}).get("field"), lo, hi)
         batches[key].append(p)
@@ -400,16 +461,18 @@ def main():
         s0 = ind0["sources"][si0]
         ids = ", ".join(g[0]["id"] for g in group)
         log(f"{s0['dataset']} {lo}→{hi} for {ids}")
-        split_vals = set()
+        split_vals, sums = set(), set()
         for ind, si, *_ in group:
             split_vals.update((ind["sources"][si].get("split") or {}).get("values", []))
+            if ind["sources"][si].get("sum"):
+                sums.add(ind["sources"][si]["sum"])
         try:
             agg = defaultdict(int)
             chunks = year_chunks(lo, hi)
             for clo, chi in chunks:
                 t = time.time()
-                part = fetch_points(s0, clo, chi) if s0["geo"]["kind"] == "points" else fetch_grouped(s0, clo, chi, split_vals)
-                n = sum(part.values())
+                part = fetch(s0, clo, chi, split_vals, sums)
+                n = sum(v for (m_, b, k, c), v in part.items() if c is None and not b.startswith(("p", "c")))
                 log(f"   {clo[:4]}: {n:,} rows counted in {time.time() - t:.0f}s")
                 for k, v in part.items():
                     agg[k] += v
@@ -422,9 +485,10 @@ def main():
             continue
         for ind, si, *_ in group:
             vals = set((ind["sources"][si].get("split") or {}).get("values", []))
+            meas = ind["sources"][si].get("sum")
             mine = defaultdict(int)
-            for (m, b, k), v in agg.items():
-                if not vals or k in vals:
+            for (m, b, k, c), v in agg.items():
+                if c == meas and (not vals or k in vals):
                     mine[(m, b)] += v
             if sum(mine.values()) == 0:
                 failed.add(ind["id"])
@@ -474,7 +538,8 @@ def main():
         doc = assemble(ind, counts, covered, latest, sources_meta, today)
         (OUT / f"{iid}.json").write_text(json.dumps(doc, separators=(",", ":")))
         log(f"{iid}: {doc['start']}→{doc['end']}, {doc['total']:,} total, "
-            f"{doc['share_in_districts']:.1%} in the 59 districts, {doc['share_no_location']:.1%} without a location")
+            f"{doc['share_in_districts']:.1%} in the 59 districts, {doc['share_in_precincts']:.1%} in a precinct, "
+            f"{doc['share_in_council']:.1%} in a council district, {doc['share_no_location']:.1%} without a location")
         index.append({k: v for k, v in doc.items() if k != "series"})
 
     # Index keeps registry order and any indicators not rebuilt this run
@@ -489,7 +554,8 @@ def main():
 
     # District names (once; they don't change)
     dpath = OUT / "districts.json"
-    if not dpath.exists() or args.full:
+    have = json.loads(dpath.read_text()) if dpath.exists() else {}
+    if not have.get("precincts") or args.full:
         try:
             rows = soql(CD_NAMES, **{"$limit": 100})
             names = {}
@@ -498,7 +564,10 @@ def main():
                 if b and r.get("cd_number"):
                     names[f"{b}{int(r['cd_number']):02d}"] = r.get("cd_name", "").strip()
             dist = [{"cd": c, "boro": BORO_NAME[c[0]], "num": int(c[1:]), "name": names.get(c, "")} for c in DISTRICTS]
-            dpath.write_text(json.dumps({"districts": dist, "boroughs": BORO_NAME}, indent=1))
+            pcts = [{"key": "p" + c, "num": int(c), "boro": BORO_NAME.get(geo.precinct_boro(c), "")}
+                    for c in sorted(set(geo.layer("pct")[2]), key=int)]
+            ccs = [{"key": "c" + c, "num": int(c)} for c in sorted(set(geo.layer("cc")[2]), key=int)]
+            dpath.write_text(json.dumps({"districts": dist, "boroughs": BORO_NAME, "precincts": pcts, "council": ccs}, indent=1))
         except Exception as e:
             errors.append(f"district names: {e}")
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Compare — NYC Open Data Explorer</title>
-<meta name="description" content="Put City measures side by side over time, or plot the 59 community districts against each other per resident, counted from the City's own open data.">
+<meta name="description" content="Put City measures side by side over time, or plot community districts, police precincts or council districts against each other per resident, counted from the City's own open data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -100,7 +100,7 @@
 <main class="wrap">
   <section class="cp-hero">
     <h2>Compare</h2>
-    <p id="cp-lede">Put up to three City measures side by side over time, for the whole city, a borough or any of the 59 community districts. Each is counted by month from the City's own open data, and checked against the figures the agencies publish.</p>
+    <p id="cp-lede">Put up to three City measures side by side over time, for the whole city, a borough, a community district, a police precinct or a council district. Each is counted by month from the City's own open data.</p>
   </section>
 
   <div class="cp-controls" id="cp-controls" aria-label="Chart settings"></div>
@@ -111,7 +111,7 @@
   <div class="cp-tools" id="cp-tools"></div>
   <h3 style="font-family:var(--font-display);font-size:20px;margin:0 0 10px">What these count</h3>
   <div class="cp-defs" id="cp-defs"></div>
-  <p class="cp-foot">Counts come from the City's open data, grouped by month and by community district each morning. A district is where the event happened, as the City's data records it. Places outside the 59 districts (big parks, airports) count toward their borough and the city; records with no location count toward the city only. <a href="methodology.html#compare">How each indicator is built and checked</a>.</p>
+  <p class="cp-foot">Counts come from the City's open data, grouped each morning by month and by community district, police precinct and council district. A place is where the event happened, as the City's data records it; NYPD records use the precinct NYPD recorded. Places outside the 59 community districts (big parks, airports) count toward their borough and the city; records with no location count toward the city only. <a href="methodology.html#compare">How each indicator is built and checked</a>.</p>
 </main>
 
 <script src="js/compare.js"></script>

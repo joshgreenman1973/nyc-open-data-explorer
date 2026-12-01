@@ -1,0 +1,12 @@
+{
+  "_readme": "Citywide lines from the Mayor's Management Report (rbed-zzin), one value per fiscal year (July to June). build/mmr.py takes each indicator's June row, which carries the full-year figure. mmr_id is the report's own indicator id.",
+  "indicators": [
+    {"id": "mmr-major-felonies", "mmr_id": "3943", "short": "Major felonies (MMR)", "unit": "crimes", "agency": "NYPD"},
+    {"id": "mmr-shootings", "mmr_id": "15573", "short": "Shootings (MMR)", "unit": "incidents", "agency": "NYPD"},
+    {"id": "mmr-traffic-deaths", "mmr_id": "2928", "short": "Traffic deaths (MMR)", "unit": "deaths", "agency": "DOT"},
+    {"id": "mmr-structural-fires", "mmr_id": "10169", "short": "Structural fires (MMR)", "unit": "fires per 100,000 people", "agency": "FDNY"},
+    {"id": "mmr-shelter", "mmr_id": "13713", "short": "People in shelter (MMR)", "unit": "people per day, on average", "agency": "DHS"},
+    {"id": "mmr-jail", "mmr_id": "2381", "short": "Jail population (MMR)", "unit": "people per day, on average", "agency": "DOC"},
+    {"id": "mmr-rat-signs", "mmr_id": "9202", "short": "Rat signs found (MMR)", "unit": "percent of initial inspections", "agency": "DOHMH"}
+  ]
+}

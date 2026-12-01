@@ -37,14 +37,20 @@ jobs:
       - name: Public dataset requests (help desk log)
         run: python build/helpdesk.py
 
-      # Compare page: refetch recent months daily, rebuild every month of every source on Sundays.
-      # A failure keeps yesterday's files and shows as a failed step; it doesn't block the commit.
+      # Compare page: refetch recent months daily. On Sundays also rebuild every month of a third of
+      # the source tables, in turn, so each is rebuilt every three weeks (all at once takes about 1.5
+      # to 2 hours, too close to the time limit). A failure keeps yesterday's files and shows as a
+      # failed step; it doesn't block the commit.
       - name: Indicators for the compare page
         run: |
           pip install --quiet shapely==2.0.7
-          if [ "$(date -u +%u)" = "7" ]; then python build/indicators.py --full; else python build/indicators.py; fi
+          if [ "$(date -u +%u)" = "7" ]; then python build/indicators.py --full-part "$(( $(date -u +%V | sed 's/^0//') % 3 ))/3"; else python build/indicators.py; fi
         continue-on-error: true
         timeout-minutes: 150
+
+      - name: Mayor's Management Report lines for the compare page
+        run: python build/mmr.py
+        continue-on-error: true
 
       - name: Commit changes
         run: |

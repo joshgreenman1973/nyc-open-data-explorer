@@ -15,7 +15,7 @@ Live: https://joshgreenman1973.github.io/nyc-open-data-explorer/
 - **Overdue flag** — compares each dataset's agency-declared update frequency with its actual last update
 - **Column search** — `col:bbl` finds every dataset with a BBL field; column names are also fuzzy-searched
 - **Charts** — every tabular dataset's preview opens with a chart (over time or by value), counted live by the City's API (`js/chart.js`)
-- **Compare** — up to three hand-checked indicators over time for the city, a borough or any of the 59 community districts, or the 59 districts plotted against each other per resident (`compare.html`, `build/indicators.py`, `build/indicators.json`, `build/population.py`)
+- **Compare** — up to three of 23 hand-checked indicators over time for the city, a borough, a community district, a police precinct or a council district, or the places of one kind plotted against each other per resident, plus seven yearly citywide lines from the Mayor's Management Report (`compare.html`, `build/indicators.py`, `build/indicators.json`, `build/geo.py`, `build/population.py`, `build/mmr.py`)
 - **Preview drawer** — columns, live sample rows + row count, copy-API/CSV buttons, similar datasets, recent listing changes, without leaving the page
 - **What people ask for** — the City's own log of public dataset requests (`requests.html`, plus a rail summary): what New Yorkers asked it to publish, what the agency answered and the 558 requests sitting past the City's 60-day deadline
 - Table/map twins collapsed into one card; stalled feeds flagged instead of shown as zero in the weekly cards
@@ -31,14 +31,17 @@ nyc-open-data-explorer/
 │   ├── weekly_stats.py         # "Week in city data" cards, with stall detection
 │   ├── news_match.py           # Headlines -> datasets (Google News, Bing fallback)
 │   ├── indicators.json         # Hand-edited list of compare-page indicators (what each counts, from where)
-│   ├── population.py           # One-time: 2020 residents and 2024 jobs per community district (needs CENSUS_API_KEY)
-│   └── indicators.py           # Counts each indicator by month x community district -> data/indicators/
+│   ├── population.py           # One-time: 2020 residents and 2024 jobs per district, precinct, council district (needs CENSUS_API_KEY)
+│   ├── geo.py                  # Boundaries: community districts, precincts (current), council districts (2023)
+│   ├── mmr.json                # Mayor's Management Report indicators shown as yearly citywide lines
+│   ├── mmr.py                  # Fetches those lines -> data/indicators/mmr-*.json
+│   └── indicators.py           # Counts each indicator by month x district, precinct, council district -> data/indicators/
 ├── data/
 │   ├── catalog.json            # Full archive (descriptions, columns, all fields)
 │   ├── catalog.min.json        # Search-optimized payload the front end loads
 │   ├── changelog.json          # Catalog change events (front end + changes.html)
 │   ├── changelog_state.json    # Ids ever seen + pending removals (build state only)
-│   └── indicators/             # One file per indicator + index.json + districts.json
+│   └── indicators/             # One file per indicator + index.json, mmr-index.json, districts.json, population.json
 ├── css/styles.css
 ├── js/app.js                   # Render, search (Fuse.js), filter, sort, drawer
 ├── js/chart.js                 # Chart section of the preview drawer

@@ -1053,3 +1053,5 @@ body.drawer-open { overflow: hidden; }
   .ch-controls select { max-width: 100%; }
   .ch-bar { grid-template-columns: minmax(80px, 40%) 1fr 44px; }
 }
+
+.dr-compare { font-size: 13.5px; margin: 10px 0 0; padding: 8px 10px; border-left: 3px solid var(--focus); background: var(--surface); }
