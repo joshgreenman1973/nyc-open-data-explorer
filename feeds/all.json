@@ -1,45 +1,165 @@
 {
   "title": "NYC Open Data — Most recently updated",
-  "generated": "2026-11-30T22:28:58+00:00",
+  "generated": "2026-12-01T23:30:00+00:00",
   "items": [
     {
-      "id": "i4gi-tjb9",
-      "name": "DOT Traffic Speeds",
-      "category": "Transportation",
+      "id": "4gme-r92c",
+      "name": "AIR_LOT_POLYGON",
+      "category": "Government Operations",
       "agency": "No agency listed",
-      "updated": "2026-11-30T22:24:41.000Z",
-      "created": "2017-04-17T18:31:04.000Z",
-      "views": 53822,
-      "url": "https://data.cityofnewyork.us/d/i4gi-tjb9"
+      "updated": "2026-12-01T23:29:23.000Z",
+      "created": "2024-10-16T19:52:43.000Z",
+      "views": 323,
+      "url": "https://data.cityofnewyork.us/d/4gme-r92c"
+    },
+    {
+      "id": "45at-qem6",
+      "name": "AIR_LOT_POLYGON",
+      "category": "Uncategorized",
+      "agency": "No agency listed",
+      "updated": "2026-12-01T23:29:23.000Z",
+      "created": "2024-10-16T19:52:39.000Z",
+      "views": 212,
+      "url": "https://data.cityofnewyork.us/d/45at-qem6"
     },
     {
       "id": "t3jq-9nkf",
       "name": "NYC Agencies and Governance Organizations",
       "category": "Government Operations",
       "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-11-30T22:15:36.000Z",
+      "updated": "2026-12-01T23:15:30.000Z",
       "created": "2025-09-05T13:06:28.000Z",
-      "views": 8450,
+      "views": 8518,
       "url": "https://data.cityofnewyork.us/d/t3jq-9nkf"
     },
     {
-      "id": "n6c5-95xh",
-      "name": "LinkNYC Kiosk Status",
-      "category": "Government Operations",
-      "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-11-30T22:10:01.000Z",
-      "created": "2018-11-20T19:54:39.000Z",
-      "views": 15729,
-      "url": "https://data.cityofnewyork.us/d/n6c5-95xh"
+      "id": "p32s-yqxq",
+      "name": "Historical Driver Application Status",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T23:14:08.000Z",
+      "created": "2016-06-16T18:07:19.000Z",
+      "views": 21162,
+      "url": "https://data.cityofnewyork.us/d/p32s-yqxq"
+    },
+    {
+      "id": "dpec-ucu7",
+      "name": "TLC New Driver Application Status",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T23:14:02.000Z",
+      "created": "2016-05-17T18:43:43.000Z",
+      "views": 1763874,
+      "url": "https://data.cityofnewyork.us/d/dpec-ucu7"
+    },
+    {
+      "id": "i4gi-tjb9",
+      "name": "DOT Traffic Speeds",
+      "category": "Transportation",
+      "agency": "No agency listed",
+      "updated": "2026-12-01T23:12:21.000Z",
+      "created": "2017-04-17T18:31:04.000Z",
+      "views": 53975,
+      "url": "https://data.cityofnewyork.us/d/i4gi-tjb9"
+    },
+    {
+      "id": "43nn-pn8j",
+      "name": "DOHMH New York City Restaurant Inspection Results",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-12-01T23:11:44.000Z",
+      "created": "2014-08-01T19:10:59.000Z",
+      "views": 506562,
+      "url": "https://data.cityofnewyork.us/d/43nn-pn8j"
+    },
+    {
+      "id": "rdxc-q253",
+      "name": "Street Hail Livery (SHL) Taxi Initial Inspection Schedule",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T23:05:33.000Z",
+      "created": "2017-03-21T21:48:56.000Z",
+      "views": 8455,
+      "url": "https://data.cityofnewyork.us/d/rdxc-q253"
+    },
+    {
+      "id": "eccv-9dzr",
+      "name": "CURRENT BASES",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T23:04:51.000Z",
+      "created": "2015-04-21T17:43:01.000Z",
+      "views": 134928,
+      "url": "https://data.cityofnewyork.us/d/eccv-9dzr"
+    },
+    {
+      "id": "2v9c-2k7f",
+      "name": "FHV Base Aggregate Report",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T23:04:44.000Z",
+      "created": "2016-04-07T16:15:02.000Z",
+      "views": 157136,
+      "url": "https://data.cityofnewyork.us/d/2v9c-2k7f"
+    },
+    {
+      "id": "ht4t-wzcm",
+      "name": "Taxi Improvement Fund (TIF) Medallion Payments",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T23:03:54.000Z",
+      "created": "2016-11-17T14:57:46.000Z",
+      "views": 23332,
+      "url": "https://data.cityofnewyork.us/d/ht4t-wzcm"
+    },
+    {
+      "id": "tb8q-a3ar",
+      "name": "Order to Repair/Vacate Orders",
+      "category": "Housing & Development",
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-01T21:41:39.000Z",
+      "created": "2018-03-05T20:56:41.000Z",
+      "views": 32265,
+      "url": "https://data.cityofnewyork.us/d/tb8q-a3ar"
+    },
+    {
+      "id": "bs8b-p36w",
+      "name": "DOB Certificate Of Occupancy",
+      "category": "Housing & Development",
+      "agency": "No agency listed",
+      "updated": "2026-12-01T21:37:32.000Z",
+      "created": "2017-06-30T19:26:39.000Z",
+      "views": 93129,
+      "url": "https://data.cityofnewyork.us/d/bs8b-p36w"
+    },
+    {
+      "id": "w9ak-ipjd",
+      "name": "DOB NOW: Build – Job Application Filings",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-01T21:35:50.000Z",
+      "created": "2016-05-26T13:34:09.000Z",
+      "views": 176416,
+      "url": "https://data.cityofnewyork.us/d/w9ak-ipjd"
+    },
+    {
+      "id": "vq35-j9qm",
+      "name": "Asbestos Control Program (ACP7)",
+      "category": "Environment",
+      "agency": "Department of Environmental Protection (DEP)",
+      "updated": "2026-12-01T21:34:11.000Z",
+      "created": "2018-02-21T19:46:08.000Z",
+      "views": 25834,
+      "url": "https://data.cityofnewyork.us/d/vq35-j9qm"
     },
     {
       "id": "e5aq-a4j2",
       "name": "DOB NOW Elevator Safety Compliance",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T21:32:43.000Z",
+      "updated": "2026-12-01T21:33:05.000Z",
       "created": "2023-01-27T20:04:44.000Z",
-      "views": 39063,
+      "views": 39817,
       "url": "https://data.cityofnewyork.us/d/e5aq-a4j2"
     },
     {
@@ -47,69 +167,99 @@
       "name": ".nyc Domain Registrations",
       "category": "Business",
       "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-11-30T21:31:30.000Z",
+      "updated": "2026-12-01T21:31:39.000Z",
       "created": "2015-07-13T18:48:56.000Z",
-      "views": 16065,
+      "views": 16077,
       "url": "https://data.cityofnewyork.us/d/9cw8-7heb"
     },
     {
-      "id": "w9ak-ipjd",
-      "name": "DOB NOW: Build – Job Application Filings",
+      "id": "59kj-x8nc",
+      "name": "Housing Litigations",
       "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T21:27:56.000Z",
-      "created": "2016-05-26T13:34:09.000Z",
-      "views": 176149,
-      "url": "https://data.cityofnewyork.us/d/w9ak-ipjd"
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-01T21:19:17.000Z",
+      "created": "2013-11-18T19:00:32.000Z",
+      "views": 49980,
+      "url": "https://data.cityofnewyork.us/d/59kj-x8nc"
     },
     {
       "id": "xmmq-y7za",
       "name": "DOB NOW: Electrical Permit Details",
       "category": "Government Operations",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T21:07:41.000Z",
+      "updated": "2026-12-01T21:17:18.000Z",
       "created": "2019-04-17T16:43:07.000Z",
-      "views": 13357,
+      "views": 13374,
       "url": "https://data.cityofnewyork.us/d/xmmq-y7za"
+    },
+    {
+      "id": "t8hj-ruu2",
+      "name": "DOB License Info",
+      "category": "Housing & Development",
+      "agency": "No agency listed",
+      "updated": "2026-12-01T21:16:57.000Z",
+      "created": "2017-06-08T16:41:22.000Z",
+      "views": 39518,
+      "url": "https://data.cityofnewyork.us/d/t8hj-ruu2"
     },
     {
       "id": "i296-73x5",
       "name": "DOB Stalled Construction Sites",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T21:03:26.000Z",
+      "updated": "2026-12-01T21:16:32.000Z",
       "created": "2013-04-18T15:19:09.000Z",
-      "views": 24609,
+      "views": 24641,
       "url": "https://data.cityofnewyork.us/d/i296-73x5"
+    },
+    {
+      "id": "pkdm-hqz6",
+      "name": "DOB NOW: Certificate of Occupancy",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-01T21:01:51.000Z",
+      "created": "2022-05-17T17:24:15.000Z",
+      "views": 31012,
+      "url": "https://data.cityofnewyork.us/d/pkdm-hqz6"
+    },
+    {
+      "id": "n4tc-j6kh",
+      "name": "Inspections Requested",
+      "category": "Education",
+      "agency": "School Construction Authority (SCA)",
+      "updated": "2026-12-01T21:00:36.000Z",
+      "created": "2015-08-12T13:45:30.000Z",
+      "views": 2301,
+      "url": "https://data.cityofnewyork.us/d/n4tc-j6kh"
+    },
+    {
+      "id": "6246-94tp",
+      "name": "Observations And Statuses For Inspections",
+      "category": "Education",
+      "agency": "School Construction Authority (SCA)",
+      "updated": "2026-12-01T21:00:31.000Z",
+      "created": "2015-08-12T13:46:01.000Z",
+      "views": 2088,
+      "url": "https://data.cityofnewyork.us/d/6246-94tp"
     },
     {
       "id": "52dp-yji6",
       "name": "DOB NOW: Safety Boiler",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T20:53:36.000Z",
+      "updated": "2026-12-01T20:45:29.000Z",
       "created": "2017-09-14T20:55:30.000Z",
-      "views": 31512,
+      "views": 31553,
       "url": "https://data.cityofnewyork.us/d/52dp-yji6"
-    },
-    {
-      "id": "mdcw-n682",
-      "name": "Greenbook",
-      "category": "Procurement & Contracts",
-      "agency": "Department of Citywide Administrative Services (DCAS)",
-      "updated": "2026-11-30T20:49:49.000Z",
-      "created": "2015-04-27T21:26:31.000Z",
-      "views": 68112,
-      "url": "https://data.cityofnewyork.us/d/mdcw-n682"
     },
     {
       "id": "cspg-yi7g",
       "name": "Construction Demolition Registrants",
       "category": "Government Operations",
       "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:44:51.000Z",
+      "updated": "2026-12-01T20:38:20.000Z",
       "created": "2017-03-10T20:42:45.000Z",
-      "views": 36219,
+      "views": 36237,
       "url": "https://data.cityofnewyork.us/d/cspg-yi7g"
     },
     {
@@ -117,19 +267,29 @@
       "name": "Self Hauler Registrants",
       "category": "Government Operations",
       "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:43:55.000Z",
+      "updated": "2026-12-01T20:38:03.000Z",
       "created": "2017-03-10T21:05:31.000Z",
-      "views": 34952,
+      "views": 34958,
       "url": "https://data.cityofnewyork.us/d/a8wp-rerh"
+    },
+    {
+      "id": "gakf-suji",
+      "name": "Inmate Incidents - Slashing and Stabbing",
+      "category": "Public Safety",
+      "agency": "Department of Correction (DOC)",
+      "updated": "2026-12-01T20:37:36.000Z",
+      "created": "2016-03-23T18:28:11.000Z",
+      "views": 6407,
+      "url": "https://data.cityofnewyork.us/d/gakf-suji"
     },
     {
       "id": "krx7-u82t",
       "name": "Trade Waste Broker Registrants",
       "category": "Government Operations",
       "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:43:15.000Z",
+      "updated": "2026-12-01T20:37:33.000Z",
       "created": "2017-03-28T18:10:06.000Z",
-      "views": 26917,
+      "views": 26931,
       "url": "https://data.cityofnewyork.us/d/krx7-u82t"
     },
     {
@@ -137,9 +297,9 @@
       "name": "Trade Waste Hauler Licensees",
       "category": "Government Operations",
       "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:42:27.000Z",
+      "updated": "2026-12-01T20:37:16.000Z",
       "created": "2017-03-09T22:33:41.000Z",
-      "views": 81831,
+      "views": 81849,
       "url": "https://data.cityofnewyork.us/d/867j-5pgi"
     },
     {
@@ -147,9 +307,9 @@
       "name": "Wholesale Markets",
       "category": "Government Operations",
       "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:41:41.000Z",
+      "updated": "2026-12-01T20:36:52.000Z",
       "created": "2017-03-10T21:14:47.000Z",
-      "views": 26981,
+      "views": 27010,
       "url": "https://data.cityofnewyork.us/d/87fx-28ei"
     },
     {
@@ -157,19 +317,39 @@
       "name": "COVID-19 Daily Counts of Cases, Hospitalizations, and Deaths",
       "category": "Health",
       "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-11-30T20:39:38.000Z",
+      "updated": "2026-12-01T20:34:30.000Z",
       "created": "2020-04-30T17:15:03.000Z",
-      "views": 157219,
+      "views": 157271,
       "url": "https://data.cityofnewyork.us/d/rc75-m7u3"
+    },
+    {
+      "id": "k548-32d3",
+      "name": "Inmate Incidents - Inmate Fights",
+      "category": "Public Safety",
+      "agency": "Department of Correction (DOC)",
+      "updated": "2026-12-01T20:31:43.000Z",
+      "created": "2016-03-23T18:28:17.000Z",
+      "views": 3875,
+      "url": "https://data.cityofnewyork.us/d/k548-32d3"
+    },
+    {
+      "id": "94ri-3ium",
+      "name": "Inmate Discharges",
+      "category": "Public Safety",
+      "agency": "Department of Correction (DOC)",
+      "updated": "2026-12-01T20:31:30.000Z",
+      "created": "2016-03-23T18:28:40.000Z",
+      "views": 11101,
+      "url": "https://data.cityofnewyork.us/d/94ri-3ium"
     },
     {
       "id": "g76y-dcqj",
       "name": "DOB After Hour Variance Permits",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T20:34:12.000Z",
+      "updated": "2026-12-01T20:31:14.000Z",
       "created": "2020-09-17T15:39:43.000Z",
-      "views": 8810,
+      "views": 8824,
       "url": "https://data.cityofnewyork.us/d/g76y-dcqj"
     },
     {
@@ -177,19 +357,89 @@
       "name": "Film Permits",
       "category": "Government Operations",
       "agency": "Mayor’s Office of Media and Entertainment (MOME)",
-      "updated": "2026-11-30T20:31:51.000Z",
+      "updated": "2026-12-01T20:31:06.000Z",
       "created": "2015-07-27T16:07:21.000Z",
-      "views": 577236,
+      "views": 577613,
       "url": "https://data.cityofnewyork.us/d/tg4x-b46p"
+    },
+    {
+      "id": "6teu-xtgp",
+      "name": "Inmate Admissions",
+      "category": "Public Safety",
+      "agency": "Department of Correction (DOC)",
+      "updated": "2026-12-01T20:31:05.000Z",
+      "created": "2016-03-23T18:28:55.000Z",
+      "views": 11257,
+      "url": "https://data.cityofnewyork.us/d/6teu-xtgp"
+    },
+    {
+      "id": "7hi3-kaps",
+      "name": "Staff Injuries - Class A Injuries",
+      "category": "Public Safety",
+      "agency": "Department of Correction (DOC)",
+      "updated": "2026-12-01T20:30:28.000Z",
+      "created": "2016-03-23T18:29:32.000Z",
+      "views": 1830,
+      "url": "https://data.cityofnewyork.us/d/7hi3-kaps"
+    },
+    {
+      "id": "feu5-w2e2",
+      "name": "Registration Contacts",
+      "category": "Housing & Development",
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-01T20:27:43.000Z",
+      "created": "2013-11-18T21:16:19.000Z",
+      "views": 35430,
+      "url": "https://data.cityofnewyork.us/d/feu5-w2e2"
+    },
+    {
+      "id": "tesw-yqqr",
+      "name": "Multiple Dwelling Registrations",
+      "category": "Housing & Development",
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-01T20:26:45.000Z",
+      "created": "2013-11-18T19:13:20.000Z",
+      "views": 63832,
+      "url": "https://data.cityofnewyork.us/d/tesw-yqqr"
+    },
+    {
+      "id": "td5q-ry6d",
+      "name": "Medallion Drivers – Passenger Assistance Trained",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T20:25:49.000Z",
+      "created": "2013-03-01T19:21:48.000Z",
+      "views": 17692,
+      "url": "https://data.cityofnewyork.us/d/td5q-ry6d"
+    },
+    {
+      "id": "jb3k-j3gp",
+      "name": "Medallion Drivers - Active",
+      "category": "Transportation",
+      "agency": "Taxi and Limousine Commission (TLC)",
+      "updated": "2026-12-01T20:24:46.000Z",
+      "created": "2013-12-26T19:23:30.000Z",
+      "views": 480293,
+      "url": "https://data.cityofnewyork.us/d/jb3k-j3gp"
+    },
+    {
+      "id": "erra-pzy8",
+      "name": "Inmate Assault on Staff",
+      "category": "Public Safety",
+      "agency": "Department of Correction (DOC)",
+      "updated": "2026-12-01T20:24:43.000Z",
+      "created": "2016-03-23T18:29:41.000Z",
+      "views": 4064,
+      "url": "https://data.cityofnewyork.us/d/erra-pzy8"
     },
     {
       "id": "tvpp-9vvx",
       "name": "NYC Permitted Event Information",
       "category": "Government Operations",
       "agency": "Office of Citywide Event Coordination and Management (CECM)",
-      "updated": "2026-11-30T20:28:38.000Z",
+      "updated": "2026-12-01T20:24:11.000Z",
       "created": "2013-11-06T18:26:59.000Z",
-      "views": 60672,
+      "views": 60822,
       "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
     },
     {
@@ -197,49 +447,29 @@
       "name": "Daily Inmates In Custody",
       "category": "Public Safety",
       "agency": "Department of Correction (DOC)",
-      "updated": "2026-11-30T20:27:07.000Z",
+      "updated": "2026-12-01T20:23:42.000Z",
       "created": "2016-03-23T18:29:15.000Z",
-      "views": 109923,
+      "views": 110031,
       "url": "https://data.cityofnewyork.us/d/7479-ugqb"
-    },
-    {
-      "id": "jb3k-j3gp",
-      "name": "Medallion Drivers - Active",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:25:36.000Z",
-      "created": "2013-12-26T19:23:30.000Z",
-      "views": 480027,
-      "url": "https://data.cityofnewyork.us/d/jb3k-j3gp"
     },
     {
       "id": "8wbx-tsch",
       "name": "For Hire Vehicles (FHV) - Active",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:24:46.000Z",
+      "updated": "2026-12-01T20:22:23.000Z",
       "created": "2015-07-16T17:33:32.000Z",
-      "views": 3982444,
+      "views": 3984069,
       "url": "https://data.cityofnewyork.us/d/8wbx-tsch"
-    },
-    {
-      "id": "td5q-ry6d",
-      "name": "Medallion Drivers – Passenger Assistance Trained",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:23:38.000Z",
-      "created": "2013-03-01T19:21:48.000Z",
-      "views": 17689,
-      "url": "https://data.cityofnewyork.us/d/td5q-ry6d"
     },
     {
       "id": "5tub-eh45",
       "name": "Street Hail Livery (SHL) Drivers - Active",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:21:52.000Z",
+      "updated": "2026-12-01T20:21:25.000Z",
       "created": "2014-08-18T18:33:15.000Z",
-      "views": 412715,
+      "views": 412812,
       "url": "https://data.cityofnewyork.us/d/5tub-eh45"
     },
     {
@@ -247,9 +477,9 @@
       "name": "For Hire Vehicles (FHV) - Active Drivers",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:18:04.000Z",
+      "updated": "2026-12-01T20:17:59.000Z",
       "created": "2015-07-16T17:24:02.000Z",
-      "views": 1830791,
+      "views": 1831358,
       "url": "https://data.cityofnewyork.us/d/xjfq-wh2d"
     },
     {
@@ -257,9 +487,9 @@
       "name": "Street Hail Livery (SHL) Permits",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:17:42.000Z",
+      "updated": "2026-12-01T20:16:16.000Z",
       "created": "2014-10-29T17:42:50.000Z",
-      "views": 128409,
+      "views": 128430,
       "url": "https://data.cityofnewyork.us/d/yhuu-4pt3"
     },
     {
@@ -267,240 +497,10 @@
       "name": "Medallion Vehicles - Authorized",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:16:19.000Z",
+      "updated": "2026-12-01T20:16:02.000Z",
       "created": "2013-03-01T19:27:08.000Z",
-      "views": 366761,
+      "views": 367047,
       "url": "https://data.cityofnewyork.us/d/rhe8-mgbb"
-    },
-    {
-      "id": "jgtb-hmpg",
-      "name": "Medallion Vehicles - Inactive",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-11-30T20:16:10.000Z",
-      "created": "2013-05-17T17:22:00.000Z",
-      "views": 100252,
-      "url": "https://data.cityofnewyork.us/d/jgtb-hmpg"
-    },
-    {
-      "id": "3279-pp7v",
-      "name": "OER Cleanup Sites",
-      "category": "Environment",
-      "agency": "Mayor's Office of Environmental Remediation (OER)",
-      "updated": "2026-11-30T20:15:08.000Z",
-      "created": "2019-09-25T19:13:49.000Z",
-      "views": 9141,
-      "url": "https://data.cityofnewyork.us/d/3279-pp7v"
-    },
-    {
-      "id": "exsg-kpya",
-      "name": "Denied TW and Wholesale Market Companies",
-      "category": "Business",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:08:10.000Z",
-      "created": "2018-12-26T18:08:02.000Z",
-      "views": 3805,
-      "url": "https://data.cityofnewyork.us/d/exsg-kpya"
-    },
-    {
-      "id": "if26-z6xq",
-      "name": "Food Scrap Drop-Off Locations in NYC",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-11-30T20:07:20.000Z",
-      "created": "2019-10-21T16:49:41.000Z",
-      "views": 13394,
-      "url": "https://data.cityofnewyork.us/d/if26-z6xq"
-    },
-    {
-      "id": "n5y5-3ud3",
-      "name": "Food Scrap Drop-Off Locations - Map",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-11-30T20:07:20.000Z",
-      "created": "2023-06-20T19:29:57.000Z",
-      "views": 4492,
-      "url": "https://data.cityofnewyork.us/d/n5y5-3ud3"
-    },
-    {
-      "id": "p2d7-vcsb",
-      "name": "BIC Complaints Inquiries",
-      "category": "Business",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:06:53.000Z",
-      "created": "2018-12-26T17:54:35.000Z",
-      "views": 4106,
-      "url": "https://data.cityofnewyork.us/d/p2d7-vcsb"
-    },
-    {
-      "id": "ys48-9d3c",
-      "name": "Annual Overweight Load (AOL) Permits",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-30T20:06:20.000Z",
-      "created": "2018-10-24T14:48:41.000Z",
-      "views": 1917,
-      "url": "https://data.cityofnewyork.us/d/ys48-9d3c"
-    },
-    {
-      "id": "9ibi-dfnm",
-      "name": "Annual Overweight Load (AOL) Permits Stipulations",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-30T20:06:12.000Z",
-      "created": "2018-10-24T14:56:16.000Z",
-      "views": 1343,
-      "url": "https://data.cityofnewyork.us/d/9ibi-dfnm"
-    },
-    {
-      "id": "upii-frjc",
-      "name": "BIC Issued Violations",
-      "category": "Business",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:04:17.000Z",
-      "created": "2018-12-26T18:28:14.000Z",
-      "views": 9336,
-      "url": "https://data.cityofnewyork.us/d/upii-frjc"
-    },
-    {
-      "id": "rbx6-tga4",
-      "name": "DOB NOW: Build – Approved Permits",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T20:03:52.000Z",
-      "created": "2016-05-26T13:36:30.000Z",
-      "views": 380889,
-      "url": "https://data.cityofnewyork.us/d/rbx6-tga4"
-    },
-    {
-      "id": "k46n-sa2m",
-      "name": "DHS Daily Report",
-      "category": "Social Services",
-      "agency": "Department of Homeless Services (DHS)",
-      "updated": "2026-11-30T20:03:41.000Z",
-      "created": "2013-08-22T19:20:30.000Z",
-      "views": 93700,
-      "url": "https://data.cityofnewyork.us/d/k46n-sa2m"
-    },
-    {
-      "id": "tqtj-sjs8",
-      "name": "Street Construction Permits (2022 - Present)",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-11-30T20:02:18.000Z",
-      "created": "2018-12-17T18:27:24.000Z",
-      "views": 62259,
-      "url": "https://data.cityofnewyork.us/d/tqtj-sjs8"
-    },
-    {
-      "id": "n84m-kx4j",
-      "name": "Licensees and Registrants Fleet Information",
-      "category": "Business",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-11-30T20:01:36.000Z",
-      "created": "2018-12-26T18:14:29.000Z",
-      "views": 7365,
-      "url": "https://data.cityofnewyork.us/d/n84m-kx4j"
-    },
-    {
-      "id": "gkb8-hn5i",
-      "name": "Bus Stop Assets",
-      "category": "Transportation",
-      "agency": "No agency listed",
-      "updated": "2026-11-30T19:58:46.000Z",
-      "created": "2026-10-05T14:13:57.000Z",
-      "views": 243,
-      "url": "https://data.cityofnewyork.us/d/gkb8-hn5i"
-    },
-    {
-      "id": "vtuv-7iu3",
-      "name": "Bus Stop Accessibility Projects",
-      "category": "Transportation",
-      "agency": "No agency listed",
-      "updated": "2026-11-30T19:58:46.000Z",
-      "created": "2026-10-05T14:20:30.000Z",
-      "views": 170,
-      "url": "https://data.cityofnewyork.us/d/vtuv-7iu3"
-    },
-    {
-      "id": "9tj3-ecrv",
-      "name": "Bus Queue Jump Traffic Signal Locations",
-      "category": "Transportation",
-      "agency": "No agency listed",
-      "updated": "2026-11-30T19:58:40.000Z",
-      "created": "2026-09-21T15:14:33.000Z",
-      "views": 108,
-      "url": "https://data.cityofnewyork.us/d/9tj3-ecrv"
-    },
-    {
-      "id": "ps5m-zmfg",
-      "name": "Transit Signal Priority (TSP) Locations",
-      "category": "Transportation",
-      "agency": "No agency listed",
-      "updated": "2026-11-30T19:58:37.000Z",
-      "created": "2026-10-02T15:29:39.000Z",
-      "views": 157,
-      "url": "https://data.cityofnewyork.us/d/ps5m-zmfg"
-    },
-    {
-      "id": "9ycp-w8r6",
-      "name": "DOB NOW: Safety - Parking Structure Compliance Filings",
-      "category": "Uncategorized",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T19:46:31.000Z",
-      "created": "2025-06-18T16:22:55.000Z",
-      "views": 442,
-      "url": "https://data.cityofnewyork.us/d/9ycp-w8r6"
-    },
-    {
-      "id": "xxbr-ypig",
-      "name": "DOB NOW: Build – Limited Alteration Applications",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T19:37:02.000Z",
-      "created": "2021-10-25T19:56:39.000Z",
-      "views": 13570,
-      "url": "https://data.cityofnewyork.us/d/xxbr-ypig"
-    },
-    {
-      "id": "b9km-gdpy",
-      "name": "City Council Constituent Services (2015 to 2025)",
-      "category": "Maps & Geography",
-      "agency": "New York City Council (NYCC)",
-      "updated": "2026-11-30T19:10:47.000Z",
-      "created": "2016-02-24T21:17:54.000Z",
-      "views": 8740,
-      "url": "https://data.cityofnewyork.us/d/b9km-gdpy"
-    },
-    {
-      "id": "5tqd-u88y",
-      "name": "Local Law 251 of 2017: Published Data Asset Inventory",
-      "category": "Government Operations",
-      "agency": "No agency listed",
-      "updated": "2026-11-30T19:08:36.000Z",
-      "created": "2020-11-08T03:11:44.000Z",
-      "views": 21866,
-      "url": "https://data.cityofnewyork.us/d/5tqd-u88y"
-    },
-    {
-      "id": "3h2n-5cm9",
-      "name": "DOB Violations",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T18:45:17.000Z",
-      "created": "2015-11-24T20:50:03.000Z",
-      "views": 274287,
-      "url": "https://data.cityofnewyork.us/d/3h2n-5cm9"
-    },
-    {
-      "id": "xubg-57si",
-      "name": "DOB NOW: Safety – Facades Compliance Filings",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-11-30T18:32:46.000Z",
-      "created": "2016-09-09T15:34:48.000Z",
-      "views": 38396,
-      "url": "https://data.cityofnewyork.us/d/xubg-57si"
     }
   ]
 }
