@@ -54,7 +54,7 @@ def main():
             "id": ind["id"], "label": last["indicator"].strip(), "short": ind["short"], "unit": ind["unit"], "topic": TOPIC,
             "what": (last.get("description") or "").strip(),
             "caveats": [f"Reported by {last.get('agency_name') or ind['agency']} in the Mayor's Management Report. Each point is a full fiscal year, July through June, plotted at June.",
-                        "Citywide only: the report doesn't break this line down by district here.",
+                        "The report gives this figure for the whole city only.",
                         "The open data can lag the printed report by several months, and the report sometimes restates earlier years."],
             "annual": True, "fy": fys, "desired_direction": last.get("desireddirection"),
             "start": months[0], "end": months[-1], "latest_date": None, "gaps": [],

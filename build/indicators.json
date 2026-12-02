@@ -9,7 +9,7 @@
       "unit": "complaints",
       "what": "Crime complaints NYPD recorded for the seven major felonies: murder and non-negligent manslaughter, rape, robbery, felony assault, burglary, grand larceny and grand larceny of a motor vehicle. Dated by the day the complaint was reported.",
       "caveats": [
-        "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+        "Complaints count only crimes reported to and recorded by police.",
         "New York broadened the legal definition of rape in September 2024, so rape complaints rise from then on. NYPD has revised its published past totals to the new definition; this open data has not been revised, so earlier years here run slightly below NYPD's current figures.",
         "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
       ],
@@ -66,7 +66,7 @@
       "unit": "complaints",
       "what": "Robberies NYPD recorded: taking property by force or the threat of force. One of the seven major felonies. Dated by the day the complaint was reported.",
       "caveats": [
-        "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+        "Complaints count only crimes reported to and recorded by police.",
         "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
       ],
       "sources": [
@@ -110,7 +110,7 @@
       "unit": "complaints",
       "what": "Felony assaults NYPD recorded: assaults causing serious injury or involving a weapon, and assaults on certain workers such as police officers, transit workers and nurses. One of the seven major felonies. Dated by the day the complaint was reported.",
       "caveats": [
-        "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+        "Complaints count only crimes reported to and recorded by police.",
         "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
       ],
       "sources": [
@@ -154,7 +154,7 @@
       "unit": "complaints",
       "what": "Burglaries NYPD recorded: entering a building unlawfully to commit a crime, in homes and businesses. One of the seven major felonies. Dated by the day the complaint was reported.",
       "caveats": [
-        "Complaints are crimes reported to and recorded by police, not all crimes that happened.",
+        "Complaints count only crimes reported to and recorded by police.",
         "NYPD's current-year table is updated quarterly, so the most recent months arrive in batches."
       ],
       "sources": [
@@ -198,7 +198,7 @@
       "unit": "incidents",
       "what": "Shooting incidents NYPD recorded, one per incident regardless of how many people were hit. Dated by the day of the shooting.",
       "caveats": [
-        "Small numbers: many districts have zero or one shooting in a month, so month-to-month swings in a single district mean little. Use the 12-month view.",
+        "Many districts have zero or one shooting in a month, so month-to-month swings in a single district mean little. Use the 12-month view.",
         "The table's latitude and longitude columns are swapped; the build corrects that before matching shootings to districts."
       ],
       "sources": [
@@ -304,7 +304,7 @@
       "what": "Pedestrians, cyclists and motorists recorded as killed on NYPD crash reports. Dated by the day of the crash.",
       "caveats": [
         "This table counts more deaths than the City's official traffic-death figure in the Mayor's Management Report: 231 against 214 in fiscal 2025 (July 2024 to June 2025) and 296 against 277 in fiscal 2024. For the official number, use the “Traffic deaths (MMR)” line.",
-        "Small numbers: most districts have a handful a year, so single months and single years jump around.",
+        "Most districts have a handful a year, so single months and single years jump around.",
         "About one crash in nine has no usable location and counts only toward the citywide total."
       ],
       "sources": [
@@ -329,9 +329,9 @@
       "unit": "complaints",
       "what": "311 complaints about illegally parked vehicles: blocked hydrants, bike lanes, crosswalks and sidewalks, double parking, commercial vehicles overnight and the like. Blocked driveways are a separate indicator.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
         "Complaints roughly tripled from 2020, a pandemic year, to 2025 (194,281 to 577,257).",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -358,8 +358,8 @@
       "unit": "complaints",
       "what": "311 complaints about a vehicle blocking a driveway.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -386,8 +386,8 @@
       "unit": "complaints",
       "what": "311 complaints about abandoned vehicles (no plates, or parked and untouched for a long time) and derelict vehicles, two complaint types that 311 keeps side by side.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -415,10 +415,10 @@
       "unit": "complaints",
       "what": "311 complaints about the roadway: potholes, cave-ins, defective street hardware and similar problems.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
         "Potholes peak in late winter and early spring, so single months swing widely.",
         "About a quarter of these complaints have no usable location, so they count toward the citywide total but not toward any district, precinct or council district.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -445,8 +445,8 @@
       "unit": "complaints",
       "what": "311 noise complaints about homes, streets and sidewalks, businesses, vehicles, parks and houses of worship. Excludes helicopter noise. The same complaint types as the disorder index's noise strand.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -479,8 +479,8 @@
       "unit": "complaints",
       "what": "311 complaints about rat and mouse sightings and conditions attracting rodents (complaint type: Rodent).",
       "caveats": [
-        "Complaints, not inspections: the disorder index found districts where inspectors find many rats but residents rarely call, and the reverse.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Residents' calls and inspectors' findings often diverge: the disorder index found districts where inspectors find many rats but residents rarely call, and the reverse.",
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -507,8 +507,8 @@
       "unit": "complaints",
       "what": "311 reports of encampments and requests for outreach to homeless people in public places (complaint types: Encampment, Homeless Person Assistance).",
       "caveats": [
-        "Counts calls, not people. Outreach campaigns and encampment sweeps can change how often people call.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Counts calls, and one person or encampment can draw many. Outreach campaigns and encampment sweeps can change how often people call.",
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -536,9 +536,9 @@
       "unit": "complaints",
       "what": "311 complaints about dirty sidewalks, streets and lots and about illegal dumping.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
         "311 renamed and split these complaint types in 2021 (“Dirty Conditions” became “Dirty Condition,” and part of “Sanitation Condition” became “Illegal Dumping”). The old and new names are counted together so the series continues, but some complaints may have moved in or out of these types at the switch.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -568,8 +568,8 @@
       "unit": "complaints",
       "what": "311 complaints about graffiti on buildings, storefronts and other property.",
       "caveats": [
-        "311 complaints measure who calls as well as what's happening: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Complaint counts depend on who calls: some neighborhoods call far more readily than others, and a few people can file hundreds of complaints.",
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -622,9 +622,9 @@
       "unit": "complaints",
       "what": "311 complaints that an apartment has no heat or no hot water (complaint type: HEAT/HOT WATER), which go to the Department of Housing Preservation and Development.",
       "caveats": [
-        "Strongly seasonal: most come during heat season, Oct. 1 to May 31. Use the 12-month view to compare years.",
+        "Most come during heat season, Oct. 1 to May 31, so use the 12-month view to compare years.",
         "One building outage can produce dozens of complaints from different tenants.",
-        "Starts in 2020: earlier 311 requests are in a separate City table that isn't stitched in yet."
+        "Starts in 2020. Earlier 311 requests are in a separate City table that isn't joined to this one yet."
       ],
       "sources": [
         {
@@ -676,7 +676,7 @@
       "unit": "evictions",
       "what": "Residential evictions carried out by City marshals (possessions and ejectments). Dated by the day the eviction was executed. District is the community-board field in the marshals' data.",
       "caveats": [
-        "Counts evictions carried out, not cases filed. Most cases never reach this point.",
+        "Counts evictions carried out. Most eviction cases filed in court never reach this point.",
         "Pandemic moratoriums stopped nearly all evictions from March 2020 to January 2022."
       ],
       "sources": [
@@ -701,7 +701,7 @@
       "unit": "homes",
       "what": "Income-restricted homes in buildings the City financed or required, counted toward its housing plans since 2014, by the month the building was completed. Each building's “counted units.” District is HPD's own community-board field.",
       "caveats": [
-        "Counts only homes the City counts toward its housing plans, not all new housing.",
+        "Counts only homes the City credits to its housing plans. Market-rate construction is left out.",
         "HPD publishes no location for about one building in four, mostly small ones: 2,692 of the 242,256 homes counted as of Dec. 1, 2026. Those homes count toward their community district but not toward a precinct or council district.",
         "Completion dates fill in after the fact, so recent months rise as HPD updates the table.",
         "Starts in 2014."

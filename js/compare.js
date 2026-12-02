@@ -285,7 +285,7 @@
       notes.push(`${names} ${ann.length === 1 ? "comes" : "come"} from the Mayor's Management Report: one point per fiscal year, July to June, drawn at June.${ann.length < series.length ? (st.roll ? " The 12-month totals at each June cover the same months, so they line up with those points." : " Monthly counts are on a different footing; switch to “12-month total” to line them up with the fiscal years.") : ""}`);
       if (st.place !== "city") notes.push(`The report gives ${names} only for the whole city, so ${ann.length === 1 ? "that line shows" : "those lines show"} New York City, not ${geoOf(st.place) === "pct" ? "the " : ""}${esc(placeName(st.place))}.`);
     }
-    if (st.view === "idx") notes.push(`“On one scale” sets each indicator's average in the base year to 100, so the lines show change, not size. 120 means 20% above that indicator's own base-year level. Only the months all ${series.length > 1 ? "selected indicators" : "of it"} cover are shown.`);
+    if (st.view === "idx") notes.push(`“On one scale” sets each indicator's average in the base year to 100 and plots change from there: 120 means 20% above that indicator's own base-year level. Only the months all ${series.length > 1 ? "selected indicators" : "of it"} cover are shown.`);
     if (st.place !== "city" && !st.place.startsWith("boro")) {
       const g = geoOf(st.place), noun = { cd: "district", pct: "precinct", cc: "council district" }[g];
       const key = { cd: "share_in_districts", pct: "share_in_precincts", cc: "share_in_council" }[g];
@@ -567,7 +567,7 @@
     const low = ms.filter((m) => m.doc[shareKey] != null && m.doc[shareKey] < 0.97);
     if (low.length) notes.push(`${low.map((m) => `${Math.round(100 * (1 - m.doc[shareKey]))}% of ${esc(lowerFirst(m.doc.short))} records have no ${NOUN[0]}`).join("; ")}, so ${NOUN[0]} figures run low and the ${NOUN[1]} don't add up to the citywide total.`);
     if (st.geo !== "cd") notes.push(st.geo === "cc" ? "Council districts are the lines drawn in 2023, applied to every year, matched from each record's location." : "Precincts are NYPD's own for NYPD records; everything else is matched to today's precinct lines by location.");
-    if (ms.some((m) => m.doc.id.endsWith("-311"))) notes.push("311 indicators count complaints, not conditions. They partly measure who is likely to call.");
+    if (ms.some((m) => m.doc.id.endsWith("-311"))) notes.push("311 indicators count complaints, which depend partly on who is likely to call.");
     $("cp-notes").innerHTML = notes.map((n) => `<p>${n}</p>`).join("");
 
     const hl = st.place;
@@ -596,7 +596,7 @@
     const a = rho == null ? 0 : Math.abs(rho);
     const how = a < 0.4 ? "loosely" : a < 0.7 ? "moderately" : "closely";
     const rel = a < 0.2 ? "barely move together" : rho < 0 ? `move in opposite directions, ${how}` : `move together ${how}`;
-    const rhoTxt = rho == null ? "" : `Across these ${rows.length} ${nounOf()[1]}, ${esc(lowerFirst(mx.doc.short))} and ${esc(lowerFirst(my.doc.short))} ${rel} (rank correlation ${rho < 0 ? "−" : ""}${Math.abs(rho).toFixed(2)}). That doesn't show that one causes the other: both often track how dense, poor or busy a place is.`;
+    const rhoTxt = rho == null ? "" : `Across these ${rows.length} ${nounOf()[1]}, ${esc(lowerFirst(mx.doc.short))} and ${esc(lowerFirst(my.doc.short))} ${rel} (rank correlation ${rho < 0 ? "−" : ""}${Math.abs(rho).toFixed(2)}). Both often rise with how dense, poor or busy a place is, so a correlation like this says nothing about cause.`;
     host.innerHTML = `<div class="cp-chart">
       <div class="cp-chart-head"><h3>${esc(my.doc.short)} and ${esc(lowerFirst(mx.doc.short))}${mz ? `, sized by ${esc(lowerFirst(mz.doc.short))}` : ""}</h3></div>
       <p class="cp-rho">${rhoTxt}</p>

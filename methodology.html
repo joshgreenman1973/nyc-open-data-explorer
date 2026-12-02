@@ -38,7 +38,7 @@
 
   <h2>Categories</h2>
   <p>Categories on the home page are mostly the City's own assignments (<code>domain_category</code> in the Socrata API). Where the City didn't categorize a dataset, it appears under "Uncategorized."</p>
-  <p><strong>One deliberate departure from the City's labeling:</strong> the City's "City Government" bucket holds 904 datasets, which is unhelpful — every dataset on the portal is technically city government data. We split that one bucket into five more useful buckets using a fixed rule:</p>
+  <p>The City files 904 datasets under "City Government," a label that fits every dataset on the portal. We split that bucket into five, using a fixed rule:</p>
   <ul>
     <li><strong>Maps &amp; Geography</strong> — datasets tagged GIS, map, aerial, ortho, boundary, district, planimetric or imagery; or whose name contains those terms.</li>
     <li><strong>Finance &amp; Budget</strong> — published by the Department of Finance, Office of Management and Budget, Comptroller, Independent Budget Office, or otherwise about budget, spending, revenue, taxes or audits.</li>
@@ -49,7 +49,7 @@
   <p>A small number of Parks Department datasets that the City filed under City Government are moved to Recreation. The exact rule is in <code>refine_government()</code> in <code>build/fetch_catalog.py</code>. All other City categories are preserved as published.</p>
 
   <h2>Plain-language summaries</h2>
-  <p>Each card shows a one-sentence summary. That summary is the first sentence of the agency-written description, with HTML markup, entity codes and stray whitespace removed and the length capped at 240 characters. We do not paraphrase or rewrite agency language at this stage. Future iterations may add a model-generated plain-English layer, which would be clearly labeled as such on the methodology page when it ships.</p>
+  <p>Each card shows a one-sentence summary. That summary is the first sentence of the agency-written description, with HTML markup, entity codes and stray whitespace removed and the length capped at 240 characters. Agency language is not paraphrased or rewritten.</p>
 
   <h2>Freshness pills</h2>
   <p>The colored pill on each card is computed from the dataset's <code>data_updated_at</code> timestamp:</p>
@@ -105,7 +105,7 @@
   <h3>Default choices</h3>
   <ul>
     <li>The date column is picked by name. Report, created, filed, issued, inspection and incident dates rank first; updated, closed, due and expiration dates rank last; columns that are blank in more than half the table drop down the list. NYPD complaint tables chart by report date (<code>RPT_DT</code>), the convention NYPD uses for its own counts, not by the date the crime is said to have occurred.</li>
-    <li>The default grouping column is also picked by name (type, category, status, borough and similar rank first). The portal publishes a "distinct values" figure for each column, but on most tables it just repeats the row count, so it is used only when it is plainly real.</li>
+    <li>The default grouping column is also picked by name (type, category, status, borough and similar rank first). The portal publishes a "distinct values" figure for each column, but on most tables it just repeats the row count, so it is used only when it is below 99% of the row count.</li>
     <li>Tables over 3 million rows, or whose size the portal doesn't report, start with the last two years before the latest date in the chosen column. Grouping the full 311 table by month takes the API over two minutes; two years takes about 10 seconds. "All dates" is one menu away and the chart says when a window is in force.</li>
   </ul>
   <h3>What gets left out, and what the chart says about it</h3>
@@ -159,7 +159,7 @@
   <h3>Reading the charts</h3>
   <ul>
     <li><strong>Separate charts</strong> give each indicator its own scale, stacked on a shared timeline. Hovering any chart shows the same month on all of them; on a yearly line it shows the fiscal year that month falls in.</li>
-    <li><strong>On one scale</strong> sets each indicator's average in a base year to 100 and plots change from there; a yearly report line uses the fiscal year ending in June of the base year. There is never a chart with two y-axes, the easiest way to make unrelated lines look connected.</li>
+    <li><strong>On one scale</strong> sets each indicator's average in a base year to 100 and plots change from there; a yearly report line uses the fiscal year ending in June of the base year. No chart has two y-axes, because two scales can make unrelated lines look connected.</li>
     <li><strong>12-month total</strong> (the default) adds up the 12 months ending each month. It removes seasonal swings (no-heat complaints in winter, noise in summer) and steadies small counts. "Each month" shows the raw monthly count.</li>
     <li>A month the data hasn't finished covering is drawn dashed and called incomplete. Y-axes start at zero, with a checkbox to fit them to the data instead.</li>
     <li>Counts over time are not adjusted for population. Comparing one place's lines over time doesn't need it; comparing places with each other does, and the "Across places" view uses per-resident rates.</li>
@@ -183,14 +183,14 @@
 
   <h2>"The week in city data" cards</h2>
   <p>The five small cards in the right rail show numbers pulled directly from City datasets, queried via Socrata's SoQL. The current set: 311 complaint volume + most-common type, motor-vehicle crashes + persons injured, Department of Buildings construction permits issued, restaurant inspections completed + grade-A share and total datasets refreshed. Each card links to its source dataset on data.cityofnewyork.us. The exact queries are in <code>build/weekly_stats.py</code>; output lands in <code>data/weekly_stats.json</code>.</p>
-  <p><strong>Windows end at each feed's newest data.</strong> Every feed lags a little (311's by about a day and a half), and the newest day is usually still loading. So each card's "week" is the seven complete days ending the day <em>before</em> the newest row in that feed, and the twelve trend buckets are aligned the same way. Before this change the current week was systematically undercounted, which showed up as a phantom "−11% vs prior week" every day.</p>
-  <p><strong>Stalled feeds are flagged.</strong> If a feed's newest row is more than 10 days old, the card says "Stalled" and gives the last date instead of printing a misleading zero. (The NYPD collisions feed stopped on June 11, 2026; the agency's own description now says the automated update is being fixed.) If a query fails on rebuild, that card is skipped; if every query fails, the previous file is kept rather than publishing an empty one.</p>
+  <p><strong>Weekly windows.</strong> Every feed lags a little (311's by about a day and a half), and the newest day is usually still loading. So each card's "week" is the seven complete days ending the day <em>before</em> the newest row in that feed, and the twelve trend buckets are aligned the same way.</p>
+  <p><strong>Stalled feeds.</strong> If a feed's newest row is more than 10 days old, the card says "Stalled" and gives the last date instead of printing a misleading zero. (The NYPD collisions feed stopped on June 11, 2026; the agency's own description now says the automated update is being fixed.) If a query fails on rebuild, that card is skipped; if every query fails, the previous file is kept rather than publishing an empty one.</p>
 
   <h2>"In the news" rail section</h2>
   <p>Once per rebuild, we fetch recent New York City headlines from Google News's public RSS feed — falling back to Bing News RSS when Google returns nothing, which it reliably does from GitHub's build servers — and pair each headline with the most relevant dataset on data.cityofnewyork.us. <strong>The pairing is editorial:</strong> we maintain a curated topic dictionary in <code>build/news_match.py</code> that maps news keywords (e.g. "shooting," "eviction," "subway delay") to specific datasets. Headlines that don't match a curated topic are skipped. The output goes to <code>data/news_matches.json</code>. Headlines link out to the original news article; dataset names link to data.cityofnewyork.us. Add or refine topics by editing the <code>TOPICS</code> list in the script.</p>
 
   <h2>"What's fresh" strip</h2>
-  <p>Two horizontal carousels at the top of the page show what's moving in the catalog: <strong>brand new this month</strong> (datasets whose <code>createdAt</code> is in the last 30 days, sorted by creation date) and <strong>updated this week</strong> (datasets whose <code>data_updated_at</code> is in the last 7 days, sorted by view count). Both lists are precomputed during the weekly build, so no client-side scanning is needed.</p>
+  <p>Two horizontal carousels at the top of the page show what's moving in the catalog: <strong>brand new this month</strong> (datasets whose <code>createdAt</code> is in the last 30 days, sorted by creation date) and <strong>updated this week</strong> (datasets whose <code>data_updated_at</code> is in the last 7 days, sorted by view count). Both lists are made during the daily build, so the page doesn't have to sort the catalog itself.</p>
 
   <h2>Journalist picks</h2>
   <p>About thirty datasets carry a gold star — these are an editorial selection of the datasets New York City newsrooms most often rely on (NYPD complaint data, 311, motor-vehicle collisions, deeds from the Automated City Register Information System (ACRIS), restaurant inspections, evictions, school quality, payroll, campaign finance, lobbying, jail population and a few others). Each pick has a hand-written "why journalists use it" note and a "gotcha" callout. The list is in <code>data/journalist_picks.json</code> and is curated by hand; pull requests welcome. This layer is editorial; everything else on the page is mechanical.</p>
@@ -199,19 +199,19 @@
   <h2 id="requests">The public request log</h2>
   <p><code>build/helpdesk.py</code> pulls the <a href="https://data.cityofnewyork.us/d/63us-eqtq" target="_blank" rel="noopener">NYC Open Data Help Desk: Public Dataset Requests</a> file (<code>63us-eqtq</code>), the City's own log of dataset nominations submitted through the Contact Us form at nyc.gov/opendata, and writes <code>data/helpdesk.json</code>. It appears in the right rail and in full at <a href="requests.html">requests.html</a>.</p>
   <ul>
-    <li><b>Status is the City's label.</b> Each row carries its own label — Closed or Pending, On Time or Past Due. Every legislated due date in the file is exactly 60 days after submission, so "past due" means the City missed its own 60-day window. We report the label rather than recomputing it; on the day a request flips, the two can disagree by one row.</li>
-    <li><b>Waiting time is measured from the day the request was filed</b>, not from the due date, and is shown only for requests still open.</li>
-    <li><b>Dataset links are textual matches.</b> Where a request or an answer names a four-by-four id that exists in today's catalog, the log links to it. A match means the id was mentioned — not that the request is what caused the dataset to be published.</li>
-    <li><b>Requests are quoted as filed</b>, including typos and the occasional joke. Nothing is paraphrased, and nothing is dropped: the file is published in full.</li>
+    <li><b>Status.</b> Each row carries the City's label — Closed or Pending, On Time or Past Due. Every legislated due date in the file is exactly 60 days after submission, so "past due" means the City missed its own 60-day window. We report the label rather than recomputing it; on the day a request flips, the two can disagree by one row.</li>
+    <li><b>Waiting time</b> is measured from the day the request was filed, not from the due date, and is shown only for requests still open.</li>
+    <li><b>Dataset links.</b> Where a request or an answer names a four-by-four id that exists in today's catalog, the log links to it. A link means only that the id was mentioned; the request may or may not have led to the dataset.</li>
+    <li><b>Quotation.</b> Requests are quoted as filed, including typos and the occasional joke. Nothing is paraphrased, and nothing is dropped: the file is published in full.</li>
   </ul>
   <h3>Where the three breakdowns come from</h3>
-  <p>The City files no subject, no request type and no outcome — only an agency, a date and a status. The three charts on <a href="requests.html">requests.html</a> are keyword rules run over the City's own text in <code>build/helpdesk.py</code>. They are this page's reading of the log, and they are wrong at the edges. The rules:</p>
+  <p>The City files no subject, no request type and no outcome — only an agency, a date and a status. The three charts on <a href="requests.html">requests.html</a> are keyword rules run over the City's own text in <code>build/helpdesk.py</code>. They are this page's reading of the log, and they misfile some requests. The rules:</p>
   <ul>
     <li><b>Subject</b> is multi-label: a request about school bus routes counts under both Education and Transportation, so the bars sum to more than 2,963, and 597 requests match no subject at all and appear in none of them.</li>
     <li><b>Kind of ask</b> is single-label, first rule wins, and the specific complaints are tested before the general nomination — a broken link, a stale dataset, a request for older data, a request for more fields, a request for help finding something, then an explicit ask to publish. Anything left is labelled "a straight ask for data," which is what 2,197 of them are.</li>
     <li><b>Kind of answer</b> is single-label, first rule wins, in this order: no reply yet; a reply containing a data.cityofnewyork.us link; not a City dataset; withheld as not public; the agency says it holds no such data; a promise to publish; softer language pointing at data that exists; a redirect to a Freedom of Information Law request, 311 or another portal. The portal link is tested early on purpose, so that "we do not have all of it, but here is what we do have" counts as pointing at data rather than as a refusal. Replies matching nothing are labelled "some other reply" — 624 of them.</li>
   </ul>
-  <p>Every bar filters the log beneath it, so any classification can be checked against the requests it claims to describe. If a bucket looks wrong, the requests inside it are one click away.</p>
+  <p>Every bar filters the log beneath it, so any classification can be checked against the requests it claims to describe.</p>
 
   <p>The City doesn't announce when it adds, removes, renames or rewrites a dataset. Because this tool has fetched the full catalog every day since April 30, 2026, and commits each snapshot to git, we can diff consecutive snapshots and log the differences (<code>build/changelog.py</code>, output in <code>data/changelog.json</code>, a full-page log at <a href="changes.html">changes.html</a> and an RSS feed at <code>feeds/changes.xml</code>). Event kinds:</p>
   <table>
@@ -223,7 +223,7 @@
     <tr><td>Agency changed</td><td>The attribution changed, after folding spelling variants (acronyms in parentheses, curly quotes, "&amp;"/"and") so our own normalization never counts</td></tr>
     <tr><td>Columns changed</td><td>Column names were added or removed (tracked from August 16, 2026, when we began storing columns)</td></tr>
   </table>
-  <p>Caution built in: the Discovery API sometimes drops an item for a day and returns it the next, so a single-day absence is only "pending"; a partial fetch (fewer than 90% of the previous count) aborts the run rather than logging hundreds of false removals; and events on the first snapshot day reflect a rebuild of this tool's own text-cleaning rather than City edits. Description edits are where the news usually is — an agency noting that a feed has stopped, that fields with names or addresses were pulled, or that a data version was bumped.</p>
+  <p>The Discovery API sometimes drops an item for a day and returns it the next, so a single-day absence is only "pending"; a partial fetch (fewer than 90% of the previous count) aborts the run rather than logging hundreds of false removals; and events on the first snapshot day reflect a rebuild of this tool's own text-cleaning rather than City edits. Description edits most often carry news: an agency noting that a feed has stopped, that fields with names or addresses were pulled, or that a data version was bumped.</p>
 
   <h2>Per-category feeds</h2>
   <p>For every category we publish a JSON and an RSS 2.0 feed of the most recently updated datasets, plus a master "newest datasets" feed. Feeds live under <code>feeds/</code> and are regenerated on every weekly rebuild by <code>build/generate_feeds.py</code>.</p>

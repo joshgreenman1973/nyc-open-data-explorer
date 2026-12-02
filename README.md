@@ -1,6 +1,6 @@
 # New York City Open Data Explorer
 
-A colorful, plain-language map of every dataset on the New York City Open Data portal. Browse 3,000+ datasets by category, search across them in plain English and see at a glance what's been refreshed and what's stale.
+A colorful, plain-language map of every dataset on the New York City Open Data portal. Browse 3,000+ datasets by category, search across them in plain English and see which datasets were refreshed recently and which are stale.
 
 Live: https://joshgreenman1973.github.io/nyc-open-data-explorer/
 
