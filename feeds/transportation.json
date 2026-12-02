@@ -1,15 +1,15 @@
 {
   "title": "NYC Open Data — Transportation (recently updated)",
-  "generated": "2026-12-01T23:30:01+00:00",
+  "generated": "2026-12-02T06:50:01+00:00",
   "items": [
     {
       "id": "p32s-yqxq",
       "name": "Historical Driver Application Status",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-12-01T23:14:08.000Z",
+      "updated": "2026-12-02T05:03:46.000Z",
       "created": "2016-06-16T18:07:19.000Z",
-      "views": 21162,
+      "views": 21163,
       "url": "https://data.cityofnewyork.us/d/p32s-yqxq"
     },
     {
@@ -17,9 +17,9 @@
       "name": "TLC New Driver Application Status",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-12-01T23:14:02.000Z",
+      "updated": "2026-12-02T05:03:41.000Z",
       "created": "2016-05-17T18:43:43.000Z",
-      "views": 1763874,
+      "views": 1763907,
       "url": "https://data.cityofnewyork.us/d/dpec-ucu7"
     },
     {
@@ -27,10 +27,20 @@
       "name": "DOT Traffic Speeds",
       "category": "Transportation",
       "agency": "No agency listed",
-      "updated": "2026-12-01T23:12:21.000Z",
+      "updated": "2026-12-02T04:07:11.000Z",
       "created": "2017-04-17T18:31:04.000Z",
-      "views": 53975,
+      "views": 54049,
       "url": "https://data.cityofnewyork.us/d/i4gi-tjb9"
+    },
+    {
+      "id": "jwvp-gyiq",
+      "name": "DOT Street Lights and Traffic Signals (311 Service Requests from 2010 to Present)",
+      "category": "Transportation",
+      "agency": "311",
+      "updated": "2026-12-02T02:45:10.000Z",
+      "created": "2017-10-25T20:28:13.000Z",
+      "views": 12320,
+      "url": "https://data.cityofnewyork.us/d/jwvp-gyiq"
     },
     {
       "id": "rdxc-q253",
@@ -39,7 +49,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T23:05:33.000Z",
       "created": "2017-03-21T21:48:56.000Z",
-      "views": 8455,
+      "views": 8456,
       "url": "https://data.cityofnewyork.us/d/rdxc-q253"
     },
     {
@@ -49,7 +59,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T23:04:51.000Z",
       "created": "2015-04-21T17:43:01.000Z",
-      "views": 134928,
+      "views": 134950,
       "url": "https://data.cityofnewyork.us/d/eccv-9dzr"
     },
     {
@@ -59,7 +69,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T23:04:44.000Z",
       "created": "2016-04-07T16:15:02.000Z",
-      "views": 157136,
+      "views": 157142,
       "url": "https://data.cityofnewyork.us/d/2v9c-2k7f"
     },
     {
@@ -69,7 +79,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T23:03:54.000Z",
       "created": "2016-11-17T14:57:46.000Z",
-      "views": 23332,
+      "views": 23336,
       "url": "https://data.cityofnewyork.us/d/ht4t-wzcm"
     },
     {
@@ -79,7 +89,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:25:49.000Z",
       "created": "2013-03-01T19:21:48.000Z",
-      "views": 17692,
+      "views": 17694,
       "url": "https://data.cityofnewyork.us/d/td5q-ry6d"
     },
     {
@@ -89,7 +99,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:24:46.000Z",
       "created": "2013-12-26T19:23:30.000Z",
-      "views": 480293,
+      "views": 480384,
       "url": "https://data.cityofnewyork.us/d/jb3k-j3gp"
     },
     {
@@ -99,7 +109,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:22:23.000Z",
       "created": "2015-07-16T17:33:32.000Z",
-      "views": 3984069,
+      "views": 3984778,
       "url": "https://data.cityofnewyork.us/d/8wbx-tsch"
     },
     {
@@ -109,7 +119,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:21:25.000Z",
       "created": "2014-08-18T18:33:15.000Z",
-      "views": 412812,
+      "views": 412852,
       "url": "https://data.cityofnewyork.us/d/5tub-eh45"
     },
     {
@@ -119,7 +129,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:17:59.000Z",
       "created": "2015-07-16T17:24:02.000Z",
-      "views": 1831358,
+      "views": 1831643,
       "url": "https://data.cityofnewyork.us/d/xjfq-wh2d"
     },
     {
@@ -129,7 +139,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:16:16.000Z",
       "created": "2014-10-29T17:42:50.000Z",
-      "views": 128430,
+      "views": 128439,
       "url": "https://data.cityofnewyork.us/d/yhuu-4pt3"
     },
     {
@@ -139,7 +149,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:16:02.000Z",
       "created": "2013-03-01T19:27:08.000Z",
-      "views": 367047,
+      "views": 367116,
       "url": "https://data.cityofnewyork.us/d/rhe8-mgbb"
     },
     {
@@ -149,7 +159,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T20:15:37.000Z",
       "created": "2013-05-17T17:22:00.000Z",
-      "views": 100303,
+      "views": 100324,
       "url": "https://data.cityofnewyork.us/d/jgtb-hmpg"
     },
     {
@@ -159,7 +169,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T20:01:57.000Z",
       "created": "2018-12-17T18:27:24.000Z",
-      "views": 62383,
+      "views": 62410,
       "url": "https://data.cityofnewyork.us/d/tqtj-sjs8"
     },
     {
@@ -169,7 +179,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-01T18:50:38.000Z",
       "created": "2013-01-16T14:56:58.000Z",
-      "views": 62793,
+      "views": 62812,
       "url": "https://data.cityofnewyork.us/d/ncbg-6agr"
     },
     {
@@ -179,7 +189,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T18:14:24.000Z",
       "created": "2018-02-21T15:01:50.000Z",
-      "views": 4186,
+      "views": 4189,
       "url": "https://data.cityofnewyork.us/d/kyvb-rbwd"
     },
     {
@@ -189,7 +199,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T16:02:50.000Z",
       "created": "2023-01-31T15:57:34.000Z",
-      "views": 32118,
+      "views": 32128,
       "url": "https://data.cityofnewyork.us/d/xnfm-u3k5"
     },
     {
@@ -199,7 +209,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T15:13:45.000Z",
       "created": "2019-11-19T15:54:57.000Z",
-      "views": 14428,
+      "views": 14437,
       "url": "https://data.cityofnewyork.us/d/p4u2-3jgx"
     },
     {
@@ -209,7 +219,7 @@
       "agency": "Taxi and Limousine Commission (TLC)",
       "updated": "2026-12-01T14:03:03.000Z",
       "created": "2019-09-12T19:28:07.000Z",
-      "views": 24111,
+      "views": 24121,
       "url": "https://data.cityofnewyork.us/d/sp7n-275u"
     },
     {
@@ -219,7 +229,7 @@
       "agency": "No agency listed",
       "updated": "2026-12-01T13:44:51.000Z",
       "created": "2025-12-30T18:46:52.000Z",
-      "views": 6186,
+      "views": 6208,
       "url": "https://data.cityofnewyork.us/d/ct66-47at"
     },
     {
@@ -229,7 +239,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T13:31:14.000Z",
       "created": "2025-05-14T18:21:48.000Z",
-      "views": 9883,
+      "views": 9918,
       "url": "https://data.cityofnewyork.us/d/fpeh-f7ci"
     },
     {
@@ -249,7 +259,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T13:17:25.000Z",
       "created": "2023-09-28T14:03:06.000Z",
-      "views": 5539,
+      "views": 5544,
       "url": "https://data.cityofnewyork.us/d/dntt-gqwq"
     },
     {
@@ -259,7 +269,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T13:15:40.000Z",
       "created": "2023-09-28T18:55:03.000Z",
-      "views": 34666,
+      "views": 34729,
       "url": "https://data.cityofnewyork.us/d/6kbp-uz6m"
     },
     {
@@ -269,7 +279,7 @@
       "agency": "No agency listed",
       "updated": "2026-12-01T13:00:14.000Z",
       "created": "2025-12-26T22:14:25.000Z",
-      "views": 2607,
+      "views": 2612,
       "url": "https://data.cityofnewyork.us/d/6up2-gnw8"
     },
     {
@@ -289,7 +299,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T12:24:48.000Z",
       "created": "2018-12-18T19:22:11.000Z",
-      "views": 5552,
+      "views": 5553,
       "url": "https://data.cityofnewyork.us/d/hcv3-zacv"
     },
     {
@@ -299,7 +309,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T12:23:57.000Z",
       "created": "2018-12-18T19:58:58.000Z",
-      "views": 6101,
+      "views": 6103,
       "url": "https://data.cityofnewyork.us/d/9fnm-j6if"
     },
     {
@@ -309,7 +319,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T12:01:51.000Z",
       "created": "2018-10-11T15:36:26.000Z",
-      "views": 2335,
+      "views": 2336,
       "url": "https://data.cityofnewyork.us/d/ge3f-inui"
     },
     {
@@ -319,7 +329,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T12:01:48.000Z",
       "created": "2024-06-20T15:35:01.000Z",
-      "views": 1415,
+      "views": 1418,
       "url": "https://data.cityofnewyork.us/d/jagj-gttd"
     },
     {
@@ -329,7 +339,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:57:38.000Z",
       "created": "2024-02-22T21:08:52.000Z",
-      "views": 2297,
+      "views": 2298,
       "url": "https://data.cityofnewyork.us/d/e7gc-ub6z"
     },
     {
@@ -339,7 +349,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:57:38.000Z",
       "created": "2024-04-16T14:57:22.000Z",
-      "views": 1402,
+      "views": 1404,
       "url": "https://data.cityofnewyork.us/d/r94j-3cph"
     },
     {
@@ -369,7 +379,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:52:33.000Z",
       "created": "2018-05-29T19:46:31.000Z",
-      "views": 4627,
+      "views": 4628,
       "url": "https://data.cityofnewyork.us/d/hz4p-9f7s"
     },
     {
@@ -379,7 +389,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:52:33.000Z",
       "created": "2024-08-14T22:02:50.000Z",
-      "views": 1170,
+      "views": 1171,
       "url": "https://data.cityofnewyork.us/d/sm2x-35i7"
     },
     {
@@ -409,7 +419,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:51:22.000Z",
       "created": "2018-05-30T15:58:48.000Z",
-      "views": 2220,
+      "views": 2221,
       "url": "https://data.cityofnewyork.us/d/7i33-iphh"
     },
     {
@@ -429,7 +439,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:50:41.000Z",
       "created": "2018-05-30T15:57:10.000Z",
-      "views": 1932,
+      "views": 1933,
       "url": "https://data.cityofnewyork.us/d/g3iw-w5rt"
     },
     {
@@ -439,7 +449,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:50:41.000Z",
       "created": "2024-08-14T22:11:30.000Z",
-      "views": 565,
+      "views": 567,
       "url": "https://data.cityofnewyork.us/d/j62s-m9yf"
     },
     {
@@ -449,7 +459,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:49:22.000Z",
       "created": "2018-05-30T14:45:59.000Z",
-      "views": 31652,
+      "views": 31658,
       "url": "https://data.cityofnewyork.us/d/7n5j-865y"
     },
     {
@@ -459,7 +469,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:49:22.000Z",
       "created": "2024-10-21T22:05:03.000Z",
-      "views": 5767,
+      "views": 5770,
       "url": "https://data.cityofnewyork.us/d/5mad-ntua"
     },
     {
@@ -469,7 +479,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:47:15.000Z",
       "created": "2025-01-29T17:13:49.000Z",
-      "views": 3406,
+      "views": 3409,
       "url": "https://data.cityofnewyork.us/d/jknp-skuy"
     },
     {
@@ -479,7 +489,7 @@
       "agency": "Department of Transportation (DOT)",
       "updated": "2026-12-01T11:47:15.000Z",
       "created": "2025-01-29T17:24:19.000Z",
-      "views": 1090,
+      "views": 1091,
       "url": "https://data.cityofnewyork.us/d/eqxx-j5y8"
     },
     {
@@ -491,16 +501,6 @@
       "created": "2018-05-30T15:53:36.000Z",
       "views": 4508,
       "url": "https://data.cityofnewyork.us/d/79sh-heg3"
-    },
-    {
-      "id": "shr7-eqdc",
-      "name": "VZV Street Improvement Projects (SIP) Intersections",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-01T11:45:52.000Z",
-      "created": "2024-08-14T22:07:06.000Z",
-      "views": 913,
-      "url": "https://data.cityofnewyork.us/d/shr7-eqdc"
     }
   ]
 }
