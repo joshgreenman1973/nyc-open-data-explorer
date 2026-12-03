@@ -3,8 +3,71 @@
 <title>NYC Open Data — catalog changes</title>
 <link>https://joshgreenman1973.github.io/nyc-open-data-explorer/changes.html</link>
 <description>Datasets the City added, removed, renamed or re-described, detected by diffing daily snapshots of the catalog.</description>
-<lastBuildDate>Wed, 02 Dec 2026 06:50:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 11:28:08 +0000</lastBuildDate>
 <language>en-us</language>
+<item>
+<title>Columns changed: DOF Parking Violation Codes</title>
+<link>https://data.cityofnewyork.us/d/ncbg-6agr</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/ncbg-6agr#columns_changed-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Columns added: Date. Removed: none.</description>
+</item>
+<item>
+<title>Description changed: Distribution Water Quality</title>
+<link>https://data.cityofnewyork.us/d/bkwf-xfky</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/bkwf-xfky#description_changed-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Before: The data tables summarize the turbidity values, coliform, fluoride and chlorine found at sides in distribution each month. — After: Laboratory and field results associated with water supply distribution locations.</description>
+</item>
+<item>
+<title>Description changed: Watershed Water Quality - Hydrology</title>
+<link>https://data.cityofnewyork.us/d/e3xf-jwmj</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/e3xf-jwmj#description_changed-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Before: Routine stream monitoring results from 1987-Present. — After: Laboratory and field results associated with water supply hydrology locations.</description>
+</item>
+<item>
+<title>Description changed: Watershed Water Quality - Wastewater</title>
+<link>https://data.cityofnewyork.us/d/icbf-663g</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/icbf-663g#description_changed-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Before: Routine wastewater treatment plant monitoring results from 1987-Present — After: Laboratory and field results associated with both private and NYC owned/operated Water Resource Recovery Facilities.</description>
+</item>
+<item>
+<title>Description changed: Watershed Water Quality - Keypoint</title>
+<link>https://data.cityofnewyork.us/d/wcg2-rbkn</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/wcg2-rbkn#description_changed-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Before: Routine aqueduct, elevation tap, and basin elevation monitoring results from 1987-Present — After: Laboratory and field results associated with water supply keypoint locations.</description>
+</item>
+<item>
+<title>Description changed: Watershed Water Quality - Limnology</title>
+<link>https://data.cityofnewyork.us/d/3y4p-uusw</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/3y4p-uusw#description_changed-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>Before: Routine reservoir monitoring results from 1984-Present — After: Laboratory and field results associated with water supply Limnology locations.</description>
+</item>
+<item>
+<title>New dataset: Short-Term Rental Registrations and Associated Listings</title>
+<link>https://data.cityofnewyork.us/d/abkk-hidd</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/abkk-hidd#added-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>This dataset contains information concerning a short-term rental listing associated with an approved short-term rental registration that was granted at some point in time, and includes listing identifiers (unless there...</description>
+</item>
+<item>
+<title>New dataset: Short-Term Rental Registration Prohibited Building List</title>
+<link>https://data.cityofnewyork.us/d/mg6v-5sva</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/mg6v-5sva#added-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>The Prohibited Buildings List is a list of buildings where no short-term rental registrations are permitted.</description>
+</item>
+<item>
+<title>New dataset: Mayor's Office of Special Enforcement's Class B Multiple Dwelling List</title>
+<link>https://data.cityofnewyork.us/d/69ex-gps3</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/69ex-gps3#added-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>This dataset is a list of addresses that, at their time of inclusion, the Office of Special Enforcement had reason to believe are entirely or partially class B multiple dwellings lawfully used for transient occupancy.</description>
+</item>
 <item>
 <title>Renamed: Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations</title>
 <link>https://data.cityofnewyork.us/d/i595-2byq</link>
@@ -641,68 +704,5 @@
 <guid isPermaLink="false">https://data.cityofnewyork.us/d/bm4k-52h4#description_changed-2026-10-30</guid>
 <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
 <description>Before: NOTE: This dataset is temporarily not updating while its automated update process is being fixed. This fix is expected to be completed during the mont... — After: The Motor Vehicle Collisions vehicle table contains details on each vehicle involved in the crash. Each row represents a motor vehicle involved in a c...</description>
-</item>
-<item>
-<title>Description changed: Motor Vehicle Collisions - Person</title>
-<link>https://data.cityofnewyork.us/d/f55k-p6yu</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/f55k-p6yu#description_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Before: NOTE: This dataset is temporarily not updating while its automated update process is being fixed. This fix is expected to be completed during the mont... — After: The Motor Vehicle Collisions person table contains details for people involved in the crash. Each row represents a person (driver, occupant, pedestria...</description>
-</item>
-<item>
-<title>Renamed: Distribution Water Quality</title>
-<link>https://data.cityofnewyork.us/d/bkwf-xfky</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/bkwf-xfky#renamed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Was: Drinking Water Quality Distribution Monitoring Data. Now: Distribution Water Quality.</description>
-</item>
-<item>
-<title>Columns changed: Distribution Water Quality</title>
-<link>https://data.cityofnewyork.us/d/bkwf-xfky</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/bkwf-xfky#columns_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Columns added: Analyte, Basin, CityOwned, Comments, Description, Facility, Final, Flow_MGD, Method, ResultStatus, SampleDateTime, SampleId, Sample_Type, Site, System, Units. Removed: Coliform (Quanti-Tray) (MPN /100mL), E.coli(Quanti-Tray) (MPN/100mL), Fluoride (mg/L), Residual Free Chlorine (mg/L), Sample Number, Sample Site, Sample Time, Sample class, Turbidity (NTU).</description>
-</item>
-<item>
-<title>Columns changed: Public Restrooms</title>
-<link>https://data.cityofnewyork.us/d/i7jb-7jku</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/i7jb-7jku#columns_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Columns added: Menstrual Friendly. Removed: none.</description>
-</item>
-<item>
-<title>Renamed: City Agency Food Procurement (Good Food Purchasing Initiative)</title>
-<link>https://data.cityofnewyork.us/d/usrf-za7k</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/usrf-za7k#renamed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Was: Good Food Purchasing Data. Now: City Agency Food Procurement (Good Food Purchasing Initiative).</description>
-</item>
-<item>
-<title>Description changed: City Agency Food Procurement (Good Food Purchasing Initiative)</title>
-<link>https://data.cityofnewyork.us/d/usrf-za7k</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/usrf-za7k#description_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Before: ...dataset includes an item-by-item list of food items purchased by the City, whenever available, including whenever possible item description, weight, quantity, price, City agency making the purchase and other variables. The ... — After: ...dataset includes an item-by-item list of food items purchased by the City including, whenever possible, item description, weight, quantity, City agency making the purchase, and other variables. The data is collected as part...</description>
-</item>
-<item>
-<title>Columns changed: City Agency Food Procurement (Good Food Purchasing Initiative)</title>
-<link>https://data.cityofnewyork.us/d/usrf-za7k</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/usrf-za7k#columns_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Columns added: Brand Name, Food Type, MBE, MWBE, NY State spend, WBE, WRI Category, WRI Category - Secondary. Removed: Food Product Category, Food Product Group, Origin Detail, Total Cost.</description>
-</item>
-<item>
-<title>New dataset: EZ Pass Readers 2021</title>
-<link>https://data.cityofnewyork.us/d/s7y8-dkgd</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/s7y8-dkgd#added-2026-10-29</guid>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-<description>E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets.</description>
-</item>
-<item>
-<title>New dataset: EZ Pass Readers 2022</title>
-<link>https://data.cityofnewyork.us/d/2dzd-mqxq</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/2dzd-mqxq#added-2026-10-29</guid>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-<description>E-Z Pass readers are installed throughout NYC to determine traffic speed on local streets.</description>
 </item>
 </channel></rss>

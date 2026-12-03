@@ -1,6 +1,128 @@
 {
- "generated_at": "2026-12-02T06:50:01+00:00",
+ "generated_at": "2026-12-03T11:28:08+00:00",
  "events": [
+  {
+   "id": "ncbg-6agr",
+   "name": "DOF Parking Violation Codes",
+   "agency": "Department of Finance (DOF)",
+   "category": "Transportation",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/ncbg-6agr",
+   "kind": "columns_changed",
+   "date": "2026-12-03",
+   "columns_added": [
+    "Date"
+   ],
+   "columns_removed": []
+  },
+  {
+   "id": "bkwf-xfky",
+   "name": "Distribution Water Quality",
+   "agency": "Department of Environmental Protection (DEP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/bkwf-xfky",
+   "kind": "description_changed",
+   "date": "2026-12-03",
+   "before": "The data tables summarize the turbidity values, coliform, fluoride and chlorine found at sides in distribution each month.",
+   "after": "Laboratory and field results associated with water supply distribution locations.",
+   "before_len": 122,
+   "after_len": 81,
+   "diff_at": 0
+  },
+  {
+   "id": "e3xf-jwmj",
+   "name": "Watershed Water Quality - Hydrology",
+   "agency": "Department of Environmental Protection (DEP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/e3xf-jwmj",
+   "kind": "description_changed",
+   "date": "2026-12-03",
+   "before": "Routine stream monitoring results from 1987-Present.",
+   "after": "Laboratory and field results associated with water supply hydrology locations.",
+   "before_len": 52,
+   "after_len": 78,
+   "diff_at": 0
+  },
+  {
+   "id": "icbf-663g",
+   "name": "Watershed Water Quality - Wastewater",
+   "agency": "Department of Environmental Protection (DEP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/icbf-663g",
+   "kind": "description_changed",
+   "date": "2026-12-03",
+   "before": "Routine wastewater treatment plant monitoring results from 1987-Present",
+   "after": "Laboratory and field results associated with both private and NYC owned/operated Water Resource Recovery Facilities.",
+   "before_len": 71,
+   "after_len": 116,
+   "diff_at": 0
+  },
+  {
+   "id": "wcg2-rbkn",
+   "name": "Watershed Water Quality - Keypoint",
+   "agency": "Department of Environmental Protection (DEP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/wcg2-rbkn",
+   "kind": "description_changed",
+   "date": "2026-12-03",
+   "before": "Routine aqueduct, elevation tap, and basin elevation monitoring results from 1987-Present",
+   "after": "Laboratory and field results associated with water supply keypoint locations.",
+   "before_len": 89,
+   "after_len": 77,
+   "diff_at": 0
+  },
+  {
+   "id": "3y4p-uusw",
+   "name": "Watershed Water Quality - Limnology",
+   "agency": "Department of Environmental Protection (DEP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/3y4p-uusw",
+   "kind": "description_changed",
+   "date": "2026-12-03",
+   "before": "Routine reservoir monitoring results from 1984-Present",
+   "after": "Laboratory and field results associated with water supply Limnology locations.",
+   "before_len": 54,
+   "after_len": 78,
+   "diff_at": 0
+  },
+  {
+   "id": "abkk-hidd",
+   "name": "Short-Term Rental Registrations and Associated Listings",
+   "agency": "Mayor's Office of Special Enforcement (OSE)",
+   "category": "Business",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/abkk-hidd",
+   "kind": "added",
+   "date": "2026-12-03",
+   "summary": "This dataset contains information concerning a short-term rental listing associated with an approved short-term rental registration that was granted at some point in time, and includes listing identifiers (unless there..."
+  },
+  {
+   "id": "mg6v-5sva",
+   "name": "Short-Term Rental Registration Prohibited Building List",
+   "agency": "Mayor's Office of Special Enforcement (OSE)",
+   "category": "Business",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/mg6v-5sva",
+   "kind": "added",
+   "date": "2026-12-03",
+   "summary": "The Prohibited Buildings List is a list of buildings where no short-term rental registrations are permitted."
+  },
+  {
+   "id": "69ex-gps3",
+   "name": "Mayor's Office of Special Enforcement's Class B Multiple Dwelling List",
+   "agency": "Mayor's Office of Special Enforcement (OSE)",
+   "category": "Business",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/69ex-gps3",
+   "kind": "added",
+   "date": "2026-12-03",
+   "summary": "This dataset is a list of addresses that, at their time of inclusion, the Office of Special Enforcement had reason to believe are entirely or partially class B multiple dwellings lawfully used for transient occupancy."
+  },
   {
    "id": "i595-2byq",
    "name": "Radiation Producing Equipment and Radioactive Materials: Licenses, Registrations, and Certified Registrations",
@@ -4885,10 +5007,10 @@
   }
  ],
  "counts": {
+  "columns_changed": 38,
+  "description_changed": 216,
+  "added": 44,
   "renamed": 36,
-  "description_changed": 211,
-  "columns_changed": 37,
-  "added": 41,
   "agency_changed": 4
  }
 }
