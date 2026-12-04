@@ -1,7 +1,35 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-03T11:28:08+00:00",
+ "generated": "2026-12-04T17:55:27+00:00",
  "items": [
+  {
+   "id": "buis-pvji",
+   "name": "Individual Landmark Sites",
+   "agency": "Landmarks Preservation Commission (LPC)",
+   "category": "Housing & Development",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/buis-pvji",
+   "kind": "columns_changed",
+   "date": "2026-12-04",
+   "columns_added": [],
+   "columns_removed": [
+    "OBJECTID"
+   ]
+  },
+  {
+   "id": "7qsb-ehm7",
+   "name": "Natural Turf Site List",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Recreation",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/7qsb-ehm7",
+   "kind": "columns_changed",
+   "date": "2026-12-04",
+   "columns_added": [
+    "Ballfield"
+   ],
+   "columns_removed": []
+  },
   {
    "id": "ncbg-6agr",
    "name": "DOF Parking Violation Codes",
@@ -1432,36 +1460,6 @@
     "PropertyName",
     "shape"
    ]
-  },
-  {
-   "id": "h9gi-nx95",
-   "name": "Motor Vehicle Collisions - Crashes",
-   "agency": "Police Department (NYPD)",
-   "category": "Public Safety",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/h9gi-nx95",
-   "kind": "description_changed",
-   "date": "2026-10-30",
-   "before": "NOTE: This dataset is temporarily not updating while its automated update process is being fixed. This fix is expected to be completed during the mont...",
-   "after": "The Motor Vehicle Collisions crash table contains details on the crash event. Each row represents a crash event. The Motor Vehicle Collisions data tab...",
-   "before_len": 2852,
-   "after_len": 2729,
-   "diff_at": 0
-  },
-  {
-   "id": "bm4k-52h4",
-   "name": "Motor Vehicle Collisions - Vehicles",
-   "agency": "Police Department (NYPD)",
-   "category": "Public Safety",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/bm4k-52h4",
-   "kind": "description_changed",
-   "date": "2026-10-30",
-   "before": "NOTE: This dataset is temporarily not updating while its automated update process is being fixed. This fix is expected to be completed during the mont...",
-   "after": "The Motor Vehicle Collisions vehicle table contains details on each vehicle involved in the crash. Each row represents a motor vehicle involved in a c...",
-   "before_len": 2819,
-   "after_len": 2696,
-   "diff_at": 0
   }
  ]
 }

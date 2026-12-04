@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-03T11:28:08+00:00",
+ "generated_at": "2026-12-04T17:55:27+00:00",
  "events": [
+  {
+   "id": "buis-pvji",
+   "name": "Individual Landmark Sites",
+   "agency": "Landmarks Preservation Commission (LPC)",
+   "category": "Housing & Development",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/buis-pvji",
+   "kind": "columns_changed",
+   "date": "2026-12-04",
+   "columns_added": [],
+   "columns_removed": [
+    "OBJECTID"
+   ]
+  },
+  {
+   "id": "7qsb-ehm7",
+   "name": "Natural Turf Site List",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Recreation",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/7qsb-ehm7",
+   "kind": "columns_changed",
+   "date": "2026-12-04",
+   "columns_added": [
+    "Ballfield"
+   ],
+   "columns_removed": []
+  },
   {
    "id": "ncbg-6agr",
    "name": "DOF Parking Violation Codes",
@@ -5007,7 +5035,7 @@
   }
  ],
  "counts": {
-  "columns_changed": 38,
+  "columns_changed": 40,
   "description_changed": 216,
   "added": 44,
   "renamed": 36,

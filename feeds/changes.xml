@@ -3,8 +3,22 @@
 <title>NYC Open Data — catalog changes</title>
 <link>https://joshgreenman1973.github.io/nyc-open-data-explorer/changes.html</link>
 <description>Datasets the City added, removed, renamed or re-described, detected by diffing daily snapshots of the catalog.</description>
-<lastBuildDate>Thu, 03 Dec 2026 11:28:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 17:55:27 +0000</lastBuildDate>
 <language>en-us</language>
+<item>
+<title>Columns changed: Individual Landmark Sites</title>
+<link>https://data.cityofnewyork.us/d/buis-pvji</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/buis-pvji#columns_changed-2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Columns added: none. Removed: OBJECTID.</description>
+</item>
+<item>
+<title>Columns changed: Natural Turf Site List</title>
+<link>https://data.cityofnewyork.us/d/7qsb-ehm7</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/7qsb-ehm7#columns_changed-2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Columns added: Ballfield. Removed: none.</description>
+</item>
 <item>
 <title>Columns changed: DOF Parking Violation Codes</title>
 <link>https://data.cityofnewyork.us/d/ncbg-6agr</link>
@@ -690,19 +704,5 @@
 <guid isPermaLink="false">https://data.cityofnewyork.us/d/48va-85tp#columns_changed-2026-10-31</guid>
 <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
 <description>Columns added: Location, Name, Prop_ID, Shape, access_to_kayak_canoe, access_to_trails, access_to_water, accessible_to_public, best_access_point, description, forest_acres, freshwater_wetland_acres, grassland_acres, id, lat, lon, salt_marsh_acres, streams_miles, total_acres, trail_url, url. Removed: Acres, ForverWildID, GISPropNum, PropertyName, shape.</description>
-</item>
-<item>
-<title>Description changed: Motor Vehicle Collisions - Crashes</title>
-<link>https://data.cityofnewyork.us/d/h9gi-nx95</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/h9gi-nx95#description_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Before: NOTE: This dataset is temporarily not updating while its automated update process is being fixed. This fix is expected to be completed during the mont... — After: The Motor Vehicle Collisions crash table contains details on the crash event. Each row represents a crash event. The Motor Vehicle Collisions data tab...</description>
-</item>
-<item>
-<title>Description changed: Motor Vehicle Collisions - Vehicles</title>
-<link>https://data.cityofnewyork.us/d/bm4k-52h4</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/bm4k-52h4#description_changed-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Before: NOTE: This dataset is temporarily not updating while its automated update process is being fixed. This fix is expected to be completed during the mont... — After: The Motor Vehicle Collisions vehicle table contains details on each vehicle involved in the crash. Each row represents a motor vehicle involved in a c...</description>
 </item>
 </channel></rss>
