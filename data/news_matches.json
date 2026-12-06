@@ -1,14 +1,14 @@
 {
-  "computed_at": "2026-12-05T17:57:24+00:00",
+  "computed_at": "2026-12-06T17:50:25+00:00",
   "source": "Google News — NYC search results",
   "headlines_scanned": 50,
   "topics_in_dictionary": 28,
   "matches": [
     {
-      "headline": "New York City chef dies after being beaten by youths in subway station",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWZSaUJQZW9YTDdLVk1seEJYUjVLNzg3YmxUamI0eVdibHNjWjBualc3WmZBUFpPWVVfLWFQcER0NUlsYjdFYVJncXVTMTdxZUNycGFEb0ZtNnNJZ2NiREJuN0lrbzkxRV9BS082MENtaFlYTGExSjZ6QmhjcVhNdVd4ekVQdkxuV0RTLWoxZzdSYWlob1ZhTw?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 22:02:00 GMT",
+      "headline": "12-year-old among three juveniles charged after Brooklyn chef dies from brutal subway attack",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16d010ZkYxdGlrd2F0cVVuYmpSU2ZSV0ItbTVNeENRaUdRdDhIZEtUcVNUOTZNNVl2Tll3WW1JSnpITlp2bkk3ZWhTQ0FMeVlCVHVVeXc5Q0ZLT08yd1o1aDFyRUtfa2UybHhYMEV2c1UtWEtia29ZMzlKb3E?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:31:54 GMT",
       "topic": "Bicycle counts",
       "dataset_id": "uczf-rk3c",
       "dataset_name": "Bicycle Counts (Historical)",
@@ -17,6 +17,21 @@
       "dataset_url": "https://data.cityofnewyork.us/d/uczf-rk3c",
       "match_terms": [
         "subway"
+      ]
+    },
+    {
+      "headline": "New York City to ban fast e-bikes after fatal crashes",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tU2RnV29GNDI2SFJaV0p3Y01sRjVfQ3dCZ3dBUzdxSTRpczZOeHlfVWhCSVdSUFBKQXZRcGRJVlJoSGt6NUpGNTZUbWVFRGlnTUd0SEpqT09SRk0?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 00:19:25 GMT",
+      "topic": "Traffic crashes",
+      "dataset_id": "h9gi-nx95",
+      "dataset_name": "Motor Vehicle Collisions - Crashes",
+      "dataset_category": "Public Safety",
+      "dataset_agency": "Police Department (NYPD)",
+      "dataset_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+      "match_terms": [
+        "fatal crash"
       ]
     },
     {
@@ -47,36 +62,6 @@
       "dataset_url": "https://data.cityofnewyork.us/d/erm2-nwe9",
       "match_terms": [
         "heat"
-      ]
-    },
-    {
-      "headline": "New York City to ban fast e-bikes after fatal crashes",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tU2RnV29GNDI2SFJaV0p3Y01sRjVfQ3dCZ3dBUzdxSTRpczZOeHlfVWhCSVdSUFBKQXZRcGRJVlJoSGt6NUpGNTZUbWVFRGlnTUd0SEpqT09SRk0?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 00:19:25 GMT",
-      "topic": "Traffic crashes",
-      "dataset_id": "h9gi-nx95",
-      "dataset_name": "Motor Vehicle Collisions - Crashes",
-      "dataset_category": "Public Safety",
-      "dataset_agency": "Police Department (NYPD)",
-      "dataset_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
-      "match_terms": [
-        "fatal crash"
-      ]
-    },
-    {
-      "headline": "NYC Schools Chancellor Kamar Samuels admits schools facing potential mid-year budget cuts",
-      "source": "New York Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTc4bkNMLXJOTEswQzhjRFo1Ri00ZUZrUnQ5UkNxNzJ0VkJqQ1ZtemdRQzYtSFpkSGYxeW9KcS1HQUJxZ2hqWUtDWEdLLXNHdmNNUjJTRHZxdHlCUWZpMEpUMGFmVEpWTFBHOWhmRWlGNVZjbWN4SmZrQ0JzS3MxNTVfZVRTZVlkTXlxNXlXT0I3NWtEOFVjTnlkU0txWThxTWl2cXhiMmExekdfV2tadlNCRmd6UENVRFhEcFMtZUJtNWJTN05udQ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 19:54:35 GMT",
-      "topic": "City capital budget",
-      "dataset_id": "2cmn-uidm",
-      "dataset_name": "Capital Commitment Plan",
-      "dataset_category": "Finance & Budget",
-      "dataset_agency": "Mayor's Office of Management and Budget (OMB)",
-      "dataset_url": "https://data.cityofnewyork.us/d/2cmn-uidm",
-      "match_terms": [
-        "budget cuts"
       ]
     },
     {
