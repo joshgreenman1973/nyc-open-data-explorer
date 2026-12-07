@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-06T17:50:04+00:00",
+ "generated_at": "2026-12-07T22:48:16+00:00",
  "events": [
+  {
+   "id": "eabe-havv",
+   "name": "DOB Complaints Received",
+   "agency": "Department of Buildings (DOB)",
+   "category": "Housing & Development",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/eabe-havv",
+   "kind": "description_changed",
+   "date": "2026-12-07",
+   "before": "...http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf",
+   "after": "...http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf Note: Administratively-closed complaints with disposition \"XX\" are not included.",
+   "before_len": 291,
+   "after_len": 372,
+   "diff_at": 291
+  },
   {
    "id": "buis-pvji",
    "name": "Individual Landmark Sites",
@@ -5035,8 +5050,8 @@
   }
  ],
  "counts": {
+  "description_changed": 217,
   "columns_changed": 40,
-  "description_changed": 216,
   "added": 44,
   "renamed": 36,
   "agency_changed": 4

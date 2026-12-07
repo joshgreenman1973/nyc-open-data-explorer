@@ -3,8 +3,15 @@
 <title>NYC Open Data — catalog changes</title>
 <link>https://joshgreenman1973.github.io/nyc-open-data-explorer/changes.html</link>
 <description>Datasets the City added, removed, renamed or re-described, detected by diffing daily snapshots of the catalog.</description>
-<lastBuildDate>Sun, 06 Dec 2026 17:50:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 22:48:16 +0000</lastBuildDate>
 <language>en-us</language>
+<item>
+<title>Description changed: DOB Complaints Received</title>
+<link>https://data.cityofnewyork.us/d/eabe-havv</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/eabe-havv#description_changed-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<description>Before: ...http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf — After: ...http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf Note: Administratively-closed complaints with disposition "XX" are not included.</description>
+</item>
 <item>
 <title>Columns changed: Individual Landmark Sites</title>
 <link>https://data.cityofnewyork.us/d/buis-pvji</link>
@@ -697,12 +704,5 @@
 <guid isPermaLink="false">https://data.cityofnewyork.us/d/48va-85tp#description_changed-2026-10-31</guid>
 <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
 <description>Before: The Forever Wild layer delineates the location of ecologically important natural resources within NYC Parks property. Map: https://data.cityofnewyork.us/dataset/Foreve... — After: The Forever Wild Natural Areas dataset delineates the location of ecologically important natural resources within NYC Parks property. Approximately 12,500 acres of NYC...</description>
-</item>
-<item>
-<title>Columns changed: NYC Parks Forever Wild Natural Areas</title>
-<link>https://data.cityofnewyork.us/d/48va-85tp</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/48va-85tp#columns_changed-2026-10-31</guid>
-<pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-<description>Columns added: Location, Name, Prop_ID, Shape, access_to_kayak_canoe, access_to_trails, access_to_water, accessible_to_public, best_access_point, description, forest_acres, freshwater_wetland_acres, grassland_acres, id, lat, lon, salt_marsh_acres, streams_miles, total_acres, trail_url, url. Removed: Acres, ForverWildID, GISPropNum, PropertyName, shape.</description>
 </item>
 </channel></rss>

@@ -1,7 +1,22 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-06T17:50:05+00:00",
+ "generated": "2026-12-07T22:48:16+00:00",
  "items": [
+  {
+   "id": "eabe-havv",
+   "name": "DOB Complaints Received",
+   "agency": "Department of Buildings (DOB)",
+   "category": "Housing & Development",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/eabe-havv",
+   "kind": "description_changed",
+   "date": "2026-12-07",
+   "before": "...http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf",
+   "after": "...http://www1.nyc.gov/assets/buildings/pdf/bis_complaint_disposition_codes.pdf Note: Administratively-closed complaints with disposition \"XX\" are not included.",
+   "before_len": 291,
+   "after_len": 372,
+   "diff_at": 291
+  },
   {
    "id": "buis-pvji",
    "name": "Individual Landmark Sites",
@@ -1420,46 +1435,6 @@
    "before_len": 320,
    "after_len": 785,
    "diff_at": 17
-  },
-  {
-   "id": "48va-85tp",
-   "name": "NYC Parks Forever Wild Natural Areas",
-   "agency": "Department of Parks and Recreation (DPR)",
-   "category": "Environment",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/48va-85tp",
-   "kind": "columns_changed",
-   "date": "2026-10-31",
-   "columns_added": [
-    "Location",
-    "Name",
-    "Prop_ID",
-    "Shape",
-    "access_to_kayak_canoe",
-    "access_to_trails",
-    "access_to_water",
-    "accessible_to_public",
-    "best_access_point",
-    "description",
-    "forest_acres",
-    "freshwater_wetland_acres",
-    "grassland_acres",
-    "id",
-    "lat",
-    "lon",
-    "salt_marsh_acres",
-    "streams_miles",
-    "total_acres",
-    "trail_url",
-    "url"
-   ],
-   "columns_removed": [
-    "Acres",
-    "ForverWildID",
-    "GISPropNum",
-    "PropertyName",
-    "shape"
-   ]
   }
  ]
 }
