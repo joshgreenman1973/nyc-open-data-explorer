@@ -1,35 +1,45 @@
 {
   "title": "NYC Open Data — Housing & Development (recently updated)",
-  "generated": "2026-12-07T22:48:16+00:00",
+  "generated": "2026-12-08T21:19:37+00:00",
   "items": [
     {
-      "id": "e5aq-a4j2",
-      "name": "DOB NOW Elevator Safety Compliance",
+      "id": "t8hj-ruu2",
+      "name": "DOB License Info",
       "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T21:35:04.000Z",
-      "created": "2023-01-27T20:04:44.000Z",
-      "views": 41823,
-      "url": "https://data.cityofnewyork.us/d/e5aq-a4j2"
+      "agency": "No agency listed",
+      "updated": "2026-12-08T21:13:14.000Z",
+      "created": "2017-06-08T16:41:22.000Z",
+      "views": 40033,
+      "url": "https://data.cityofnewyork.us/d/t8hj-ruu2"
     },
     {
       "id": "i296-73x5",
       "name": "DOB Stalled Construction Sites",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T21:01:54.000Z",
+      "updated": "2026-12-08T21:04:43.000Z",
       "created": "2013-04-18T15:19:09.000Z",
-      "views": 24762,
+      "views": 24765,
       "url": "https://data.cityofnewyork.us/d/i296-73x5"
+    },
+    {
+      "id": "pkdm-hqz6",
+      "name": "DOB NOW: Certificate of Occupancy",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-08T21:01:55.000Z",
+      "created": "2022-05-17T17:24:15.000Z",
+      "views": 32048,
+      "url": "https://data.cityofnewyork.us/d/pkdm-hqz6"
     },
     {
       "id": "52dp-yji6",
       "name": "DOB NOW: Safety Boiler",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T20:57:10.000Z",
+      "updated": "2026-12-08T20:51:55.000Z",
       "created": "2017-09-14T20:55:30.000Z",
-      "views": 31915,
+      "views": 31933,
       "url": "https://data.cityofnewyork.us/d/52dp-yji6"
     },
     {
@@ -37,19 +47,49 @@
       "name": "DOB After Hour Variance Permits",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T20:30:49.000Z",
+      "updated": "2026-12-08T20:33:33.000Z",
       "created": "2020-09-17T15:39:43.000Z",
-      "views": 8969,
+      "views": 8978,
       "url": "https://data.cityofnewyork.us/d/g76y-dcqj"
+    },
+    {
+      "id": "tsak-vtv3",
+      "name": "Upcoming contracts to be awarded (CIP)",
+      "category": "Housing & Development",
+      "agency": "School Construction Authority (SCA)",
+      "updated": "2026-12-08T20:00:33.000Z",
+      "created": "2013-08-22T19:06:52.000Z",
+      "views": 23759,
+      "url": "https://data.cityofnewyork.us/d/tsak-vtv3"
+    },
+    {
+      "id": "6m3u-8rbh",
+      "name": "Upcoming contracts to be awarded (CAP)",
+      "category": "Housing & Development",
+      "agency": "School Construction Authority (SCA)",
+      "updated": "2026-12-08T20:00:32.000Z",
+      "created": "2013-08-22T19:00:41.000Z",
+      "views": 3290,
+      "url": "https://data.cityofnewyork.us/d/6m3u-8rbh"
+    },
+    {
+      "id": "bf97-mjsy",
+      "name": "Construction-Related Incidents",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-08T19:48:01.000Z",
+      "created": "2024-10-16T17:14:23.000Z",
+      "views": 6501,
+      "url": "https://data.cityofnewyork.us/d/bf97-mjsy"
     },
     {
       "id": "rbx6-tga4",
       "name": "DOB NOW: Build – Approved Permits",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T20:05:08.000Z",
+      "updated": "2026-12-08T19:45:09.000Z",
       "created": "2016-05-26T13:36:30.000Z",
-      "views": 462795,
+      "views": 462900,
       "url": "https://data.cityofnewyork.us/d/rbx6-tga4"
     },
     {
@@ -57,9 +97,9 @@
       "name": "DOB NOW: Build – Limited Alteration Applications",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T19:35:18.000Z",
+      "updated": "2026-12-08T19:35:45.000Z",
       "created": "2021-10-25T19:56:39.000Z",
-      "views": 13808,
+      "views": 13817,
       "url": "https://data.cityofnewyork.us/d/xxbr-ypig"
     },
     {
@@ -67,9 +107,9 @@
       "name": "DOB Safety Violations",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T19:12:30.000Z",
+      "updated": "2026-12-08T19:09:28.000Z",
       "created": "2023-10-18T16:22:08.000Z",
-      "views": 124972,
+      "views": 125051,
       "url": "https://data.cityofnewyork.us/d/855j-jady"
     },
     {
@@ -77,49 +117,59 @@
       "name": "DOB NOW: Build Elevator Device Details",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T19:07:33.000Z",
+      "updated": "2026-12-08T19:04:19.000Z",
       "created": "2019-10-03T19:32:09.000Z",
-      "views": 13901,
+      "views": 13908,
       "url": "https://data.cityofnewyork.us/d/juyv-2jek"
-    },
-    {
-      "id": "eabe-havv",
-      "name": "DOB Complaints Received",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T18:45:45.000Z",
-      "created": "2013-04-18T15:19:10.000Z",
-      "views": 384376,
-      "url": "https://data.cityofnewyork.us/d/eabe-havv"
-    },
-    {
-      "id": "xubg-57si",
-      "name": "DOB NOW: Safety – Facades Compliance Filings",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T18:41:27.000Z",
-      "created": "2016-09-09T15:34:48.000Z",
-      "views": 38824,
-      "url": "https://data.cityofnewyork.us/d/xubg-57si"
     },
     {
       "id": "3h2n-5cm9",
       "name": "DOB Violations",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T18:39:23.000Z",
+      "updated": "2026-12-08T18:40:04.000Z",
       "created": "2015-11-24T20:50:03.000Z",
-      "views": 415245,
+      "views": 415302,
       "url": "https://data.cityofnewyork.us/d/3h2n-5cm9"
+    },
+    {
+      "id": "xubg-57si",
+      "name": "DOB NOW: Safety – Facades Compliance Filings",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-08T18:31:58.000Z",
+      "created": "2016-09-09T15:34:48.000Z",
+      "views": 38843,
+      "url": "https://data.cityofnewyork.us/d/xubg-57si"
+    },
+    {
+      "id": "eabe-havv",
+      "name": "DOB Complaints Received",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-08T18:20:23.000Z",
+      "created": "2013-04-18T15:19:10.000Z",
+      "views": 384461,
+      "url": "https://data.cityofnewyork.us/d/eabe-havv"
+    },
+    {
+      "id": "6bgk-3dad",
+      "name": "DOB ECB Violations",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-08T18:16:23.000Z",
+      "created": "2015-11-24T20:49:53.000Z",
+      "views": 227399,
+      "url": "https://data.cityofnewyork.us/d/6bgk-3dad"
     },
     {
       "id": "kfp4-dz4h",
       "name": "DOB NOW: Build Elevator Permit Applications",
       "category": "Housing & Development",
       "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T17:33:02.000Z",
+      "updated": "2026-12-08T17:33:04.000Z",
       "created": "2019-10-03T18:49:55.000Z",
-      "views": 21208,
+      "views": 21226,
       "url": "https://data.cityofnewyork.us/d/kfp4-dz4h"
     },
     {
@@ -127,9 +177,9 @@
       "name": "Handyman Work Order (HWO) Charges",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T16:43:10.000Z",
+      "updated": "2026-12-08T16:39:09.000Z",
       "created": "2013-11-19T15:27:59.000Z",
-      "views": 9838,
+      "views": 9844,
       "url": "https://data.cityofnewyork.us/d/sbnd-xujn"
     },
     {
@@ -137,9 +187,9 @@
       "name": "Open Market Order (OMO) Charges",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T16:42:55.000Z",
+      "updated": "2026-12-08T16:38:36.000Z",
       "created": "2013-11-19T15:58:14.000Z",
-      "views": 20941,
+      "views": 20952,
       "url": "https://data.cityofnewyork.us/d/mdbu-nrqn"
     },
     {
@@ -147,9 +197,9 @@
       "name": "Invoices for Open Market Order (OMO) Charges",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T16:42:19.000Z",
+      "updated": "2026-12-08T16:37:37.000Z",
       "created": "2013-11-18T21:42:17.000Z",
-      "views": 5791,
+      "views": 5793,
       "url": "https://data.cityofnewyork.us/d/emrz-5p35"
     },
     {
@@ -157,9 +207,9 @@
       "name": "Fee Charges",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T16:41:53.000Z",
+      "updated": "2026-12-08T16:37:08.000Z",
       "created": "2013-11-18T21:35:58.000Z",
-      "views": 8877,
+      "views": 8883,
       "url": "https://data.cityofnewyork.us/d/cp6j-7bjj"
     },
     {
@@ -167,10 +217,70 @@
       "name": "Housing Maintenance Code Violations",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T16:09:31.000Z",
+      "updated": "2026-12-08T15:56:49.000Z",
       "created": "2013-11-18T19:49:47.000Z",
-      "views": 2084220,
+      "views": 2084554,
       "url": "https://data.cityofnewyork.us/d/wvxf-dwi5"
+    },
+    {
+      "id": "ygpa-z7cr",
+      "name": "Housing Maintenance Code Complaints and Problems",
+      "category": "Housing & Development",
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-08T15:12:44.000Z",
+      "created": "2022-11-04T14:00:24.000Z",
+      "views": 902406,
+      "url": "https://data.cityofnewyork.us/d/ygpa-z7cr"
+    },
+    {
+      "id": "im9z-53hg",
+      "name": "Housing Maintenance Code Violations NYCHA properties",
+      "category": "Housing & Development",
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-08T14:00:56.000Z",
+      "created": "2025-07-16T16:39:27.000Z",
+      "views": 9372,
+      "url": "https://data.cityofnewyork.us/d/im9z-53hg"
+    },
+    {
+      "id": "ipu4-2q9a",
+      "name": "DOB Permit Issuance",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-08T00:46:49.000Z",
+      "created": "2013-04-18T15:18:56.000Z",
+      "views": 901625,
+      "url": "https://data.cityofnewyork.us/d/ipu4-2q9a"
+    },
+    {
+      "id": "w9ak-ipjd",
+      "name": "DOB NOW: Build – Job Application Filings",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-07T22:56:47.000Z",
+      "created": "2016-05-26T13:34:09.000Z",
+      "views": 178783,
+      "url": "https://data.cityofnewyork.us/d/w9ak-ipjd"
+    },
+    {
+      "id": "ic3t-wcy2",
+      "name": "DOB Job Application Filings",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-07T22:54:11.000Z",
+      "created": "2013-04-18T15:18:56.000Z",
+      "views": 2449362,
+      "url": "https://data.cityofnewyork.us/d/ic3t-wcy2"
+    },
+    {
+      "id": "e5aq-a4j2",
+      "name": "DOB NOW Elevator Safety Compliance",
+      "category": "Housing & Development",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-07T21:35:04.000Z",
+      "created": "2023-01-27T20:04:44.000Z",
+      "views": 41858,
+      "url": "https://data.cityofnewyork.us/d/e5aq-a4j2"
     },
     {
       "id": "nibs-na6y",
@@ -179,7 +289,7 @@
       "agency": "Department of Housing Preservation and Development (HPD)",
       "updated": "2026-12-07T16:02:54.000Z",
       "created": "2025-10-31T17:14:01.000Z",
-      "views": 8299,
+      "views": 8303,
       "url": "https://data.cityofnewyork.us/d/nibs-na6y"
     },
     {
@@ -189,18 +299,8 @@
       "agency": "Department of Housing Preservation and Development (HPD)",
       "updated": "2026-12-07T16:00:59.000Z",
       "created": "2025-10-31T17:47:31.000Z",
-      "views": 9143,
+      "views": 9156,
       "url": "https://data.cityofnewyork.us/d/vy5i-a666"
-    },
-    {
-      "id": "ygpa-z7cr",
-      "name": "Housing Maintenance Code Complaints and Problems",
-      "category": "Housing & Development",
-      "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T15:10:04.000Z",
-      "created": "2022-11-04T14:00:24.000Z",
-      "views": 902372,
-      "url": "https://data.cityofnewyork.us/d/ygpa-z7cr"
     },
     {
       "id": "dpm2-m9mq",
@@ -213,74 +313,14 @@
       "url": "https://data.cityofnewyork.us/d/dpm2-m9mq"
     },
     {
-      "id": "im9z-53hg",
-      "name": "Housing Maintenance Code Violations NYCHA properties",
-      "category": "Housing & Development",
-      "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-07T14:01:25.000Z",
-      "created": "2025-07-16T16:39:27.000Z",
-      "views": 9359,
-      "url": "https://data.cityofnewyork.us/d/im9z-53hg"
-    },
-    {
-      "id": "ipu4-2q9a",
-      "name": "DOB Permit Issuance",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-07T00:34:17.000Z",
-      "created": "2013-04-18T15:18:56.000Z",
-      "views": 901576,
-      "url": "https://data.cityofnewyork.us/d/ipu4-2q9a"
-    },
-    {
-      "id": "ic3t-wcy2",
-      "name": "DOB Job Application Filings",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-06T23:29:57.000Z",
-      "created": "2013-04-18T15:18:56.000Z",
-      "views": 2449280,
-      "url": "https://data.cityofnewyork.us/d/ic3t-wcy2"
-    },
-    {
       "id": "tb8q-a3ar",
       "name": "Order to Repair/Vacate Orders",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
       "updated": "2026-12-06T21:39:31.000Z",
       "created": "2018-03-05T20:56:41.000Z",
-      "views": 33290,
+      "views": 33303,
       "url": "https://data.cityofnewyork.us/d/tb8q-a3ar"
-    },
-    {
-      "id": "t8hj-ruu2",
-      "name": "DOB License Info",
-      "category": "Housing & Development",
-      "agency": "No agency listed",
-      "updated": "2026-12-06T21:11:26.000Z",
-      "created": "2017-06-08T16:41:22.000Z",
-      "views": 40014,
-      "url": "https://data.cityofnewyork.us/d/t8hj-ruu2"
-    },
-    {
-      "id": "w9ak-ipjd",
-      "name": "DOB NOW: Build – Job Application Filings",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-06T21:07:37.000Z",
-      "created": "2016-05-26T13:34:09.000Z",
-      "views": 178346,
-      "url": "https://data.cityofnewyork.us/d/w9ak-ipjd"
-    },
-    {
-      "id": "bf97-mjsy",
-      "name": "Construction-Related Incidents",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-06T19:46:43.000Z",
-      "created": "2024-10-16T17:14:23.000Z",
-      "views": 6499,
-      "url": "https://data.cityofnewyork.us/d/bf97-mjsy"
     },
     {
       "id": "bs8b-p36w",
@@ -289,28 +329,8 @@
       "agency": "No agency listed",
       "updated": "2026-12-05T21:32:26.000Z",
       "created": "2017-06-30T19:26:39.000Z",
-      "views": 93718,
+      "views": 93758,
       "url": "https://data.cityofnewyork.us/d/bs8b-p36w"
-    },
-    {
-      "id": "pkdm-hqz6",
-      "name": "DOB NOW: Certificate of Occupancy",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-05T21:02:28.000Z",
-      "created": "2022-05-17T17:24:15.000Z",
-      "views": 31877,
-      "url": "https://data.cityofnewyork.us/d/pkdm-hqz6"
-    },
-    {
-      "id": "6bgk-3dad",
-      "name": "DOB ECB Violations",
-      "category": "Housing & Development",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-05T18:33:40.000Z",
-      "created": "2015-11-24T20:49:53.000Z",
-      "views": 227362,
-      "url": "https://data.cityofnewyork.us/d/6bgk-3dad"
     },
     {
       "id": "szkz-syh6",
@@ -319,7 +339,7 @@
       "agency": "School Construction Authority (SCA)",
       "updated": "2026-12-04T20:21:30.000Z",
       "created": "2013-07-02T19:05:05.000Z",
-      "views": 15773,
+      "views": 15789,
       "url": "https://data.cityofnewyork.us/d/szkz-syh6"
     },
     {
@@ -329,7 +349,7 @@
       "agency": "School Construction Authority (SCA)",
       "updated": "2026-12-04T20:21:26.000Z",
       "created": "2013-04-18T15:19:03.000Z",
-      "views": 7456,
+      "views": 7458,
       "url": "https://data.cityofnewyork.us/d/krwf-eng6"
     },
     {
@@ -341,16 +361,6 @@
       "created": "2018-12-03T17:22:46.000Z",
       "views": 2630,
       "url": "https://data.cityofnewyork.us/d/tfrc-rjtr"
-    },
-    {
-      "id": "tsak-vtv3",
-      "name": "Upcoming contracts to be awarded (CIP)",
-      "category": "Housing & Development",
-      "agency": "School Construction Authority (SCA)",
-      "updated": "2026-12-03T21:17:08.000Z",
-      "created": "2013-08-22T19:06:52.000Z",
-      "views": 23756,
-      "url": "https://data.cityofnewyork.us/d/tsak-vtv3"
     },
     {
       "id": "gi7d-8gt5",
@@ -369,7 +379,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T16:44:15.000Z",
       "created": "2023-12-08T18:27:59.000Z",
-      "views": 2226,
+      "views": 2228,
       "url": "https://data.cityofnewyork.us/d/qexa-qpj6"
     },
     {
@@ -379,7 +389,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T16:40:24.000Z",
       "created": "2023-12-08T20:14:22.000Z",
-      "views": 22879,
+      "views": 22891,
       "url": "https://data.cityofnewyork.us/d/7mgd-s57w"
     },
     {
@@ -389,7 +399,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T16:40:24.000Z",
       "created": "2023-12-08T20:03:57.000Z",
-      "views": 10603,
+      "views": 10607,
       "url": "https://data.cityofnewyork.us/d/gpmc-yuvp"
     },
     {
@@ -399,7 +409,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T15:54:36.000Z",
       "created": "2023-12-08T19:38:27.000Z",
-      "views": 8457,
+      "views": 8466,
       "url": "https://data.cityofnewyork.us/d/buis-pvji"
     },
     {
@@ -409,7 +419,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T15:54:36.000Z",
       "created": "2023-12-08T19:57:44.000Z",
-      "views": 6930,
+      "views": 6931,
       "url": "https://data.cityofnewyork.us/d/ts56-fkf5"
     },
     {
@@ -419,7 +429,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T15:51:11.000Z",
       "created": "2023-12-08T18:14:35.000Z",
-      "views": 24877,
+      "views": 24881,
       "url": "https://data.cityofnewyork.us/d/xbvj-gfnw"
     },
     {
@@ -429,7 +439,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T15:51:11.000Z",
       "created": "2023-12-08T17:53:17.000Z",
-      "views": 7104,
+      "views": 7115,
       "url": "https://data.cityofnewyork.us/d/skyk-mpzq"
     },
     {
@@ -439,7 +449,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T15:49:39.000Z",
       "created": "2019-07-05T13:23:09.000Z",
-      "views": 14739,
+      "views": 14740,
       "url": "https://data.cityofnewyork.us/d/ncre-qhxs"
     },
     {
@@ -449,7 +459,7 @@
       "agency": "Landmarks Preservation Commission (LPC)",
       "updated": "2026-12-03T15:49:39.000Z",
       "created": "2019-07-05T13:44:09.000Z",
-      "views": 3408,
+      "views": 3412,
       "url": "https://data.cityofnewyork.us/d/jcj6-zji6"
     },
     {
@@ -459,7 +469,7 @@
       "agency": "Department of Housing Preservation and Development (HPD)",
       "updated": "2026-12-02T20:29:31.000Z",
       "created": "2013-11-18T18:50:33.000Z",
-      "views": 34488,
+      "views": 34503,
       "url": "https://data.cityofnewyork.us/d/kj4p-ruqc"
     },
     {
@@ -469,7 +479,7 @@
       "agency": "New York City Housing Authority (NYCHA)",
       "updated": "2026-12-02T19:12:27.000Z",
       "created": "2024-02-21T22:10:17.000Z",
-      "views": 19723,
+      "views": 19736,
       "url": "https://data.cityofnewyork.us/d/npwq-dpkb"
     },
     {
@@ -479,7 +489,7 @@
       "agency": "New York City Housing Authority (NYCHA)",
       "updated": "2026-12-02T19:12:27.000Z",
       "created": "2024-02-21T22:03:55.000Z",
-      "views": 13577,
+      "views": 13583,
       "url": "https://data.cityofnewyork.us/d/phvi-damg"
     },
     {
@@ -489,18 +499,8 @@
       "agency": "Department of Housing Preservation and Development (HPD)",
       "updated": "2026-12-01T21:19:17.000Z",
       "created": "2013-11-18T19:00:32.000Z",
-      "views": 52418,
+      "views": 52432,
       "url": "https://data.cityofnewyork.us/d/59kj-x8nc"
-    },
-    {
-      "id": "feu5-w2e2",
-      "name": "Registration Contacts",
-      "category": "Housing & Development",
-      "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-01T20:27:43.000Z",
-      "created": "2013-11-18T21:16:19.000Z",
-      "views": 35908,
-      "url": "https://data.cityofnewyork.us/d/feu5-w2e2"
     }
   ]
 }

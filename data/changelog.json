@@ -1,6 +1,31 @@
 {
- "generated_at": "2026-12-07T22:48:16+00:00",
+ "generated_at": "2026-12-08T21:19:37+00:00",
  "events": [
+  {
+   "id": "5tqd-u88y",
+   "name": "Local Law 251 of 2017: Published Data Asset Inventory",
+   "agency": "No agency listed",
+   "category": "Government Operations",
+   "type": "filter",
+   "url": "https://data.cityofnewyork.us/d/5tqd-u88y",
+   "kind": "columns_changed",
+   "date": "2026-12-08",
+   "columns_added": [
+    "Update: Update Frequency Details"
+   ],
+   "columns_removed": []
+  },
+  {
+   "id": "qvi9-rhg4",
+   "name": "Industrial & Commercial Abatement Program (ICAP) Subcontracting Opportunities",
+   "agency": "Department of Small Business Services (SBS)",
+   "category": "Business",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/qvi9-rhg4",
+   "kind": "added",
+   "date": "2026-12-08",
+   "summary": "List of ICAP Businesses that have successfully complied with Executive Order 50 of 1980 (EO 50) Requirements, and received EO 50 certificate of approval from SBS in the past three years, and have identified..."
+  },
   {
    "id": "eabe-havv",
    "name": "DOB Complaints Received",
@@ -5050,9 +5075,9 @@
   }
  ],
  "counts": {
+  "columns_changed": 41,
+  "added": 45,
   "description_changed": 217,
-  "columns_changed": 40,
-  "added": 44,
   "renamed": 36,
   "agency_changed": 4
  }

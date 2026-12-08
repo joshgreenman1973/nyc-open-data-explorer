@@ -1,7 +1,32 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-07T22:48:16+00:00",
+ "generated": "2026-12-08T21:19:37+00:00",
  "items": [
+  {
+   "id": "5tqd-u88y",
+   "name": "Local Law 251 of 2017: Published Data Asset Inventory",
+   "agency": "No agency listed",
+   "category": "Government Operations",
+   "type": "filter",
+   "url": "https://data.cityofnewyork.us/d/5tqd-u88y",
+   "kind": "columns_changed",
+   "date": "2026-12-08",
+   "columns_added": [
+    "Update: Update Frequency Details"
+   ],
+   "columns_removed": []
+  },
+  {
+   "id": "qvi9-rhg4",
+   "name": "Industrial & Commercial Abatement Program (ICAP) Subcontracting Opportunities",
+   "agency": "Department of Small Business Services (SBS)",
+   "category": "Business",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/qvi9-rhg4",
+   "kind": "added",
+   "date": "2026-12-08",
+   "summary": "List of ICAP Businesses that have successfully complied with Executive Order 50 of 1980 (EO 50) Requirements, and received EO 50 certificate of approval from SBS in the past three years, and have identified..."
+  },
   {
    "id": "eabe-havv",
    "name": "DOB Complaints Received",
@@ -1408,33 +1433,6 @@
    "before_len": 515,
    "after_len": 515,
    "diff_at": 514
-  },
-  {
-   "id": "48va-85tp",
-   "name": "NYC Parks Forever Wild Natural Areas",
-   "agency": "Department of Parks and Recreation (DPR)",
-   "category": "Environment",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/48va-85tp",
-   "kind": "renamed",
-   "date": "2026-10-31",
-   "before": "NYC Parks Forever Wild",
-   "after": "NYC Parks Forever Wild Natural Areas"
-  },
-  {
-   "id": "48va-85tp",
-   "name": "NYC Parks Forever Wild Natural Areas",
-   "agency": "Department of Parks and Recreation (DPR)",
-   "category": "Environment",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/48va-85tp",
-   "kind": "description_changed",
-   "date": "2026-10-31",
-   "before": "The Forever Wild layer delineates the location of ecologically important natural resources within NYC Parks property. Map: https://data.cityofnewyork.us/dataset/Foreve...",
-   "after": "The Forever Wild Natural Areas dataset delineates the location of ecologically important natural resources within NYC Parks property. Approximately 12,500 acres of NYC...",
-   "before_len": 320,
-   "after_len": 785,
-   "diff_at": 17
   }
  ]
 }
