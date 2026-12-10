@@ -1,6 +1,39 @@
 {
- "generated_at": "2026-12-08T21:19:37+00:00",
+ "generated_at": "2026-12-10T00:02:19+00:00",
  "events": [
+  {
+   "id": "bwmd-77e6",
+   "name": "Natural Areas Management Point",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "map",
+   "url": "https://data.cityofnewyork.us/d/bwmd-77e6",
+   "kind": "added",
+   "date": "2026-12-10",
+   "summary": "This dataset contains the approximate, hand-drawn location of the activities in the Natural Areas Management Activity dataset ."
+  },
+  {
+   "id": "cqmh-yw82",
+   "name": "Natural Areas Management Polygon",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "map",
+   "url": "https://data.cityofnewyork.us/d/cqmh-yw82",
+   "kind": "added",
+   "date": "2026-12-10",
+   "summary": "This dataset contains the approximate, hand-drawn location of the activities in the Natural Areas Management Activity dataset ."
+  },
+  {
+   "id": "7auj-bzwk",
+   "name": "Natural Areas Management Line",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "map",
+   "url": "https://data.cityofnewyork.us/d/7auj-bzwk",
+   "kind": "added",
+   "date": "2026-12-10",
+   "summary": "This dataset contains the approximate, hand-drawn location of the activities in the Natural Areas Management Activity dataset ."
+  },
   {
    "id": "5tqd-u88y",
    "name": "Local Law 251 of 2017: Published Data Asset Inventory",
@@ -5075,8 +5108,8 @@
   }
  ],
  "counts": {
+  "added": 48,
   "columns_changed": 41,
-  "added": 45,
   "description_changed": 217,
   "renamed": 36,
   "agency_changed": 4

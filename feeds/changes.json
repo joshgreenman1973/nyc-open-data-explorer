@@ -1,7 +1,40 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-08T21:19:37+00:00",
+ "generated": "2026-12-10T00:02:19+00:00",
  "items": [
+  {
+   "id": "bwmd-77e6",
+   "name": "Natural Areas Management Point",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "map",
+   "url": "https://data.cityofnewyork.us/d/bwmd-77e6",
+   "kind": "added",
+   "date": "2026-12-10",
+   "summary": "This dataset contains the approximate, hand-drawn location of the activities in the Natural Areas Management Activity dataset ."
+  },
+  {
+   "id": "cqmh-yw82",
+   "name": "Natural Areas Management Polygon",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "map",
+   "url": "https://data.cityofnewyork.us/d/cqmh-yw82",
+   "kind": "added",
+   "date": "2026-12-10",
+   "summary": "This dataset contains the approximate, hand-drawn location of the activities in the Natural Areas Management Activity dataset ."
+  },
+  {
+   "id": "7auj-bzwk",
+   "name": "Natural Areas Management Line",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "map",
+   "url": "https://data.cityofnewyork.us/d/7auj-bzwk",
+   "kind": "added",
+   "date": "2026-12-10",
+   "summary": "This dataset contains the approximate, hand-drawn location of the activities in the Natural Areas Management Activity dataset ."
+  },
   {
    "id": "5tqd-u88y",
    "name": "Local Law 251 of 2017: Published Data Asset Inventory",
@@ -1388,51 +1421,6 @@
    "before_len": 544,
    "after_len": 544,
    "diff_at": 543
-  },
-  {
-   "id": "ht7m-2uh6",
-   "name": "2010 Census Tracts (water areas included)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/ht7m-2uh6",
-   "kind": "description_changed",
-   "date": "2026-11-02",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 361,
-   "after_len": 361,
-   "diff_at": 360
-  },
-  {
-   "id": "jyp7-eqhh",
-   "name": "2010 Census Blocks (water areas included)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/jyp7-eqhh",
-   "kind": "description_changed",
-   "date": "2026-11-02",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 361,
-   "after_len": 361,
-   "diff_at": 360
-  },
-  {
-   "id": "k2r4-n9ax",
-   "name": "2010 Public Use Microdata Areas (PUMAs)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Government Operations",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/k2r4-n9ax",
-   "kind": "description_changed",
-   "date": "2026-11-02",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 515,
-   "after_len": 515,
-   "diff_at": 514
   }
  ]
 }

@@ -1,16 +1,106 @@
 {
   "title": "NYC Open Data — Public Safety (recently updated)",
-  "generated": "2026-12-08T21:19:37+00:00",
+  "generated": "2026-12-10T00:02:19+00:00",
   "items": [
     {
       "id": "7479-ugqb",
       "name": "Daily Inmates In Custody",
       "category": "Public Safety",
       "agency": "Department of Correction (DOC)",
-      "updated": "2026-12-08T20:22:16.000Z",
+      "updated": "2026-12-09T20:21:44.000Z",
       "created": "2016-03-23T18:29:15.000Z",
-      "views": 110694,
+      "views": 110843,
       "url": "https://data.cityofnewyork.us/d/7479-ugqb"
+    },
+    {
+      "id": "f55k-p6yu",
+      "name": "Motor Vehicle Collisions - Person",
+      "category": "Public Safety",
+      "agency": "Police Department (NYPD)",
+      "updated": "2026-12-09T16:48:57.000Z",
+      "created": "2019-07-30T19:27:54.000Z",
+      "views": 40317,
+      "url": "https://data.cityofnewyork.us/d/f55k-p6yu"
+    },
+    {
+      "id": "bm4k-52h4",
+      "name": "Motor Vehicle Collisions - Vehicles",
+      "category": "Public Safety",
+      "agency": "Police Department (NYPD)",
+      "updated": "2026-12-09T15:55:47.000Z",
+      "created": "2019-07-30T19:15:02.000Z",
+      "views": 46027,
+      "url": "https://data.cityofnewyork.us/d/bm4k-52h4"
+    },
+    {
+      "id": "2fir-qns4",
+      "name": "Civilian Complaint Review Board: Police Officers",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-09T15:14:14.000Z",
+      "created": "2022-06-06T16:15:01.000Z",
+      "views": 19740,
+      "url": "https://data.cityofnewyork.us/d/2fir-qns4"
+    },
+    {
+      "id": "6xgr-kwjq",
+      "name": "Civilian Complaint Review Board: Allegations Against Police Officers",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-09T15:12:34.000Z",
+      "created": "2022-06-06T16:01:09.000Z",
+      "views": 15097,
+      "url": "https://data.cityofnewyork.us/d/6xgr-kwjq"
+    },
+    {
+      "id": "2mby-ccnw",
+      "name": "Civilian Complaint Review Board: Complaints Against Police Officers",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-09T15:07:55.000Z",
+      "created": "2022-06-06T15:34:16.000Z",
+      "views": 14594,
+      "url": "https://data.cityofnewyork.us/d/2mby-ccnw"
+    },
+    {
+      "id": "keep-pkmh",
+      "name": "Civilian Complaint Review Board: Penalties",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-09T15:05:23.000Z",
+      "created": "2022-06-06T16:10:10.000Z",
+      "views": 6816,
+      "url": "https://data.cityofnewyork.us/d/keep-pkmh"
+    },
+    {
+      "id": "h9gi-nx95",
+      "name": "Motor Vehicle Collisions - Crashes",
+      "category": "Public Safety",
+      "agency": "Police Department (NYPD)",
+      "updated": "2026-12-09T14:37:56.000Z",
+      "created": "2014-04-28T16:41:44.000Z",
+      "views": 1001683,
+      "url": "https://data.cityofnewyork.us/d/h9gi-nx95"
+    },
+    {
+      "id": "gpny-cuvw",
+      "name": "911 Open Data Local Law 119",
+      "category": "Public Safety",
+      "agency": "Mayor's Office of Operations (OPS)",
+      "updated": "2026-12-09T14:31:04.000Z",
+      "created": "2019-07-18T15:32:58.000Z",
+      "views": 6959,
+      "url": "https://data.cityofnewyork.us/d/gpny-cuvw"
+    },
+    {
+      "id": "t7p9-n9dy",
+      "name": "911 End-to-End Data",
+      "category": "Public Safety",
+      "agency": "Mayor's Office of Operations (OPS)",
+      "updated": "2026-12-09T14:30:09.000Z",
+      "created": "2019-07-18T15:26:58.000Z",
+      "views": 34471,
+      "url": "https://data.cityofnewyork.us/d/t7p9-n9dy"
     },
     {
       "id": "kfgh-h6re",
@@ -19,7 +109,7 @@
       "agency": "Fire Department New York City",
       "updated": "2026-12-08T17:26:27.000Z",
       "created": "2018-01-24T18:35:47.000Z",
-      "views": 3596,
+      "views": 3619,
       "url": "https://data.cityofnewyork.us/d/kfgh-h6re"
     },
     {
@@ -29,68 +119,8 @@
       "agency": "Fire Department New York City",
       "updated": "2026-12-08T17:24:35.000Z",
       "created": "2017-10-24T17:08:48.000Z",
-      "views": 4364,
+      "views": 4383,
       "url": "https://data.cityofnewyork.us/d/itd7-gx3g"
-    },
-    {
-      "id": "f55k-p6yu",
-      "name": "Motor Vehicle Collisions - Person",
-      "category": "Public Safety",
-      "agency": "Police Department (NYPD)",
-      "updated": "2026-12-08T16:52:05.000Z",
-      "created": "2019-07-30T19:27:54.000Z",
-      "views": 40216,
-      "url": "https://data.cityofnewyork.us/d/f55k-p6yu"
-    },
-    {
-      "id": "bm4k-52h4",
-      "name": "Motor Vehicle Collisions - Vehicles",
-      "category": "Public Safety",
-      "agency": "Police Department (NYPD)",
-      "updated": "2026-12-08T16:01:10.000Z",
-      "created": "2019-07-30T19:15:02.000Z",
-      "views": 45958,
-      "url": "https://data.cityofnewyork.us/d/bm4k-52h4"
-    },
-    {
-      "id": "2fir-qns4",
-      "name": "Civilian Complaint Review Board: Police Officers",
-      "category": "Public Safety",
-      "agency": "Civilian Complaint Review Board (CCRB)",
-      "updated": "2026-12-08T15:13:11.000Z",
-      "created": "2022-06-06T16:15:01.000Z",
-      "views": 19684,
-      "url": "https://data.cityofnewyork.us/d/2fir-qns4"
-    },
-    {
-      "id": "6xgr-kwjq",
-      "name": "Civilian Complaint Review Board: Allegations Against Police Officers",
-      "category": "Public Safety",
-      "agency": "Civilian Complaint Review Board (CCRB)",
-      "updated": "2026-12-08T15:10:54.000Z",
-      "created": "2022-06-06T16:01:09.000Z",
-      "views": 15040,
-      "url": "https://data.cityofnewyork.us/d/6xgr-kwjq"
-    },
-    {
-      "id": "2mby-ccnw",
-      "name": "Civilian Complaint Review Board: Complaints Against Police Officers",
-      "category": "Public Safety",
-      "agency": "Civilian Complaint Review Board (CCRB)",
-      "updated": "2026-12-08T15:05:56.000Z",
-      "created": "2022-06-06T15:34:16.000Z",
-      "views": 14526,
-      "url": "https://data.cityofnewyork.us/d/2mby-ccnw"
-    },
-    {
-      "id": "keep-pkmh",
-      "name": "Civilian Complaint Review Board: Penalties",
-      "category": "Public Safety",
-      "agency": "Civilian Complaint Review Board (CCRB)",
-      "updated": "2026-12-08T15:04:36.000Z",
-      "created": "2022-06-06T16:10:10.000Z",
-      "views": 6774,
-      "url": "https://data.cityofnewyork.us/d/keep-pkmh"
     },
     {
       "id": "tzsf-n2j8",
@@ -99,7 +129,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T15:00:21.000Z",
       "created": "2024-10-07T20:48:00.000Z",
-      "views": 1270,
+      "views": 1288,
       "url": "https://data.cityofnewyork.us/d/tzsf-n2j8"
     },
     {
@@ -109,7 +139,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T14:58:55.000Z",
       "created": "2024-10-02T19:58:40.000Z",
-      "views": 502,
+      "views": 510,
       "url": "https://data.cityofnewyork.us/d/7wa7-cvt5"
     },
     {
@@ -119,7 +149,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T14:58:21.000Z",
       "created": "2024-10-04T20:02:54.000Z",
-      "views": 462,
+      "views": 473,
       "url": "https://data.cityofnewyork.us/d/tm9k-c4na"
     },
     {
@@ -129,7 +159,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T14:57:06.000Z",
       "created": "2024-10-04T18:52:32.000Z",
-      "views": 497,
+      "views": 506,
       "url": "https://data.cityofnewyork.us/d/wn4z-dw55"
     },
     {
@@ -139,7 +169,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T14:56:30.000Z",
       "created": "2024-10-07T16:31:53.000Z",
-      "views": 514,
+      "views": 524,
       "url": "https://data.cityofnewyork.us/d/ejux-uh6h"
     },
     {
@@ -149,18 +179,8 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T14:55:59.000Z",
       "created": "2024-10-07T13:59:46.000Z",
-      "views": 593,
+      "views": 603,
       "url": "https://data.cityofnewyork.us/d/gxfj-gcr2"
-    },
-    {
-      "id": "h9gi-nx95",
-      "name": "Motor Vehicle Collisions - Crashes",
-      "category": "Public Safety",
-      "agency": "Police Department (NYPD)",
-      "updated": "2026-12-08T14:26:16.000Z",
-      "created": "2014-04-28T16:41:44.000Z",
-      "views": 1000556,
-      "url": "https://data.cityofnewyork.us/d/h9gi-nx95"
     },
     {
       "id": "i9n8-a8ed",
@@ -169,7 +189,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-12-07T18:03:25.000Z",
       "created": "2021-10-12T16:37:13.000Z",
-      "views": 2198,
+      "views": 2205,
       "url": "https://data.cityofnewyork.us/d/i9n8-a8ed"
     },
     {
@@ -179,7 +199,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-12-07T18:01:21.000Z",
       "created": "2021-12-02T20:35:47.000Z",
-      "views": 1390,
+      "views": 1392,
       "url": "https://data.cityofnewyork.us/d/uafj-ik29"
     },
     {
@@ -189,7 +209,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-12-07T18:00:47.000Z",
       "created": "2021-12-02T20:46:07.000Z",
-      "views": 2106,
+      "views": 2137,
       "url": "https://data.cityofnewyork.us/d/wq9a-qu9a"
     },
     {
@@ -199,7 +219,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-12-07T18:00:21.000Z",
       "created": "2021-10-29T13:49:09.000Z",
-      "views": 22717,
+      "views": 22976,
       "url": "https://data.cityofnewyork.us/d/pmsy-ewrc"
     },
     {
@@ -209,7 +229,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-12-07T17:59:45.000Z",
       "created": "2021-10-15T16:01:41.000Z",
-      "views": 11754,
+      "views": 11825,
       "url": "https://data.cityofnewyork.us/d/sh6y-4tgb"
     },
     {
@@ -219,7 +239,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-12-07T17:59:02.000Z",
       "created": "2021-10-14T19:45:58.000Z",
-      "views": 1536,
+      "views": 1547,
       "url": "https://data.cityofnewyork.us/d/n3mp-t5uj"
     },
     {
@@ -229,7 +249,7 @@
       "agency": "Fire Department of New York City (FDNY)",
       "updated": "2026-12-07T15:12:01.000Z",
       "created": "2016-10-20T14:32:56.000Z",
-      "views": 82062,
+      "views": 82264,
       "url": "https://data.cityofnewyork.us/d/8m42-w767"
     },
     {
@@ -239,7 +259,7 @@
       "agency": "NYC Parks",
       "updated": "2026-12-02T17:41:30.000Z",
       "created": "2022-05-18T21:40:06.000Z",
-      "views": 3995,
+      "views": 4008,
       "url": "https://data.cityofnewyork.us/d/t8xi-d5wb"
     },
     {
@@ -249,7 +269,7 @@
       "agency": "Department of Correction (DOC)",
       "updated": "2026-12-01T20:37:36.000Z",
       "created": "2016-03-23T18:28:11.000Z",
-      "views": 6634,
+      "views": 6664,
       "url": "https://data.cityofnewyork.us/d/gakf-suji"
     },
     {
@@ -259,7 +279,7 @@
       "agency": "Department of Correction (DOC)",
       "updated": "2026-12-01T20:31:43.000Z",
       "created": "2016-03-23T18:28:17.000Z",
-      "views": 3926,
+      "views": 3930,
       "url": "https://data.cityofnewyork.us/d/k548-32d3"
     },
     {
@@ -269,7 +289,7 @@
       "agency": "Department of Correction (DOC)",
       "updated": "2026-12-01T20:31:30.000Z",
       "created": "2016-03-23T18:28:40.000Z",
-      "views": 11382,
+      "views": 11519,
       "url": "https://data.cityofnewyork.us/d/94ri-3ium"
     },
     {
@@ -279,7 +299,7 @@
       "agency": "Department of Correction (DOC)",
       "updated": "2026-12-01T20:31:05.000Z",
       "created": "2016-03-23T18:28:55.000Z",
-      "views": 11518,
+      "views": 11621,
       "url": "https://data.cityofnewyork.us/d/6teu-xtgp"
     },
     {
@@ -289,7 +309,7 @@
       "agency": "Department of Correction (DOC)",
       "updated": "2026-12-01T20:30:28.000Z",
       "created": "2016-03-23T18:29:32.000Z",
-      "views": 1849,
+      "views": 1854,
       "url": "https://data.cityofnewyork.us/d/7hi3-kaps"
     },
     {
@@ -299,7 +319,7 @@
       "agency": "Department of Correction (DOC)",
       "updated": "2026-12-01T20:24:43.000Z",
       "created": "2016-03-23T18:29:41.000Z",
-      "views": 4155,
+      "views": 4162,
       "url": "https://data.cityofnewyork.us/d/erra-pzy8"
     },
     {
@@ -309,7 +329,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-30T14:05:52.000Z",
       "created": "2019-12-30T17:23:44.000Z",
-      "views": 3119,
+      "views": 3127,
       "url": "https://data.cityofnewyork.us/d/r465-fr2q"
     },
     {
@@ -319,7 +339,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-30T14:05:52.000Z",
       "created": "2019-12-30T17:36:33.000Z",
-      "views": 1006,
+      "views": 1010,
       "url": "https://data.cityofnewyork.us/d/dpfn-5ihn"
     },
     {
@@ -329,28 +349,8 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-19T16:26:41.000Z",
       "created": "2020-10-29T13:12:26.000Z",
-      "views": 54292,
+      "views": 54997,
       "url": "https://data.cityofnewyork.us/d/bqiq-cu78"
-    },
-    {
-      "id": "gpny-cuvw",
-      "name": "911 Open Data Local Law 119",
-      "category": "Public Safety",
-      "agency": "Mayor's Office of Operations (OPS)",
-      "updated": "2026-11-10T17:30:21.000Z",
-      "created": "2019-07-18T15:32:58.000Z",
-      "views": 6926,
-      "url": "https://data.cityofnewyork.us/d/gpny-cuvw"
-    },
-    {
-      "id": "t7p9-n9dy",
-      "name": "911 End-to-End Data",
-      "category": "Public Safety",
-      "agency": "Mayor's Office of Operations (OPS)",
-      "updated": "2026-11-10T17:30:05.000Z",
-      "created": "2019-07-18T15:26:58.000Z",
-      "views": 34400,
-      "url": "https://data.cityofnewyork.us/d/t7p9-n9dy"
     },
     {
       "id": "n2zq-pubd",
@@ -359,7 +359,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T21:45:44.000Z",
       "created": "2020-11-11T00:09:11.000Z",
-      "views": 71698,
+      "views": 71873,
       "url": "https://data.cityofnewyork.us/d/n2zq-pubd"
     },
     {
@@ -369,7 +369,7 @@
       "agency": "New York City Police Department",
       "updated": "2026-11-05T21:25:05.000Z",
       "created": "2024-02-15T15:44:50.000Z",
-      "views": 7467,
+      "views": 7515,
       "url": "https://data.cityofnewyork.us/d/hxbk-grd3"
     },
     {
@@ -379,7 +379,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T21:20:50.000Z",
       "created": "2016-10-28T22:37:30.000Z",
-      "views": 185479,
+      "views": 186052,
       "url": "https://data.cityofnewyork.us/d/5uac-w243"
     },
     {
@@ -389,7 +389,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T21:20:39.000Z",
       "created": "2018-06-05T21:07:45.000Z",
-      "views": 22300,
+      "views": 22328,
       "url": "https://data.cityofnewyork.us/d/mv4k-y93f"
     },
     {
@@ -399,7 +399,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T21:09:50.000Z",
       "created": "2020-11-10T23:46:23.000Z",
-      "views": 10642,
+      "views": 10676,
       "url": "https://data.cityofnewyork.us/d/57p3-pdcj"
     },
     {
@@ -409,7 +409,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T21:08:05.000Z",
       "created": "2018-06-05T20:51:00.000Z",
-      "views": 273762,
+      "views": 274474,
       "url": "https://data.cityofnewyork.us/d/uip8-fykc"
     },
     {
@@ -419,7 +419,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T20:59:52.000Z",
       "created": "2026-02-10T16:01:24.000Z",
-      "views": 5919,
+      "views": 10264,
       "url": "https://data.cityofnewyork.us/d/gdk4-mbsv"
     },
     {
@@ -429,7 +429,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T20:59:46.000Z",
       "created": "2026-02-10T15:50:49.000Z",
-      "views": 4368,
+      "views": 5040,
       "url": "https://data.cityofnewyork.us/d/pztn-9bne"
     },
     {
@@ -439,7 +439,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T20:59:39.000Z",
       "created": "2026-02-10T15:45:48.000Z",
-      "views": 149794,
+      "views": 151618,
       "url": "https://data.cityofnewyork.us/d/5ucz-vwe8"
     },
     {
@@ -449,7 +449,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T20:57:31.000Z",
       "created": "2020-12-17T18:18:34.000Z",
-      "views": 3723,
+      "views": 3731,
       "url": "https://data.cityofnewyork.us/d/v5jd-6wqn"
     },
     {
@@ -459,7 +459,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T20:56:50.000Z",
       "created": "2020-12-17T18:29:43.000Z",
-      "views": 4407,
+      "views": 4439,
       "url": "https://data.cityofnewyork.us/d/dufe-vxb7"
     },
     {
@@ -469,7 +469,7 @@
       "agency": "Police Department (NYPD)",
       "updated": "2026-11-05T20:56:13.000Z",
       "created": "2020-12-09T17:09:50.000Z",
-      "views": 13614,
+      "views": 13650,
       "url": "https://data.cityofnewyork.us/d/f4tj-796d"
     },
     {
@@ -479,7 +479,7 @@
       "agency": "New York Police Department (NYPD)",
       "updated": "2026-11-05T20:48:11.000Z",
       "created": "2020-10-28T22:55:18.000Z",
-      "views": 25279,
+      "views": 25549,
       "url": "https://data.cityofnewyork.us/d/5vr7-5fki"
     },
     {
@@ -489,7 +489,7 @@
       "agency": "Department of City Planning (DCP)",
       "updated": "2026-11-02T20:01:13.000Z",
       "created": "2013-01-29T21:12:49.000Z",
-      "views": 5846,
+      "views": 5854,
       "url": "https://data.cityofnewyork.us/d/hkpx-aaxc"
     },
     {
@@ -499,7 +499,7 @@
       "agency": "Department of City Planning (DCP)",
       "updated": "2026-11-02T19:58:44.000Z",
       "created": "2013-01-29T20:54:29.000Z",
-      "views": 3471,
+      "views": 3479,
       "url": "https://data.cityofnewyork.us/d/iiv7-jaj9"
     }
   ]
