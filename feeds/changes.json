@@ -1,7 +1,68 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-11T02:33:26+00:00",
+ "generated": "2026-12-12T02:24:53+00:00",
  "items": [
+  {
+   "id": "nu7n-tubp",
+   "name": "NYC Dog Licensing",
+   "agency": "Department of Mental Health and Hygeine",
+   "category": "Health",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/nu7n-tubp",
+   "kind": "renamed",
+   "date": "2026-12-12",
+   "before": "NYC Dog Licensing Dataset",
+   "after": "NYC Dog Licensing"
+  },
+  {
+   "id": "ugc8-s3f6",
+   "name": "Sidewalk Management Database - Built",
+   "agency": "Department of Transportation (DOT)",
+   "category": "Transportation",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/ugc8-s3f6",
+   "kind": "columns_changed",
+   "date": "2026-12-12",
+   "columns_added": [
+    "DOT_CONSTRUCT_DATE"
+   ],
+   "columns_removed": [
+    "DOT_CONTSTRUCT_DATE"
+   ]
+  },
+  {
+   "id": "yjk7-iq8y",
+   "name": "2015 Preliminary Flood Insurance Rate Maps (PFIRMs)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/yjk7-iq8y",
+   "kind": "added",
+   "date": "2026-12-12",
+   "summary": "Released in 2015, the Preliminary Flood Insurance Rate Map (PFIRM) was produced by the Federal Emergency Management Agency (FEMA) to update the 2007 Flood Insurance Rate Map (FIRM)."
+  },
+  {
+   "id": "5jty-mr34",
+   "name": "Limit of Moderate Wave Action (LiMWA)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/5jty-mr34",
+   "kind": "added",
+   "date": "2026-12-12",
+   "summary": "The Limit of Moderate Wave Action (LiMWA) is a line that marks the inland end of the portion of the coastal floodplain at risk of waves between 1.5-3 feet high."
+  },
+  {
+   "id": "4bua-kv8f",
+   "name": "2007 Flood Insurance Rate Maps (FIRMs)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/4bua-kv8f",
+   "kind": "added",
+   "date": "2026-12-12",
+   "summary": "Released in 2007, the Flood Insurance Rate Map (FIRM) was produced by the Federal Emergency Management Agency (FEMA)."
+  },
   {
    "id": "dxg2-q42e",
    "name": "Natural Areas Management Activity",
@@ -1346,81 +1407,6 @@
    "before_len": 219,
    "after_len": 219,
    "diff_at": 218
-  },
-  {
-   "id": "35e4-miqd",
-   "name": "Congressional Districts (water areas included)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/35e4-miqd",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 212,
-   "after_len": 212,
-   "diff_at": 211
-  },
-  {
-   "id": "y4qz-3s3n",
-   "name": "Election Districts (water areas included)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/y4qz-3s3n",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 237,
-   "after_len": 237,
-   "diff_at": 236
-  },
-  {
-   "id": "4294-fz9s",
-   "name": "State Senate Districts (water areas included)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/4294-fz9s",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 217,
-   "after_len": 217,
-   "diff_at": 216
-  },
-  {
-   "id": "qssd-iewi",
-   "name": "Municipal Court Districts (water areas included)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/qssd-iewi",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 197,
-   "after_len": 197,
-   "diff_at": 196
-  },
-  {
-   "id": "9nt8-h7nd",
-   "name": "2020 Neighborhood Tabulation Areas (NTAs)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/9nt8-h7nd",
-   "kind": "description_changed",
-   "date": "2026-11-02",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 1204,
-   "after_len": 1204,
-   "diff_at": 1203
   }
  ]
 }

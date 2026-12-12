@@ -3,8 +3,43 @@
 <title>NYC Open Data — catalog changes</title>
 <link>https://joshgreenman1973.github.io/nyc-open-data-explorer/changes.html</link>
 <description>Datasets the City added, removed, renamed or re-described, detected by diffing daily snapshots of the catalog.</description>
-<lastBuildDate>Fri, 11 Dec 2026 02:33:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:24:53 +0000</lastBuildDate>
 <language>en-us</language>
+<item>
+<title>Renamed: NYC Dog Licensing</title>
+<link>https://data.cityofnewyork.us/d/nu7n-tubp</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/nu7n-tubp#renamed-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>Was: NYC Dog Licensing Dataset. Now: NYC Dog Licensing.</description>
+</item>
+<item>
+<title>Columns changed: Sidewalk Management Database - Built</title>
+<link>https://data.cityofnewyork.us/d/ugc8-s3f6</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/ugc8-s3f6#columns_changed-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>Columns added: DOT_CONSTRUCT_DATE. Removed: DOT_CONTSTRUCT_DATE.</description>
+</item>
+<item>
+<title>New dataset: 2015 Preliminary Flood Insurance Rate Maps (PFIRMs)</title>
+<link>https://data.cityofnewyork.us/d/yjk7-iq8y</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/yjk7-iq8y#added-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>Released in 2015, the Preliminary Flood Insurance Rate Map (PFIRM) was produced by the Federal Emergency Management Agency (FEMA) to update the 2007 Flood Insurance Rate Map (FIRM).</description>
+</item>
+<item>
+<title>New dataset: Limit of Moderate Wave Action (LiMWA)</title>
+<link>https://data.cityofnewyork.us/d/5jty-mr34</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/5jty-mr34#added-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>The Limit of Moderate Wave Action (LiMWA) is a line that marks the inland end of the portion of the coastal floodplain at risk of waves between 1.5-3 feet high.</description>
+</item>
+<item>
+<title>New dataset: 2007 Flood Insurance Rate Maps (FIRMs)</title>
+<link>https://data.cityofnewyork.us/d/4bua-kv8f</link>
+<guid isPermaLink="false">https://data.cityofnewyork.us/d/4bua-kv8f#added-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>Released in 2007, the Flood Insurance Rate Map (FIRM) was produced by the Federal Emergency Management Agency (FEMA).</description>
+</item>
 <item>
 <title>Description changed: Natural Areas Management Activity</title>
 <link>https://data.cityofnewyork.us/d/dxg2-q42e</link>
@@ -668,41 +703,6 @@
 <link>https://data.cityofnewyork.us/d/nymm-wb5m</link>
 <guid isPermaLink="false">https://data.cityofnewyork.us/d/nymm-wb5m#description_changed-2026-11-03</guid>
 <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<description>Before: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b — After: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c</description>
-</item>
-<item>
-<title>Description changed: Congressional Districts (water areas included)</title>
-<link>https://data.cityofnewyork.us/d/35e4-miqd</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/35e4-miqd#description_changed-2026-11-03</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<description>Before: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b — After: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c</description>
-</item>
-<item>
-<title>Description changed: Election Districts (water areas included)</title>
-<link>https://data.cityofnewyork.us/d/y4qz-3s3n</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/y4qz-3s3n#description_changed-2026-11-03</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<description>Before: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b — After: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c</description>
-</item>
-<item>
-<title>Description changed: State Senate Districts (water areas included)</title>
-<link>https://data.cityofnewyork.us/d/4294-fz9s</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/4294-fz9s#description_changed-2026-11-03</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<description>Before: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b — After: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c</description>
-</item>
-<item>
-<title>Description changed: Municipal Court Districts (water areas included)</title>
-<link>https://data.cityofnewyork.us/d/qssd-iewi</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/qssd-iewi#description_changed-2026-11-03</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<description>Before: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b — After: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c</description>
-</item>
-<item>
-<title>Description changed: 2020 Neighborhood Tabulation Areas (NTAs)</title>
-<link>https://data.cityofnewyork.us/d/9nt8-h7nd</link>
-<guid isPermaLink="false">https://data.cityofnewyork.us/d/9nt8-h7nd#description_changed-2026-11-02</guid>
-<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
 <description>Before: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b — After: ...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c</description>
 </item>
 </channel></rss>

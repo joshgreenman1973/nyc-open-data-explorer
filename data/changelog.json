@@ -1,6 +1,67 @@
 {
- "generated_at": "2026-12-11T02:33:26+00:00",
+ "generated_at": "2026-12-12T02:24:53+00:00",
  "events": [
+  {
+   "id": "nu7n-tubp",
+   "name": "NYC Dog Licensing",
+   "agency": "Department of Mental Health and Hygeine",
+   "category": "Health",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/nu7n-tubp",
+   "kind": "renamed",
+   "date": "2026-12-12",
+   "before": "NYC Dog Licensing Dataset",
+   "after": "NYC Dog Licensing"
+  },
+  {
+   "id": "ugc8-s3f6",
+   "name": "Sidewalk Management Database - Built",
+   "agency": "Department of Transportation (DOT)",
+   "category": "Transportation",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/ugc8-s3f6",
+   "kind": "columns_changed",
+   "date": "2026-12-12",
+   "columns_added": [
+    "DOT_CONSTRUCT_DATE"
+   ],
+   "columns_removed": [
+    "DOT_CONTSTRUCT_DATE"
+   ]
+  },
+  {
+   "id": "yjk7-iq8y",
+   "name": "2015 Preliminary Flood Insurance Rate Maps (PFIRMs)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/yjk7-iq8y",
+   "kind": "added",
+   "date": "2026-12-12",
+   "summary": "Released in 2015, the Preliminary Flood Insurance Rate Map (PFIRM) was produced by the Federal Emergency Management Agency (FEMA) to update the 2007 Flood Insurance Rate Map (FIRM)."
+  },
+  {
+   "id": "5jty-mr34",
+   "name": "Limit of Moderate Wave Action (LiMWA)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/5jty-mr34",
+   "kind": "added",
+   "date": "2026-12-12",
+   "summary": "The Limit of Moderate Wave Action (LiMWA) is a line that marks the inland end of the portion of the coastal floodplain at risk of waves between 1.5-3 feet high."
+  },
+  {
+   "id": "4bua-kv8f",
+   "name": "2007 Flood Insurance Rate Maps (FIRMs)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/4bua-kv8f",
+   "kind": "added",
+   "date": "2026-12-12",
+   "summary": "Released in 2007, the Flood Insurance Rate Map (FIRM) was produced by the Federal Emergency Management Agency (FEMA)."
+  },
   {
    "id": "dxg2-q42e",
    "name": "Natural Areas Management Activity",
@@ -5213,10 +5274,10 @@
   }
  ],
  "counts": {
+  "renamed": 37,
+  "columns_changed": 42,
+  "added": 51,
   "description_changed": 224,
-  "added": 48,
-  "columns_changed": 41,
-  "renamed": 36,
   "agency_changed": 4
  }
 }
