@@ -1,15 +1,15 @@
 {
   "title": "NYC Open Data — Recreation (recently updated)",
-  "generated": "2026-12-14T00:48:31+00:00",
+  "generated": "2026-12-15T06:32:32+00:00",
   "items": [
     {
       "id": "vqnn-g6ta",
       "name": "Office of the Parks Commissioner Correspondence",
       "category": "Recreation",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-13T14:12:56.000Z",
+      "updated": "2026-12-14T14:22:39.000Z",
       "created": "2026-05-05T17:30:13.000Z",
-      "views": 255,
+      "views": 263,
       "url": "https://data.cityofnewyork.us/d/vqnn-g6ta"
     },
     {
@@ -17,20 +17,90 @@
       "name": "NYC Parks Public Events – Upcoming 14 Days",
       "category": "Recreation",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-13T14:06:15.000Z",
+      "updated": "2026-12-14T14:18:57.000Z",
       "created": "2026-05-01T15:39:44.000Z",
-      "views": 9697,
+      "views": 9750,
       "url": "https://data.cityofnewyork.us/d/w3wp-dpdi"
+    },
+    {
+      "id": "c5vm-g2dk",
+      "name": "Parks Permit Areas",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T14:08:59.000Z",
+      "created": "2019-12-30T17:11:57.000Z",
+      "views": 19443,
+      "url": "https://data.cityofnewyork.us/d/c5vm-g2dk"
+    },
+    {
+      "id": "fc69-ufed",
+      "name": "Parks Permit Areas Map",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T14:08:59.000Z",
+      "created": "2019-12-30T17:19:49.000Z",
+      "views": 17699,
+      "url": "https://data.cityofnewyork.us/d/fc69-ufed"
     },
     {
       "id": "4hcv-tc5r",
       "name": "Capital Project Tracker",
       "category": "Recreation",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-13T14:01:25.000Z",
+      "updated": "2026-12-14T14:01:36.000Z",
       "created": "2019-11-14T14:48:59.000Z",
-      "views": 8992,
+      "views": 9027,
       "url": "https://data.cityofnewyork.us/d/4hcv-tc5r"
+    },
+    {
+      "id": "ub9z-gccp",
+      "name": "Asset Management Parks System (AMPS) – Transaction Details",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T10:07:22.000Z",
+      "created": "2018-01-23T18:14:03.000Z",
+      "views": 1887,
+      "url": "https://data.cityofnewyork.us/d/ub9z-gccp"
+    },
+    {
+      "id": "gcys-vvnq",
+      "name": "Asset Management Parks System (AMPS) – Transactions",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T09:39:13.000Z",
+      "created": "2018-01-22T22:17:04.000Z",
+      "views": 2372,
+      "url": "https://data.cityofnewyork.us/d/gcys-vvnq"
+    },
+    {
+      "id": "kwte-dppd",
+      "name": "Daily Tasks Park Cleaning Records",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T09:12:49.000Z",
+      "created": "2017-04-03T20:07:27.000Z",
+      "views": 9356,
+      "url": "https://data.cityofnewyork.us/d/kwte-dppd"
+    },
+    {
+      "id": "xzj8-i3jk",
+      "name": "Asset Management Parks System (AMPS) – Labor",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T09:04:48.000Z",
+      "created": "2018-01-23T18:02:57.000Z",
+      "views": 2246,
+      "url": "https://data.cityofnewyork.us/d/xzj8-i3jk"
+    },
+    {
+      "id": "e25p-jzfy",
+      "name": "Asset Management Parks System (AMPS) – Assets",
+      "category": "Recreation",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-14T08:06:03.000Z",
+      "created": "2018-01-22T21:33:55.000Z",
+      "views": 3775,
+      "url": "https://data.cityofnewyork.us/d/e25p-jzfy"
     },
     {
       "id": "s6dm-mdan",
@@ -39,7 +109,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-12T14:04:52.000Z",
       "created": "2018-10-03T14:16:28.000Z",
-      "views": 1796,
+      "views": 1802,
       "url": "https://data.cityofnewyork.us/d/s6dm-mdan"
     },
     {
@@ -49,58 +119,8 @@
       "agency": "NYC Parks",
       "updated": "2026-12-09T14:22:23.000Z",
       "created": "2021-07-16T16:44:17.000Z",
-      "views": 2246,
+      "views": 2255,
       "url": "https://data.cityofnewyork.us/d/uwim-9338"
-    },
-    {
-      "id": "ub9z-gccp",
-      "name": "Asset Management Parks System (AMPS) – Transaction Details",
-      "category": "Recreation",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-07T11:01:04.000Z",
-      "created": "2018-01-23T18:14:03.000Z",
-      "views": 1876,
-      "url": "https://data.cityofnewyork.us/d/ub9z-gccp"
-    },
-    {
-      "id": "gcys-vvnq",
-      "name": "Asset Management Parks System (AMPS) – Transactions",
-      "category": "Recreation",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-07T09:29:54.000Z",
-      "created": "2018-01-22T22:17:04.000Z",
-      "views": 2326,
-      "url": "https://data.cityofnewyork.us/d/gcys-vvnq"
-    },
-    {
-      "id": "kwte-dppd",
-      "name": "Daily Tasks Park Cleaning Records",
-      "category": "Recreation",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-07T09:09:12.000Z",
-      "created": "2017-04-03T20:07:27.000Z",
-      "views": 9339,
-      "url": "https://data.cityofnewyork.us/d/kwte-dppd"
-    },
-    {
-      "id": "xzj8-i3jk",
-      "name": "Asset Management Parks System (AMPS) – Labor",
-      "category": "Recreation",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-07T08:48:07.000Z",
-      "created": "2018-01-23T18:02:57.000Z",
-      "views": 2239,
-      "url": "https://data.cityofnewyork.us/d/xzj8-i3jk"
-    },
-    {
-      "id": "e25p-jzfy",
-      "name": "Asset Management Parks System (AMPS) – Assets",
-      "category": "Recreation",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-07T08:05:37.000Z",
-      "created": "2018-01-22T21:33:55.000Z",
-      "views": 3768,
-      "url": "https://data.cityofnewyork.us/d/e25p-jzfy"
     },
     {
       "id": "86a8-pqby",
@@ -109,7 +129,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-06T14:14:45.000Z",
       "created": "2018-10-04T14:11:10.000Z",
-      "views": 2219,
+      "views": 2228,
       "url": "https://data.cityofnewyork.us/d/86a8-pqby"
     },
     {
@@ -119,7 +139,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-06T14:13:53.000Z",
       "created": "2020-04-02T21:12:14.000Z",
-      "views": 7815,
+      "views": 7833,
       "url": "https://data.cityofnewyork.us/d/j55h-3upk"
     },
     {
@@ -129,7 +149,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-06T14:13:53.000Z",
       "created": "2020-04-03T21:58:43.000Z",
-      "views": 5198,
+      "views": 5209,
       "url": "https://data.cityofnewyork.us/d/asdj-rj9b"
     },
     {
@@ -139,7 +159,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-04T17:12:55.000Z",
       "created": "2024-12-16T15:35:25.000Z",
-      "views": 683,
+      "views": 684,
       "url": "https://data.cityofnewyork.us/d/7qsb-ehm7"
     },
     {
@@ -149,7 +169,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-04T17:10:17.000Z",
       "created": "2024-10-20T19:19:18.000Z",
-      "views": 665,
+      "views": 671,
       "url": "https://data.cityofnewyork.us/d/tja3-yjvi"
     },
     {
@@ -159,7 +179,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-03T14:05:09.000Z",
       "created": "2019-12-05T15:43:09.000Z",
-      "views": 9055,
+      "views": 9060,
       "url": "https://data.cityofnewyork.us/d/w8cn-6mjd"
     },
     {
@@ -169,7 +189,7 @@
       "agency": "No agency listed",
       "updated": "2026-12-02T18:19:36.000Z",
       "created": "2024-11-23T06:22:09.000Z",
-      "views": 663,
+      "views": 664,
       "url": "https://data.cityofnewyork.us/d/wnhd-n675"
     },
     {
@@ -179,7 +199,7 @@
       "agency": "No agency listed",
       "updated": "2026-12-02T18:18:48.000Z",
       "created": "2024-11-22T22:38:24.000Z",
-      "views": 1138,
+      "views": 1141,
       "url": "https://data.cityofnewyork.us/d/bzby-7sfr"
     },
     {
@@ -189,7 +209,7 @@
       "agency": "NYC Parks",
       "updated": "2026-12-02T18:17:52.000Z",
       "created": "2023-08-10T18:35:01.000Z",
-      "views": 3277,
+      "views": 3278,
       "url": "https://data.cityofnewyork.us/d/ckaz-6gaa"
     },
     {
@@ -209,7 +229,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T18:17:02.000Z",
       "created": "2018-10-03T14:11:13.000Z",
-      "views": 1300,
+      "views": 1304,
       "url": "https://data.cityofnewyork.us/d/9yid-w4y8"
     },
     {
@@ -219,7 +239,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T18:16:01.000Z",
       "created": "2022-08-08T21:41:16.000Z",
-      "views": 1631,
+      "views": 1633,
       "url": "https://data.cityofnewyork.us/d/xs5m-jrpm"
     },
     {
@@ -229,7 +249,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T18:13:40.000Z",
       "created": "2018-10-03T18:33:56.000Z",
-      "views": 1726,
+      "views": 1733,
       "url": "https://data.cityofnewyork.us/d/5mma-5n3h"
     },
     {
@@ -239,7 +259,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T18:07:31.000Z",
       "created": "2018-10-03T14:05:13.000Z",
-      "views": 1778,
+      "views": 1791,
       "url": "https://data.cityofnewyork.us/d/ibip-ftv5"
     },
     {
@@ -259,7 +279,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T18:01:01.000Z",
       "created": "2018-10-03T14:00:22.000Z",
-      "views": 2700,
+      "views": 2704,
       "url": "https://data.cityofnewyork.us/d/9byw-znpj"
     },
     {
@@ -269,7 +289,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T18:00:06.000Z",
       "created": "2018-10-02T15:43:54.000Z",
-      "views": 2210,
+      "views": 2214,
       "url": "https://data.cityofnewyork.us/d/r8mb-budb"
     },
     {
@@ -279,7 +299,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T17:59:31.000Z",
       "created": "2018-10-02T15:39:04.000Z",
-      "views": 1785,
+      "views": 1789,
       "url": "https://data.cityofnewyork.us/d/mp8v-wjtf"
     },
     {
@@ -289,7 +309,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T17:58:52.000Z",
       "created": "2018-10-02T20:15:11.000Z",
-      "views": 9864,
+      "views": 9870,
       "url": "https://data.cityofnewyork.us/d/yp6n-7jdy"
     },
     {
@@ -299,7 +319,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T17:54:30.000Z",
       "created": "2018-10-03T14:22:28.000Z",
-      "views": 1618,
+      "views": 1622,
       "url": "https://data.cityofnewyork.us/d/2jvr-j6ne"
     },
     {
@@ -309,7 +329,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T17:52:08.000Z",
       "created": "2018-10-04T14:14:59.000Z",
-      "views": 2367,
+      "views": 2373,
       "url": "https://data.cityofnewyork.us/d/uisg-ivwv"
     },
     {
@@ -319,7 +339,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T14:16:13.000Z",
       "created": "2020-03-09T20:19:24.000Z",
-      "views": 15437,
+      "views": 15457,
       "url": "https://data.cityofnewyork.us/d/4j29-i5ry"
     },
     {
@@ -329,7 +349,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T14:16:13.000Z",
       "created": "2020-03-09T20:29:06.000Z",
-      "views": 4384,
+      "views": 4389,
       "url": "https://data.cityofnewyork.us/d/ab4a-qhzt"
     },
     {
@@ -339,7 +359,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T14:05:28.000Z",
       "created": "2019-12-30T17:01:49.000Z",
-      "views": 3582,
+      "views": 3589,
       "url": "https://data.cityofnewyork.us/d/5npv-j6gn"
     },
     {
@@ -359,7 +379,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T14:04:35.000Z",
       "created": "2019-12-05T15:44:06.000Z",
-      "views": 2174,
+      "views": 2175,
       "url": "https://data.cityofnewyork.us/d/t4re-ksn6"
     },
     {
@@ -369,7 +389,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-02T14:04:35.000Z",
       "created": "2019-12-05T15:48:29.000Z",
-      "views": 953,
+      "views": 954,
       "url": "https://data.cityofnewyork.us/d/6wp7-y8uw"
     },
     {
@@ -379,7 +399,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-26T22:53:16.000Z",
       "created": "2026-06-26T16:30:45.000Z",
-      "views": 208,
+      "views": 209,
       "url": "https://data.cityofnewyork.us/d/746a-7ueg"
     },
     {
@@ -389,7 +409,7 @@
       "agency": "No agency listed",
       "updated": "2026-11-26T22:49:01.000Z",
       "created": "2024-11-23T06:31:58.000Z",
-      "views": 1251,
+      "views": 1255,
       "url": "https://data.cityofnewyork.us/d/4pta-f4ca"
     },
     {
@@ -399,7 +419,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-26T22:48:02.000Z",
       "created": "2018-10-31T14:21:07.000Z",
-      "views": 9044,
+      "views": 9051,
       "url": "https://data.cityofnewyork.us/d/6v4b-5gp4"
     },
     {
@@ -409,7 +429,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T19:53:08.000Z",
       "created": "2018-11-07T17:05:16.000Z",
-      "views": 3809,
+      "views": 3815,
       "url": "https://data.cityofnewyork.us/d/fxgv-ba35"
     },
     {
@@ -419,7 +439,7 @@
       "agency": "No agency listed",
       "updated": "2026-11-25T19:52:26.000Z",
       "created": "2024-10-18T16:34:18.000Z",
-      "views": 2765,
+      "views": 2773,
       "url": "https://data.cityofnewyork.us/d/82jf-bykm"
     },
     {
@@ -429,7 +449,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T15:39:48.000Z",
       "created": "2018-10-02T15:24:51.000Z",
-      "views": 4596,
+      "views": 4604,
       "url": "https://data.cityofnewyork.us/d/buk3-3qpr"
     },
     {
@@ -439,7 +459,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T15:39:48.000Z",
       "created": "2022-08-12T15:12:19.000Z",
-      "views": 1088,
+      "views": 1094,
       "url": "https://data.cityofnewyork.us/d/dk6a-w7f6"
     },
     {
@@ -449,7 +469,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T15:38:31.000Z",
       "created": "2018-12-11T16:35:20.000Z",
-      "views": 5511,
+      "views": 5527,
       "url": "https://data.cityofnewyork.us/d/weh8-3ujf"
     },
     {
@@ -459,7 +479,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T15:37:49.000Z",
       "created": "2013-11-25T18:46:01.000Z",
-      "views": 3398,
+      "views": 3403,
       "url": "https://data.cityofnewyork.us/d/kjtf-e6kp"
     },
     {
@@ -469,7 +489,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T15:37:49.000Z",
       "created": "2013-11-25T18:46:02.000Z",
-      "views": 1275,
+      "views": 1277,
       "url": "https://data.cityofnewyork.us/d/8knb-zsb6"
     },
     {
@@ -479,28 +499,8 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-11-25T15:37:13.000Z",
       "created": "2019-04-24T15:42:47.000Z",
-      "views": 6003,
+      "views": 6010,
       "url": "https://data.cityofnewyork.us/d/8nac-uner"
-    },
-    {
-      "id": "hxx3-bwgv",
-      "name": "Dog Runs",
-      "category": "Recreation",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-11-25T15:37:13.000Z",
-      "created": "2019-04-24T15:42:48.000Z",
-      "views": 2476,
-      "url": "https://data.cityofnewyork.us/d/hxx3-bwgv"
-    },
-    {
-      "id": "y5rm-wagw",
-      "name": "NYC Parks Pools",
-      "category": "Recreation",
-      "agency": "NYC Parks",
-      "updated": "2026-11-25T15:36:31.000Z",
-      "created": "2022-07-25T22:16:44.000Z",
-      "views": 7555,
-      "url": "https://data.cityofnewyork.us/d/y5rm-wagw"
     }
   ]
 }

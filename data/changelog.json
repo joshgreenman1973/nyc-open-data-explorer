@@ -1,6 +1,81 @@
 {
- "generated_at": "2026-12-14T00:48:31+00:00",
+ "generated_at": "2026-12-15T06:32:32+00:00",
  "events": [
+  {
+   "id": "29fz-v4rp",
+   "name": "Future Floodplains (Sea Level Rise) 2030-2150",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "file",
+   "url": "https://data.cityofnewyork.us/d/29fz-v4rp",
+   "kind": "description_changed",
+   "date": "2026-12-15",
+   "before": "...coastal storm in future decades: the 2030s, 2050s, 2080s, 2100s, and 2150s.",
+   "after": "...coastal storm in future decades: the 2030s, 2050s, 2080s, 2100s, and 2150s. To access other datasets and maps in this collection, visit the NYC Coastal Flood Hazard Maps collection .",
+   "before_len": 632,
+   "after_len": 739,
+   "diff_at": 632
+  },
+  {
+   "id": "xbxf-ev5m",
+   "name": "Future High Tides (Sea Level Rise) 2030-2150",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "file",
+   "url": "https://data.cityofnewyork.us/d/xbxf-ev5m",
+   "kind": "description_changed",
+   "date": "2026-12-15",
+   "before": "...over land in future decades: the 2030s, 2050s, 2080s, 2100s, and 2150s.",
+   "after": "...over land in future decades: the 2030s, 2050s, 2080s, 2100s, and 2150s. To access other datasets and maps in this collection, visit the NYC Coastal Flood Hazard Maps collection .",
+   "before_len": 481,
+   "after_len": 588,
+   "diff_at": 481
+  },
+  {
+   "id": "yjk7-iq8y",
+   "name": "2015 Preliminary Flood Insurance Rate Maps (PFIRMs)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/yjk7-iq8y",
+   "kind": "description_changed",
+   "date": "2026-12-15",
+   "before": "...chance or 100-year storm and the 0.2% annual chance or 500-year storm.",
+   "after": "...chance or 100-year storm and the 0.2% annual chance or 500-year storm. To access other datasets and maps in this collection, visit the NYC Coastal Flood Hazard Maps collection .",
+   "before_len": 461,
+   "after_len": 568,
+   "diff_at": 461
+  },
+  {
+   "id": "4bua-kv8f",
+   "name": "2007 Flood Insurance Rate Maps (FIRMs)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/4bua-kv8f",
+   "kind": "description_changed",
+   "date": "2026-12-15",
+   "before": "...chance or 100-year storm and the 0.2% annual chance or 500-year storm.",
+   "after": "...chance or 100-year storm and the 0.2% annual chance or 500-year storm. To access other datasets and maps in this collection, visit the NYC Coastal Flood Hazard Maps collection .",
+   "before_len": 247,
+   "after_len": 354,
+   "diff_at": 247
+  },
+  {
+   "id": "5jty-mr34",
+   "name": "Limit of Moderate Wave Action (LiMWA)",
+   "agency": "Department of City Planning (DCP)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/5jty-mr34",
+   "kind": "description_changed",
+   "date": "2026-12-15",
+   "before": "...dervied from the 2015 FEMA Preliminary Flood Rate Insurance Maps (PFIRM).",
+   "after": "...dervied from the 2015 FEMA Preliminary Flood Rate Insurance Maps (PFIRM). To access other datasets and maps in this collection, visit the NYC Coastal Flood Hazard Maps collection .",
+   "before_len": 389,
+   "after_len": 496,
+   "diff_at": 389
+  },
   {
    "id": "nu7n-tubp",
    "name": "NYC Dog Licensing",
@@ -5274,10 +5349,10 @@
   }
  ],
  "counts": {
+  "description_changed": 229,
   "renamed": 37,
   "columns_changed": 42,
   "added": 51,
-  "description_changed": 224,
   "agency_changed": 4
  }
 }
