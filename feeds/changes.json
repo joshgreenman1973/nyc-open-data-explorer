@@ -1,7 +1,30 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-15T06:32:32+00:00",
+ "generated": "2026-12-16T04:16:44+00:00",
  "items": [
+  {
+   "id": "5zyy-y8am",
+   "name": "NYC Building Energy and Water Data Disclosure for Local Law 84 2023 to Present (Data for Calendar Year 2022-Present)",
+   "agency": "Department of Buildings (DOB)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/5zyy-y8am",
+   "kind": "columns_changed",
+   "date": "2026-12-16",
+   "columns_added": [],
+   "columns_removed": [
+    "Electric Distribution Utility",
+    "Institutional Property? (Y/N)",
+    "Last Modified Date - Electric Meters",
+    "Last Modified Date - Gas Meters",
+    "Last Modified Date - Non-Electric Non-Gas Energy Meters",
+    "Last Modified Date - Property Use",
+    "Last Modified Date - Property Use Details",
+    "Last Modified Date - Water Meters",
+    "Multifamily Housing - Government Subsidized Housing",
+    "Property Notes"
+   ]
+  },
   {
    "id": "29fz-v4rp",
    "name": "Future Floodplains (Sea Level Rise) 2030-2150",
@@ -1392,21 +1415,6 @@
    "before_len": 297,
    "after_len": 297,
    "diff_at": 296
-  },
-  {
-   "id": "qs4p-vs2w",
-   "name": "Roadbed Pointer List (RPL)",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Government Operations",
-   "type": "file",
-   "url": "https://data.cityofnewyork.us/d/qs4p-vs2w",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 362,
-   "after_len": 362,
-   "diff_at": 361
   }
  ]
 }
