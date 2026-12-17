@@ -1,7 +1,237 @@
 {
   "title": "NYC Open Data — Environment (recently updated)",
-  "generated": "2026-12-16T19:25:43+00:00",
+  "generated": "2026-12-17T15:46:23+00:00",
   "items": [
+    {
+      "id": "e3xf-jwmj",
+      "name": "Watershed Water Quality - Hydrology",
+      "category": "Environment",
+      "agency": "Department of Environmental Protection (DEP)",
+      "updated": "2026-12-17T15:11:16.000Z",
+      "created": "2021-07-20T03:08:08.000Z",
+      "views": 4391,
+      "url": "https://data.cityofnewyork.us/d/e3xf-jwmj"
+    },
+    {
+      "id": "cjw9-h5zw",
+      "name": "NYC Parks Volunteer Group Directory",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:07:13.000Z",
+      "created": "2026-04-08T14:36:45.000Z",
+      "views": 378,
+      "url": "https://data.cityofnewyork.us/d/cjw9-h5zw"
+    },
+    {
+      "id": "yieu-tq6z",
+      "name": "Natural Areas Management Line",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:06:40.000Z",
+      "created": "2025-10-31T22:30:41.000Z",
+      "views": 99,
+      "url": "https://data.cityofnewyork.us/d/yieu-tq6z"
+    },
+    {
+      "id": "7auj-bzwk",
+      "name": "Natural Areas Management Line",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:06:40.000Z",
+      "created": "2026-09-29T14:46:33.000Z",
+      "views": 32,
+      "url": "https://data.cityofnewyork.us/d/7auj-bzwk"
+    },
+    {
+      "id": "mbzh-ai28",
+      "name": "Natural Areas Management Point",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:06:21.000Z",
+      "created": "2025-10-31T22:09:17.000Z",
+      "views": 115,
+      "url": "https://data.cityofnewyork.us/d/mbzh-ai28"
+    },
+    {
+      "id": "bwmd-77e6",
+      "name": "Natural Areas Management Point",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:06:21.000Z",
+      "created": "2025-11-05T18:28:34.000Z",
+      "views": 36,
+      "url": "https://data.cityofnewyork.us/d/bwmd-77e6"
+    },
+    {
+      "id": "8kxq-5wje",
+      "name": "Natural Areas Management Polygon",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:03:44.000Z",
+      "created": "2025-10-31T22:41:07.000Z",
+      "views": 99,
+      "url": "https://data.cityofnewyork.us/d/8kxq-5wje"
+    },
+    {
+      "id": "cqmh-yw82",
+      "name": "Natural Areas Management Polygon",
+      "category": "Environment",
+      "agency": "Department of Parks and Recreation (DPR)",
+      "updated": "2026-12-17T14:03:44.000Z",
+      "created": "2025-11-05T20:14:08.000Z",
+      "views": 28,
+      "url": "https://data.cityofnewyork.us/d/cqmh-yw82"
+    },
+    {
+      "id": "2kdb-mfqb",
+      "name": "DSNY Garages (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:16:35.000Z",
+      "created": "2020-07-23T20:32:15.000Z",
+      "views": 12434,
+      "url": "https://data.cityofnewyork.us/d/2kdb-mfqb"
+    },
+    {
+      "id": "xw3j-2yxf",
+      "name": "DSNY Garages",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:16:35.000Z",
+      "created": "2020-07-23T15:06:34.000Z",
+      "views": 7462,
+      "url": "https://data.cityofnewyork.us/d/xw3j-2yxf"
+    },
+    {
+      "id": "wshr-5vic",
+      "name": "Electronics Drop Off Locations in NYC",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:15:49.000Z",
+      "created": "2019-10-21T15:58:03.000Z",
+      "views": 22006,
+      "url": "https://data.cityofnewyork.us/d/wshr-5vic"
+    },
+    {
+      "id": "9wzr-uhik",
+      "name": "Electronics Drop Off Locations in NYC (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:15:49.000Z",
+      "created": "2019-10-21T16:45:10.000Z",
+      "views": 9970,
+      "url": "https://data.cityofnewyork.us/d/9wzr-uhik"
+    },
+    {
+      "id": "242c-ru4i",
+      "name": "DSNY Special Waste Drop-off Sites",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:14:26.000Z",
+      "created": "2020-07-24T02:27:10.000Z",
+      "views": 8806,
+      "url": "https://data.cityofnewyork.us/d/242c-ru4i"
+    },
+    {
+      "id": "68qr-38va",
+      "name": "Special Waste Drop-Off Sites (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:14:26.000Z",
+      "created": "2020-07-24T03:14:11.000Z",
+      "views": 4045,
+      "url": "https://data.cityofnewyork.us/d/68qr-38va"
+    },
+    {
+      "id": "edk2-vkjh",
+      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:05:34.000Z",
+      "created": "2019-10-21T17:36:57.000Z",
+      "views": 6145,
+      "url": "https://data.cityofnewyork.us/d/edk2-vkjh"
+    },
+    {
+      "id": "g9pi-q9mx",
+      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T11:05:34.000Z",
+      "created": "2019-10-21T18:21:44.000Z",
+      "views": 2739,
+      "url": "https://data.cityofnewyork.us/d/g9pi-q9mx"
+    },
+    {
+      "id": "gkgs-za6m",
+      "name": "DSNY DonateNYC Directory",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T10:30:06.000Z",
+      "created": "2020-08-20T19:05:54.000Z",
+      "views": 8381,
+      "url": "https://data.cityofnewyork.us/d/gkgs-za6m"
+    },
+    {
+      "id": "qtrb-nhaa",
+      "name": "DSNY DonateNYC Directory (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-17T10:30:06.000Z",
+      "created": "2020-08-20T19:53:04.000Z",
+      "views": 2450,
+      "url": "https://data.cityofnewyork.us/d/qtrb-nhaa"
+    },
+    {
+      "id": "f4rp-2kvy",
+      "name": "Clean Air Tracking System (CATS) Permits",
+      "category": "Environment",
+      "agency": "Department of Environmental Protection (DEP)",
+      "updated": "2026-12-17T01:33:21.000Z",
+      "created": "2015-07-07T22:05:30.000Z",
+      "views": 65424,
+      "url": "https://data.cityofnewyork.us/d/f4rp-2kvy"
+    },
+    {
+      "id": "d6m8-cwh9",
+      "name": "DSNY Litter Basket (Map)",
+      "category": "Environment",
+      "agency": "NYC Department of Sanitation (DSNY)",
+      "updated": "2026-12-16T22:41:15.000Z",
+      "created": "2020-07-24T03:51:16.000Z",
+      "views": 16845,
+      "url": "https://data.cityofnewyork.us/d/d6m8-cwh9"
+    },
+    {
+      "id": "8znf-7b2c",
+      "name": "DSNY Litter Basket Inventory",
+      "category": "Environment",
+      "agency": "NYC Department of Sanitation (DSNY)",
+      "updated": "2026-12-16T22:41:15.000Z",
+      "created": "2020-07-24T03:24:21.000Z",
+      "views": 16297,
+      "url": "https://data.cityofnewyork.us/d/8znf-7b2c"
+    },
+    {
+      "id": "if26-z6xq",
+      "name": "Food Scrap Drop-Off Locations in NYC",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-16T22:25:08.000Z",
+      "created": "2019-10-21T16:49:41.000Z",
+      "views": 13722,
+      "url": "https://data.cityofnewyork.us/d/if26-z6xq"
+    },
+    {
+      "id": "n5y5-3ud3",
+      "name": "Food Scrap Drop-Off Locations - Map",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-16T22:25:08.000Z",
+      "created": "2023-06-20T19:29:57.000Z",
+      "views": 4686,
+      "url": "https://data.cityofnewyork.us/d/n5y5-3ud3"
+    },
     {
       "id": "3279-pp7v",
       "name": "OER Cleanup Sites",
@@ -9,18 +239,8 @@
       "agency": "Mayor's Office of Environmental Remediation (OER)",
       "updated": "2026-12-16T17:51:06.000Z",
       "created": "2019-09-25T19:13:49.000Z",
-      "views": 9405,
+      "views": 9419,
       "url": "https://data.cityofnewyork.us/d/3279-pp7v"
-    },
-    {
-      "id": "cjw9-h5zw",
-      "name": "NYC Parks Volunteer Group Directory",
-      "category": "Environment",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-16T14:58:01.000Z",
-      "created": "2026-04-08T14:36:45.000Z",
-      "views": 372,
-      "url": "https://data.cityofnewyork.us/d/cjw9-h5zw"
     },
     {
       "id": "b3mq-yvvr",
@@ -29,18 +249,8 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-16T14:41:35.000Z",
       "created": "2024-07-31T20:45:09.000Z",
-      "views": 3403,
+      "views": 3416,
       "url": "https://data.cityofnewyork.us/d/b3mq-yvvr"
-    },
-    {
-      "id": "f4rp-2kvy",
-      "name": "Clean Air Tracking System (CATS) Permits",
-      "category": "Environment",
-      "agency": "Department of Environmental Protection (DEP)",
-      "updated": "2026-12-16T01:31:31.000Z",
-      "created": "2015-07-07T22:05:30.000Z",
-      "views": 65382,
-      "url": "https://data.cityofnewyork.us/d/f4rp-2kvy"
     },
     {
       "id": "5zyy-y8am",
@@ -49,7 +259,7 @@
       "agency": "Department of Buildings (DOB)",
       "updated": "2026-12-15T23:32:21.000Z",
       "created": "2023-08-10T18:05:54.000Z",
-      "views": 68844,
+      "views": 69024,
       "url": "https://data.cityofnewyork.us/d/5zyy-y8am"
     },
     {
@@ -59,7 +269,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-15T18:02:32.000Z",
       "created": "2022-02-24T16:27:28.000Z",
-      "views": 10303,
+      "views": 10313,
       "url": "https://data.cityofnewyork.us/d/hphy-6g7m"
     },
     {
@@ -69,7 +279,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-15T14:01:09.000Z",
       "created": "2018-10-01T21:36:08.000Z",
-      "views": 7971,
+      "views": 7987,
       "url": "https://data.cityofnewyork.us/d/vjbm-hsyr"
     },
     {
@@ -79,7 +289,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-15T14:01:09.000Z",
       "created": "2019-08-28T15:00:19.000Z",
-      "views": 2932,
+      "views": 2935,
       "url": "https://data.cityofnewyork.us/d/iidj-gxys"
     },
     {
@@ -89,7 +299,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-15T14:00:32.000Z",
       "created": "2025-12-18T17:24:31.000Z",
-      "views": 3054,
+      "views": 3086,
       "url": "https://data.cityofnewyork.us/d/kb2e-tjy3"
     },
     {
@@ -99,7 +309,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-15T14:00:32.000Z",
       "created": "2025-12-18T19:27:48.000Z",
-      "views": 868,
+      "views": 882,
       "url": "https://data.cityofnewyork.us/d/ag7h-2pg6"
     },
     {
@@ -109,7 +319,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-15T14:00:24.000Z",
       "created": "2025-12-18T19:32:19.000Z",
-      "views": 7378,
+      "views": 7433,
       "url": "https://data.cityofnewyork.us/d/aq7i-eu5q"
     },
     {
@@ -119,128 +329,8 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-14T07:51:00.000Z",
       "created": "2018-01-22T20:55:36.000Z",
-      "views": 7905,
+      "views": 7917,
       "url": "https://data.cityofnewyork.us/d/8sdw-8vja"
-    },
-    {
-      "id": "wshr-5vic",
-      "name": "Electronics Drop Off Locations in NYC",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:15:50.000Z",
-      "created": "2019-10-21T15:58:03.000Z",
-      "views": 21977,
-      "url": "https://data.cityofnewyork.us/d/wshr-5vic"
-    },
-    {
-      "id": "9wzr-uhik",
-      "name": "Electronics Drop Off Locations in NYC (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:15:50.000Z",
-      "created": "2019-10-21T16:45:10.000Z",
-      "views": 9959,
-      "url": "https://data.cityofnewyork.us/d/9wzr-uhik"
-    },
-    {
-      "id": "2kdb-mfqb",
-      "name": "DSNY Garages (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:13:54.000Z",
-      "created": "2020-07-23T20:32:15.000Z",
-      "views": 12422,
-      "url": "https://data.cityofnewyork.us/d/2kdb-mfqb"
-    },
-    {
-      "id": "xw3j-2yxf",
-      "name": "DSNY Garages",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:13:54.000Z",
-      "created": "2020-07-23T15:06:34.000Z",
-      "views": 7439,
-      "url": "https://data.cityofnewyork.us/d/xw3j-2yxf"
-    },
-    {
-      "id": "242c-ru4i",
-      "name": "DSNY Special Waste Drop-off Sites",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:06:12.000Z",
-      "created": "2020-07-24T02:27:10.000Z",
-      "views": 8796,
-      "url": "https://data.cityofnewyork.us/d/242c-ru4i"
-    },
-    {
-      "id": "68qr-38va",
-      "name": "Special Waste Drop-Off Sites (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:06:12.000Z",
-      "created": "2020-07-24T03:14:11.000Z",
-      "views": 4040,
-      "url": "https://data.cityofnewyork.us/d/68qr-38va"
-    },
-    {
-      "id": "edk2-vkjh",
-      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:02:38.000Z",
-      "created": "2019-10-21T17:36:57.000Z",
-      "views": 6131,
-      "url": "https://data.cityofnewyork.us/d/edk2-vkjh"
-    },
-    {
-      "id": "g9pi-q9mx",
-      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T11:02:38.000Z",
-      "created": "2019-10-21T18:21:44.000Z",
-      "views": 2726,
-      "url": "https://data.cityofnewyork.us/d/g9pi-q9mx"
-    },
-    {
-      "id": "gkgs-za6m",
-      "name": "DSNY DonateNYC Directory",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T10:30:07.000Z",
-      "created": "2020-08-20T19:05:54.000Z",
-      "views": 8362,
-      "url": "https://data.cityofnewyork.us/d/gkgs-za6m"
-    },
-    {
-      "id": "qtrb-nhaa",
-      "name": "DSNY DonateNYC Directory (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-13T10:30:07.000Z",
-      "created": "2020-08-20T19:53:04.000Z",
-      "views": 2446,
-      "url": "https://data.cityofnewyork.us/d/qtrb-nhaa"
-    },
-    {
-      "id": "if26-z6xq",
-      "name": "Food Scrap Drop-Off Locations in NYC",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-12T20:05:13.000Z",
-      "created": "2019-10-21T16:49:41.000Z",
-      "views": 13710,
-      "url": "https://data.cityofnewyork.us/d/if26-z6xq"
-    },
-    {
-      "id": "n5y5-3ud3",
-      "name": "Food Scrap Drop-Off Locations - Map",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-12T20:05:13.000Z",
-      "created": "2023-06-20T19:29:57.000Z",
-      "views": 4683,
-      "url": "https://data.cityofnewyork.us/d/n5y5-3ud3"
     },
     {
       "id": "fuhs-xmg2",
@@ -249,7 +339,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-12T14:07:30.000Z",
       "created": "2018-10-31T14:44:49.000Z",
-      "views": 14873,
+      "views": 14885,
       "url": "https://data.cityofnewyork.us/d/fuhs-xmg2"
     },
     {
@@ -259,7 +349,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-11T22:00:31.000Z",
       "created": "2014-03-04T22:28:23.000Z",
-      "views": 7521,
+      "views": 7523,
       "url": "https://data.cityofnewyork.us/d/x2s6-6d2j"
     },
     {
@@ -269,7 +359,7 @@
       "agency": "Department of City Planning (DCP)",
       "updated": "2026-12-11T17:25:47.000Z",
       "created": "2026-06-24T23:07:25.000Z",
-      "views": 65,
+      "views": 76,
       "url": "https://data.cityofnewyork.us/d/yjk7-iq8y"
     },
     {
@@ -279,7 +369,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-10T22:37:39.000Z",
       "created": "2017-03-09T19:04:21.000Z",
-      "views": 13840,
+      "views": 13862,
       "url": "https://data.cityofnewyork.us/d/bdjm-n7q4"
     },
     {
@@ -289,7 +379,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-10T19:09:53.000Z",
       "created": "2017-03-06T22:47:08.000Z",
-      "views": 6424,
+      "views": 6433,
       "url": "https://data.cityofnewyork.us/d/mu46-p9is"
     },
     {
@@ -299,7 +389,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-10T18:51:08.000Z",
       "created": "2017-03-06T22:10:16.000Z",
-      "views": 7655,
+      "views": 7664,
       "url": "https://data.cityofnewyork.us/d/4pt5-3vv4"
     },
     {
@@ -309,7 +399,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-10T18:51:08.000Z",
       "created": "2024-12-03T18:04:34.000Z",
-      "views": 1245,
+      "views": 1252,
       "url": "https://data.cityofnewyork.us/d/h2wd-pfdx"
     },
     {
@@ -319,7 +409,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-10T15:08:42.000Z",
       "created": "2017-03-06T15:29:21.000Z",
-      "views": 21528,
+      "views": 21581,
       "url": "https://data.cityofnewyork.us/d/hn5i-inap"
     },
     {
@@ -329,7 +419,7 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-09T18:11:17.000Z",
       "created": "2019-04-12T16:55:40.000Z",
-      "views": 2136,
+      "views": 2138,
       "url": "https://data.cityofnewyork.us/d/h426-x5gi"
     },
     {
@@ -339,28 +429,8 @@
       "agency": "Department of Parks and Recreation (DPR)",
       "updated": "2026-12-09T18:07:07.000Z",
       "created": "2019-04-12T19:13:25.000Z",
-      "views": 1399,
+      "views": 1400,
       "url": "https://data.cityofnewyork.us/d/tqsy-2s6w"
-    },
-    {
-      "id": "d6m8-cwh9",
-      "name": "DSNY Litter Basket (Map)",
-      "category": "Environment",
-      "agency": "NYC Department of Sanitation (DSNY)",
-      "updated": "2026-12-08T17:06:24.000Z",
-      "created": "2020-07-24T03:51:16.000Z",
-      "views": 16818,
-      "url": "https://data.cityofnewyork.us/d/d6m8-cwh9"
-    },
-    {
-      "id": "8znf-7b2c",
-      "name": "DSNY Litter Basket Inventory",
-      "category": "Environment",
-      "agency": "NYC Department of Sanitation (DSNY)",
-      "updated": "2026-12-08T17:06:24.000Z",
-      "created": "2020-07-24T03:24:21.000Z",
-      "views": 16261,
-      "url": "https://data.cityofnewyork.us/d/8znf-7b2c"
     },
     {
       "id": "y43c-5n92",
@@ -369,7 +439,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-07T18:13:01.000Z",
       "created": "2015-02-24T22:18:06.000Z",
-      "views": 10448,
+      "views": 10452,
       "url": "https://data.cityofnewyork.us/d/y43c-5n92"
     },
     {
@@ -379,7 +449,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-02T19:33:59.000Z",
       "created": "2025-10-02T14:10:59.000Z",
-      "views": 1159,
+      "views": 1162,
       "url": "https://data.cityofnewyork.us/d/drep-uzs7"
     },
     {
@@ -389,7 +459,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-02T19:33:59.000Z",
       "created": "2025-10-02T14:23:45.000Z",
-      "views": 770,
+      "views": 771,
       "url": "https://data.cityofnewyork.us/d/qn3b-9few"
     },
     {
@@ -399,7 +469,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-02T19:33:33.000Z",
       "created": "2025-03-14T20:31:51.000Z",
-      "views": 2516,
+      "views": 2522,
       "url": "https://data.cityofnewyork.us/d/fm4z-qud6"
     },
     {
@@ -409,7 +479,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-02T19:33:33.000Z",
       "created": "2025-04-08T19:09:11.000Z",
-      "views": 1359,
+      "views": 1360,
       "url": "https://data.cityofnewyork.us/d/ndvb-mprk"
     },
     {
@@ -419,7 +489,7 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-02T19:32:49.000Z",
       "created": "2025-03-14T20:19:10.000Z",
-      "views": 2168,
+      "views": 2173,
       "url": "https://data.cityofnewyork.us/d/n7f2-dyvt"
     },
     {
@@ -429,78 +499,8 @@
       "agency": "Department of Environmental Protection (DEP)",
       "updated": "2026-12-02T19:32:49.000Z",
       "created": "2025-04-08T19:07:19.000Z",
-      "views": 1435,
+      "views": 1439,
       "url": "https://data.cityofnewyork.us/d/p7iz-d7br"
-    },
-    {
-      "id": "df32-vzax",
-      "name": "DEP Green Infrastructure (Point Layer)",
-      "category": "Environment",
-      "agency": "Department of Environmental Protection (DEP)",
-      "updated": "2026-12-02T19:30:14.000Z",
-      "created": "2025-01-29T20:11:43.000Z",
-      "views": 7164,
-      "url": "https://data.cityofnewyork.us/d/df32-vzax"
-    },
-    {
-      "id": "h3ce-uahi",
-      "name": "DEP Green Infrastructure Map (All Layers)",
-      "category": "Environment",
-      "agency": "Department of Environmental Protection (DEP)",
-      "updated": "2026-12-02T19:30:14.000Z",
-      "created": "2025-01-29T20:33:07.000Z",
-      "views": 5999,
-      "url": "https://data.cityofnewyork.us/d/h3ce-uahi"
-    },
-    {
-      "id": "gs9u-q4vv",
-      "name": "DEP Green Infrastructure Map (Point Layer)",
-      "category": "Environment",
-      "agency": "Department of Environmental Protection (DEP)",
-      "updated": "2026-12-02T19:30:14.000Z",
-      "created": "2025-04-08T19:09:58.000Z",
-      "views": 1934,
-      "url": "https://data.cityofnewyork.us/d/gs9u-q4vv"
-    },
-    {
-      "id": "3wxk-qa8q",
-      "name": "Compliance at-the-tap Lead and Copper Data",
-      "category": "Environment",
-      "agency": "Department of Environmental Protection (DEP)",
-      "updated": "2026-12-02T19:14:42.000Z",
-      "created": "2018-02-23T16:02:08.000Z",
-      "views": 4885,
-      "url": "https://data.cityofnewyork.us/d/3wxk-qa8q"
-    },
-    {
-      "id": "ud2m-5tb4",
-      "name": "Entitation",
-      "category": "Environment",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-02T14:02:52.000Z",
-      "created": "2019-02-28T21:28:41.000Z",
-      "views": 2284,
-      "url": "https://data.cityofnewyork.us/d/ud2m-5tb4"
-    },
-    {
-      "id": "n23c-ym2g",
-      "name": "Entitation Map",
-      "category": "Environment",
-      "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-02T14:02:52.000Z",
-      "created": "2019-11-27T18:56:00.000Z",
-      "views": 1443,
-      "url": "https://data.cityofnewyork.us/d/n23c-ym2g"
-    },
-    {
-      "id": "vq35-j9qm",
-      "name": "Asbestos Control Program (ACP7)",
-      "category": "Environment",
-      "agency": "Department of Environmental Protection (DEP)",
-      "updated": "2026-12-01T21:34:11.000Z",
-      "created": "2018-02-21T19:46:08.000Z",
-      "views": 26240,
-      "url": "https://data.cityofnewyork.us/d/vq35-j9qm"
     }
   ]
 }
