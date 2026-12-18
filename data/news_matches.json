@@ -1,14 +1,14 @@
 {
-  "computed_at": "2026-12-17T15:46:36+00:00",
+  "computed_at": "2026-12-18T15:45:28+00:00",
   "source": "Google News — NYC search results",
   "headlines_scanned": 50,
   "topics_in_dictionary": 28,
   "matches": [
     {
-      "headline": "Watch: BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xbnZ1eGxPYktkWXFWREg4Zl9JclVIZFJ0TFBlT2IyWnFNQktKeG50eEtDTjJ2bi14cHdwM3h3dXRpMkpDV3ZhN2RkdGxTbWE1cVJxb2FRbTQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 21:30:21 GMT",
+      "headline": "Six Minutes That Transformed a Subway Ride Into a Fatal Encounter",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0EyVEIyV2VnVUd1RW9UQzZtS2hYRk5sQTI0eE9MMDNXQ24tZTNaTmF3Q1oxdUZzY01FdklFVFQ0RUswM3hYeE9qTDUtSC1ic3BEYWVud3RJQlo4X1J3b1I2VTk3SHhudlZyU1JoRExmRnRuUThRcnNqWnhIYWd3WmxpWkpKc2tCRDdnbA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 01:24:50 GMT",
       "topic": "Bicycle counts",
       "dataset_id": "uczf-rk3c",
       "dataset_name": "Bicycle Counts (Historical)",
@@ -17,6 +17,21 @@
       "dataset_url": "https://data.cityofnewyork.us/d/uczf-rk3c",
       "match_terms": [
         "subway"
+      ]
+    },
+    {
+      "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iUnpLa3JTTDdkWkNReHk1cmhpTDFXcXJOZ1Q1RUtDOUhvbUV5TWZpOFZLZHNMVDdCMEdzZThpdFlzY3c5X0JVTWhuZXRPa05jTHBlVnNXcFdvYXM?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 01:30:09 GMT",
+      "topic": "NYPD arrests",
+      "dataset_id": "8h9b-rp9u",
+      "dataset_name": "NYPD Arrests Data (Historic)",
+      "dataset_category": "Public Safety",
+      "dataset_agency": "Police Department (NYPD)",
+      "dataset_url": "https://data.cityofnewyork.us/d/8h9b-rp9u",
+      "match_terms": [
+        "arrested"
       ]
     },
     {
@@ -32,21 +47,6 @@
       "dataset_url": "https://data.cityofnewyork.us/d/k397-673e",
       "match_terms": [
         "payroll"
-      ]
-    },
-    {
-      "headline": "Fatal New York City subway platform attack on Chinese man highlights surge in NYC felony assaults",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbUE0ek80WTRwT3lXcXo2bno0WHpwLVphZFRJN0pGWGo0M2dGWU9ia3ViUHZKMEQ3bEF3a255ejJqdWc3UG1VTG9HXzBVMVRRX1p3RlowVWVYX2VwRVBqbjdoX25IakxvTjQ3YzBoTGFZQzlBeHdCSDdvTm9NdERyRTZDQ2NBdTdORXhIcDRSMA?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "topic": "Reported crime",
-      "dataset_id": "qgea-i56i",
-      "dataset_name": "NYPD Complaint Data Historic",
-      "dataset_category": "Public Safety",
-      "dataset_agency": "Police Department (NYPD)",
-      "dataset_url": "https://data.cityofnewyork.us/d/qgea-i56i",
-      "match_terms": [
-        "felony"
       ]
     }
   ]
