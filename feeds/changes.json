@@ -1,7 +1,30 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-18T15:43:33+00:00",
+ "generated": "2026-12-19T14:57:31+00:00",
  "items": [
+  {
+   "id": "a94k-kjys",
+   "name": "Capacity Projects by School",
+   "agency": "NYC School Construction Authority (SCA)",
+   "category": "Education",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/a94k-kjys",
+   "kind": "columns_changed",
+   "date": "2026-12-19",
+   "columns_added": [],
+   "columns_removed": [
+    "Address",
+    "BBL",
+    "BIN",
+    "Census Tract (2020)",
+    "Community Board",
+    "Council District",
+    "Latitude",
+    "Longitude",
+    "Neighborhood Tabulation Area (NTA) (2020)",
+    "Postcode"
+   ]
+  },
   {
    "id": "hbw8-2bah",
    "name": "Sea Level Rise Maps (2050s 100-year Floodplain) (Historical)",
@@ -1377,21 +1400,6 @@
    "before_len": 172,
    "after_len": 172,
    "diff_at": 171
-  },
-  {
-   "id": "w4v2-rv6b",
-   "name": "Street Name Dictionary",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Government Operations",
-   "type": "file",
-   "url": "https://data.cityofnewyork.us/d/w4v2-rv6b",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 406,
-   "after_len": 406,
-   "diff_at": 405
   }
  ]
 }

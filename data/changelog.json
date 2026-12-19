@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-18T15:43:33+00:00",
+ "generated_at": "2026-12-19T14:57:31+00:00",
  "events": [
+  {
+   "id": "a94k-kjys",
+   "name": "Capacity Projects by School",
+   "agency": "NYC School Construction Authority (SCA)",
+   "category": "Education",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/a94k-kjys",
+   "kind": "columns_changed",
+   "date": "2026-12-19",
+   "columns_added": [],
+   "columns_removed": [
+    "Address",
+    "BBL",
+    "BIN",
+    "Census Tract (2020)",
+    "Community Board",
+    "Council District",
+    "Latitude",
+    "Longitude",
+    "Neighborhood Tabulation Area (NTA) (2020)",
+    "Postcode"
+   ]
+  },
   {
    "id": "hbw8-2bah",
    "name": "Sea Level Rise Maps (2050s 100-year Floodplain) (Historical)",
@@ -5589,9 +5612,9 @@
   }
  ],
  "counts": {
+  "columns_changed": 45,
   "renamed": 45,
   "description_changed": 236,
-  "columns_changed": 44,
   "added": 51,
   "agency_changed": 4
  }
