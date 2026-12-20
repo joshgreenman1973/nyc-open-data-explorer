@@ -1,16 +1,26 @@
 {
   "title": "NYC Open Data — Social Services (recently updated)",
-  "generated": "2026-12-19T14:57:31+00:00",
+  "generated": "2026-12-20T15:13:24+00:00",
   "items": [
     {
       "id": "erm2-nwe9",
       "name": "311 Service Requests from 2020 to Present",
       "category": "Social Services",
       "agency": "311",
-      "updated": "2026-12-19T02:34:13.000Z",
+      "updated": "2026-12-20T02:33:01.000Z",
       "created": "2011-10-10T05:52:17.000Z",
-      "views": 1402276,
+      "views": 1403125,
       "url": "https://data.cityofnewyork.us/d/erm2-nwe9"
+    },
+    {
+      "id": "k46n-sa2m",
+      "name": "DHS Daily Report",
+      "category": "Social Services",
+      "agency": "Department of Homeless Services (DHS)",
+      "updated": "2026-12-19T20:00:12.000Z",
+      "created": "2013-08-22T19:20:30.000Z",
+      "views": 94851,
+      "url": "https://data.cityofnewyork.us/d/k46n-sa2m"
     },
     {
       "id": "dggd-3jfu",
@@ -19,7 +29,7 @@
       "agency": "New York City Housing Authority (NYCHA)",
       "updated": "2026-12-18T20:47:12.000Z",
       "created": "2019-11-14T19:36:57.000Z",
-      "views": 2516,
+      "views": 2517,
       "url": "https://data.cityofnewyork.us/d/dggd-3jfu"
     },
     {
@@ -29,7 +39,7 @@
       "agency": "New York City Housing Authority (NYCHA)",
       "updated": "2026-12-18T20:46:25.000Z",
       "created": "2019-11-14T16:40:41.000Z",
-      "views": 1294,
+      "views": 1295,
       "url": "https://data.cityofnewyork.us/d/h65x-gk9r"
     },
     {
@@ -53,23 +63,13 @@
       "url": "https://data.cityofnewyork.us/d/iyka-7txw"
     },
     {
-      "id": "k46n-sa2m",
-      "name": "DHS Daily Report",
-      "category": "Social Services",
-      "agency": "Department of Homeless Services (DHS)",
-      "updated": "2026-12-18T20:00:09.000Z",
-      "created": "2013-08-22T19:20:30.000Z",
-      "views": 94782,
-      "url": "https://data.cityofnewyork.us/d/k46n-sa2m"
-    },
-    {
       "id": "3tw8-6si8",
       "name": "Fair Fares Enrollees",
       "category": "Social Services",
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-15T18:39:55.000Z",
       "created": "2024-02-13T15:26:31.000Z",
-      "views": 3109,
+      "views": 3123,
       "url": "https://data.cityofnewyork.us/d/3tw8-6si8"
     },
     {
@@ -79,7 +79,7 @@
       "agency": "Department for the Aging (NYC Aging)",
       "updated": "2026-12-15T08:30:10.000Z",
       "created": "2019-09-25T14:47:20.000Z",
-      "views": 7186,
+      "views": 7203,
       "url": "https://data.cityofnewyork.us/d/cqc8-am9x"
     },
     {
@@ -109,7 +109,7 @@
       "agency": "Department of Small Business Services (SBS)",
       "updated": "2026-12-08T16:45:51.000Z",
       "created": "2019-05-06T15:22:27.000Z",
-      "views": 1037,
+      "views": 1040,
       "url": "https://data.cityofnewyork.us/d/8zxg-9a5c"
     },
     {
@@ -129,7 +129,7 @@
       "agency": "Department of Small Business Services (SBS)",
       "updated": "2026-12-08T16:44:25.000Z",
       "created": "2019-05-08T14:16:29.000Z",
-      "views": 1780,
+      "views": 1781,
       "url": "https://data.cityofnewyork.us/d/vhah-kvpj"
     },
     {
@@ -139,7 +139,7 @@
       "agency": "Department of Small Business Services (SBS)",
       "updated": "2026-12-08T16:43:59.000Z",
       "created": "2019-05-08T14:19:29.000Z",
-      "views": 2008,
+      "views": 2010,
       "url": "https://data.cityofnewyork.us/d/v7hc-c85a"
     },
     {
@@ -149,7 +149,7 @@
       "agency": "Department of Education (DOE)",
       "updated": "2026-12-08T16:39:43.000Z",
       "created": "2019-11-19T17:11:25.000Z",
-      "views": 893,
+      "views": 894,
       "url": "https://data.cityofnewyork.us/d/9tnu-6rdi"
     },
     {
@@ -159,7 +159,7 @@
       "agency": "Department of Education (DOE)",
       "updated": "2026-12-08T16:38:37.000Z",
       "created": "2019-11-19T17:02:05.000Z",
-      "views": 1002,
+      "views": 1003,
       "url": "https://data.cityofnewyork.us/d/i6ds-scnc"
     },
     {
@@ -179,7 +179,7 @@
       "agency": "Department of and Community Development (DYCD)",
       "updated": "2026-12-08T16:35:34.000Z",
       "created": "2019-11-14T16:12:01.000Z",
-      "views": 1801,
+      "views": 1802,
       "url": "https://data.cityofnewyork.us/d/acek-a5z6"
     },
     {
@@ -189,7 +189,7 @@
       "agency": "Department of Youth and Community Development (DYCD)",
       "updated": "2026-12-08T16:34:38.000Z",
       "created": "2019-05-07T17:12:22.000Z",
-      "views": 1821,
+      "views": 1822,
       "url": "https://data.cityofnewyork.us/d/x4x8-m3ds"
     },
     {
@@ -199,7 +199,7 @@
       "agency": "Department of Social Services (DSS)",
       "updated": "2026-12-08T16:29:08.000Z",
       "created": "2019-05-08T16:25:39.000Z",
-      "views": 1493,
+      "views": 1494,
       "url": "https://data.cityofnewyork.us/d/ftyx-fhnc"
     },
     {
@@ -209,7 +209,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-08T15:35:52.000Z",
       "created": "2023-08-15T16:20:20.000Z",
-      "views": 9145,
+      "views": 9167,
       "url": "https://data.cityofnewyork.us/d/5awp-wfkt"
     },
     {
@@ -219,7 +219,7 @@
       "agency": "Human Resource Administration (HRA)",
       "updated": "2026-12-08T15:35:46.000Z",
       "created": "2016-01-14T17:37:54.000Z",
-      "views": 9457,
+      "views": 9461,
       "url": "https://data.cityofnewyork.us/d/33db-aeds"
     },
     {
@@ -229,7 +229,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-12-07T17:05:56.000Z",
       "created": "2018-11-01T21:01:46.000Z",
-      "views": 3901,
+      "views": 3907,
       "url": "https://data.cityofnewyork.us/d/985h-mtct"
     },
     {
@@ -239,7 +239,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-07T17:05:50.000Z",
       "created": "2023-09-27T18:53:19.000Z",
-      "views": 4381,
+      "views": 4401,
       "url": "https://data.cityofnewyork.us/d/np6w-pies"
     },
     {
@@ -249,7 +249,7 @@
       "agency": "Mayor's Office for Economic Opportunity",
       "updated": "2026-12-03T20:43:47.000Z",
       "created": "2019-04-26T20:53:56.000Z",
-      "views": 16894,
+      "views": 16949,
       "url": "https://data.cityofnewyork.us/d/kvhd-5fmu"
     },
     {
@@ -259,7 +259,7 @@
       "agency": "Mayor's Office for Economic Opportunity",
       "updated": "2026-12-03T20:43:40.000Z",
       "created": "2021-04-28T16:05:21.000Z",
-      "views": 3529,
+      "views": 3544,
       "url": "https://data.cityofnewyork.us/d/yjpx-srhp"
     },
     {
@@ -279,7 +279,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-12-02T19:25:26.000Z",
       "created": "2018-10-26T13:54:36.000Z",
-      "views": 13444,
+      "views": 13449,
       "url": "https://data.cityofnewyork.us/d/3qem-6v3v"
     },
     {
@@ -289,7 +289,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-12-02T19:25:20.000Z",
       "created": "2018-10-24T20:58:36.000Z",
-      "views": 7116,
+      "views": 7120,
       "url": "https://data.cityofnewyork.us/d/ur7y-ziyb"
     },
     {
@@ -299,7 +299,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-12-02T19:25:14.000Z",
       "created": "2018-10-26T14:18:07.000Z",
-      "views": 15818,
+      "views": 15835,
       "url": "https://data.cityofnewyork.us/d/veav-vj3r"
     },
     {
@@ -309,7 +309,7 @@
       "agency": "Department for the Aging (NYC Aging)",
       "updated": "2026-12-02T15:01:07.000Z",
       "created": "2025-07-22T18:28:25.000Z",
-      "views": 1476,
+      "views": 1478,
       "url": "https://data.cityofnewyork.us/d/fzy4-e84j"
     },
     {
@@ -319,7 +319,7 @@
       "agency": "Department of Buildings (DOB), Fire Department of New York City (FDNY), Department of Housing Preservation and Development (HPD), Department of Health and Mental Hygiene (DOHMH)",
       "updated": "2026-11-30T16:12:42.000Z",
       "created": "2016-02-02T22:23:28.000Z",
-      "views": 10912,
+      "views": 10918,
       "url": "https://data.cityofnewyork.us/d/dvaj-b7yx"
     },
     {
@@ -329,7 +329,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-11-30T14:56:24.000Z",
       "created": "2024-02-15T15:23:58.000Z",
-      "views": 1531,
+      "views": 1532,
       "url": "https://data.cityofnewyork.us/d/rtmc-bhid"
     },
     {
@@ -339,7 +339,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-11-30T14:52:45.000Z",
       "created": "2018-11-02T19:01:16.000Z",
-      "views": 5213,
+      "views": 5219,
       "url": "https://data.cityofnewyork.us/d/wjvv-6yxq"
     },
     {
@@ -349,7 +349,7 @@
       "agency": "Mayor's Office to End Domestic and Gender-Based Violence (ENDGBV)",
       "updated": "2026-11-25T18:22:14.000Z",
       "created": "2013-03-19T18:37:38.000Z",
-      "views": 2451,
+      "views": 2453,
       "url": "https://data.cityofnewyork.us/d/xggi-kgx9"
     },
     {
@@ -359,7 +359,7 @@
       "agency": "Department of Social Services (DSS)",
       "updated": "2026-11-18T17:48:09.000Z",
       "created": "2013-05-17T17:13:31.000Z",
-      "views": 8866,
+      "views": 8887,
       "url": "https://data.cityofnewyork.us/d/mpqk-skis"
     },
     {
@@ -369,7 +369,7 @@
       "agency": "No agency listed",
       "updated": "2026-11-10T20:10:19.000Z",
       "created": "2026-11-10T20:05:47.000Z",
-      "views": 344,
+      "views": 353,
       "url": "https://data.cityofnewyork.us/d/amg7-28ja"
     },
     {
@@ -379,7 +379,7 @@
       "agency": "No agency listed",
       "updated": "2026-11-10T20:03:10.000Z",
       "created": "2026-11-10T19:57:31.000Z",
-      "views": 252,
+      "views": 263,
       "url": "https://data.cityofnewyork.us/d/i62i-ybk3"
     },
     {
@@ -389,7 +389,7 @@
       "agency": "Administration for Children's Services (ACS)",
       "updated": "2026-10-30T19:13:36.000Z",
       "created": "2025-01-14T21:12:28.000Z",
-      "views": 560,
+      "views": 562,
       "url": "https://data.cityofnewyork.us/d/iwat-y983"
     },
     {
@@ -399,7 +399,7 @@
       "agency": "Administration for Children's Services (ACS)",
       "updated": "2026-10-30T16:42:30.000Z",
       "created": "2022-09-28T14:34:05.000Z",
-      "views": 1277,
+      "views": 1278,
       "url": "https://data.cityofnewyork.us/d/qw7r-btyb"
     },
     {
@@ -409,7 +409,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-10-29T13:51:04.000Z",
       "created": "2023-07-12T18:21:51.000Z",
-      "views": 1534,
+      "views": 1536,
       "url": "https://data.cityofnewyork.us/d/g2dh-zf5t"
     },
     {
@@ -419,7 +419,7 @@
       "agency": "Department of Youth and Community Development (DYCD)",
       "updated": "2026-10-15T20:51:59.000Z",
       "created": "2023-11-28T16:00:20.000Z",
-      "views": 933,
+      "views": 936,
       "url": "https://data.cityofnewyork.us/d/denm-3mvn"
     },
     {
@@ -429,7 +429,7 @@
       "agency": "Department of Youth and Community Development (DYCD)",
       "updated": "2026-10-15T20:50:22.000Z",
       "created": "2023-11-27T21:26:41.000Z",
-      "views": 1380,
+      "views": 1381,
       "url": "https://data.cityofnewyork.us/d/tg2n-zp58"
     },
     {
@@ -439,7 +439,7 @@
       "agency": "Department of Youth and Community Development (DYCD)",
       "updated": "2026-10-15T20:49:31.000Z",
       "created": "2023-11-24T19:47:56.000Z",
-      "views": 2905,
+      "views": 2909,
       "url": "https://data.cityofnewyork.us/d/5rw7-99k7"
     },
     {
@@ -449,7 +449,7 @@
       "agency": "Department of Youth and Community Development (DYCD)",
       "updated": "2026-10-15T20:48:38.000Z",
       "created": "2024-02-13T17:23:50.000Z",
-      "views": 1735,
+      "views": 1737,
       "url": "https://data.cityofnewyork.us/d/39et-rijq"
     },
     {
@@ -469,7 +469,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-10-13T19:10:31.000Z",
       "created": "2020-10-15T15:32:18.000Z",
-      "views": 2285,
+      "views": 2286,
       "url": "https://data.cityofnewyork.us/d/rkad-22be"
     },
     {
@@ -479,7 +479,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-10-08T19:04:08.000Z",
       "created": "2020-08-28T19:03:40.000Z",
-      "views": 1382,
+      "views": 1383,
       "url": "https://data.cityofnewyork.us/d/5284-7vfz"
     },
     {
@@ -489,7 +489,7 @@
       "agency": "Department of Homeless Services (DHS)",
       "updated": "2026-10-08T13:49:12.000Z",
       "created": "2013-01-30T22:39:37.000Z",
-      "views": 21236,
+      "views": 21248,
       "url": "https://data.cityofnewyork.us/d/bmxf-3rd4"
     },
     {
@@ -499,7 +499,7 @@
       "agency": "No agency listed",
       "updated": "2026-10-07T14:06:46.000Z",
       "created": "2025-09-23T15:14:02.000Z",
-      "views": 1453,
+      "views": 1454,
       "url": "https://data.cityofnewyork.us/d/5nux-zfmw"
     }
   ]

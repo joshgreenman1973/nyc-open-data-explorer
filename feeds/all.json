@@ -1,65 +1,115 @@
 {
   "title": "NYC Open Data — Most recently updated",
-  "generated": "2026-12-19T14:57:31+00:00",
+  "generated": "2026-12-20T15:13:24+00:00",
   "items": [
     {
-      "id": "9jgj-bmct",
-      "name": "DOHMH Indoor Environmental Complaints",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-12-19T14:54:53.000Z",
-      "created": "2018-01-24T21:17:57.000Z",
-      "views": 28231,
-      "url": "https://data.cityofnewyork.us/d/9jgj-bmct"
+      "id": "ygpa-z7cr",
+      "name": "Housing Maintenance Code Complaints and Problems",
+      "category": "Housing & Development",
+      "agency": "Department of Housing Preservation and Development (HPD)",
+      "updated": "2026-12-20T15:09:00.000Z",
+      "created": "2022-11-04T14:00:24.000Z",
+      "views": 1013065,
+      "url": "https://data.cityofnewyork.us/d/ygpa-z7cr"
+    },
+    {
+      "id": "2fir-qns4",
+      "name": "Civilian Complaint Review Board: Police Officers",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-20T15:08:36.000Z",
+      "created": "2022-06-06T16:15:01.000Z",
+      "views": 20135,
+      "url": "https://data.cityofnewyork.us/d/2fir-qns4"
+    },
+    {
+      "id": "6xgr-kwjq",
+      "name": "Civilian Complaint Review Board: Allegations Against Police Officers",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-20T15:08:11.000Z",
+      "created": "2022-06-06T16:01:09.000Z",
+      "views": 15380,
+      "url": "https://data.cityofnewyork.us/d/6xgr-kwjq"
+    },
+    {
+      "id": "2mby-ccnw",
+      "name": "Civilian Complaint Review Board: Complaints Against Police Officers",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-20T15:03:34.000Z",
+      "created": "2022-06-06T15:34:16.000Z",
+      "views": 14894,
+      "url": "https://data.cityofnewyork.us/d/2mby-ccnw"
+    },
+    {
+      "id": "keep-pkmh",
+      "name": "Civilian Complaint Review Board: Penalties",
+      "category": "Public Safety",
+      "agency": "Civilian Complaint Review Board (CCRB)",
+      "updated": "2026-12-20T15:03:01.000Z",
+      "created": "2022-06-06T16:10:10.000Z",
+      "views": 7001,
+      "url": "https://data.cityofnewyork.us/d/keep-pkmh"
     },
     {
       "id": "t3jq-9nkf",
       "name": "NYC Agencies and Governance Organizations",
       "category": "Government Operations",
       "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-19T14:45:08.000Z",
+      "updated": "2026-12-20T15:00:09.000Z",
       "created": "2025-09-05T13:06:28.000Z",
-      "views": 9307,
+      "views": 9325,
       "url": "https://data.cityofnewyork.us/d/t3jq-9nkf"
+    },
+    {
+      "id": "9jgj-bmct",
+      "name": "DOHMH Indoor Environmental Complaints",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-12-20T14:46:52.000Z",
+      "created": "2018-01-24T21:17:57.000Z",
+      "views": 28243,
+      "url": "https://data.cityofnewyork.us/d/9jgj-bmct"
     },
     {
       "id": "cwy2-px8b",
       "name": "Local Law 8 of 2020 – Complaints of Illegal Parking of Vehicles Operated on Behalf of the City",
       "category": "Government Operations",
       "agency": "311",
-      "updated": "2026-12-19T14:35:18.000Z",
+      "updated": "2026-12-20T14:44:35.000Z",
       "created": "2020-04-10T17:24:14.000Z",
-      "views": 5457,
+      "views": 5459,
       "url": "https://data.cityofnewyork.us/d/cwy2-px8b"
-    },
-    {
-      "id": "rfu7-paqe",
-      "name": "Deed Restriction Database",
-      "category": "Government Operations",
-      "agency": "No agency listed",
-      "updated": "2026-12-19T14:30:49.000Z",
-      "created": "2017-11-13T15:42:13.000Z",
-      "views": 22913,
-      "url": "https://data.cityofnewyork.us/d/rfu7-paqe"
     },
     {
       "id": "h9gi-nx95",
       "name": "Motor Vehicle Collisions - Crashes",
       "category": "Public Safety",
       "agency": "Police Department (NYPD)",
-      "updated": "2026-12-19T14:27:09.000Z",
+      "updated": "2026-12-20T14:26:37.000Z",
       "created": "2014-04-28T16:41:44.000Z",
-      "views": 1008842,
+      "views": 1009945,
       "url": "https://data.cityofnewyork.us/d/h9gi-nx95"
+    },
+    {
+      "id": "rfu7-paqe",
+      "name": "Deed Restriction Database",
+      "category": "Government Operations",
+      "agency": "No agency listed",
+      "updated": "2026-12-20T14:24:42.000Z",
+      "created": "2017-11-13T15:42:13.000Z",
+      "views": 22936,
+      "url": "https://data.cityofnewyork.us/d/rfu7-paqe"
     },
     {
       "id": "vqnn-g6ta",
       "name": "Office of the Parks Commissioner Correspondence",
       "category": "Recreation",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-19T14:04:08.000Z",
+      "updated": "2026-12-20T14:03:56.000Z",
       "created": "2026-05-05T17:30:13.000Z",
-      "views": 275,
+      "views": 281,
       "url": "https://data.cityofnewyork.us/d/vqnn-g6ta"
     },
     {
@@ -67,9 +117,9 @@
       "name": "NYC Parks Public Events – Upcoming 14 Days",
       "category": "Recreation",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-19T14:03:27.000Z",
+      "updated": "2026-12-20T14:02:51.000Z",
       "created": "2026-05-01T15:39:44.000Z",
-      "views": 9910,
+      "views": 9955,
       "url": "https://data.cityofnewyork.us/d/w3wp-dpdi"
     },
     {
@@ -77,9 +127,9 @@
       "name": "NYC Parks Volunteer Group Directory",
       "category": "Environment",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-19T14:03:04.000Z",
+      "updated": "2026-12-20T14:02:26.000Z",
       "created": "2026-04-08T14:36:45.000Z",
-      "views": 391,
+      "views": 400,
       "url": "https://data.cityofnewyork.us/d/cjw9-h5zw"
     },
     {
@@ -87,9 +137,9 @@
       "name": "Greenbelt Native Plant Center Inventory",
       "category": "Government Operations",
       "agency": "No agency listed",
-      "updated": "2026-12-19T14:02:29.000Z",
+      "updated": "2026-12-20T14:01:50.000Z",
       "created": "2021-07-23T20:16:35.000Z",
-      "views": 2564,
+      "views": 2567,
       "url": "https://data.cityofnewyork.us/d/kz4v-8ai2"
     },
     {
@@ -97,9 +147,9 @@
       "name": "Capital Project Tracker",
       "category": "Recreation",
       "agency": "Department of Parks and Recreation (DPR)",
-      "updated": "2026-12-19T14:00:56.000Z",
+      "updated": "2026-12-20T14:00:57.000Z",
       "created": "2019-11-14T14:48:59.000Z",
-      "views": 9127,
+      "views": 9152,
       "url": "https://data.cityofnewyork.us/d/4hcv-tc5r"
     },
     {
@@ -107,9 +157,9 @@
       "name": "Medallion Taxi Initial Inspection Schedule",
       "category": "Transportation",
       "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-12-19T14:00:37.000Z",
+      "updated": "2026-12-20T14:00:40.000Z",
       "created": "2019-09-12T19:28:07.000Z",
-      "views": 24425,
+      "views": 24442,
       "url": "https://data.cityofnewyork.us/d/sp7n-275u"
     },
     {
@@ -117,29 +167,19 @@
       "name": "Housing Maintenance Code Violations NYCHA properties",
       "category": "Housing & Development",
       "agency": "Department of Housing Preservation and Development (HPD)",
-      "updated": "2026-12-19T14:00:27.000Z",
+      "updated": "2026-12-20T14:00:28.000Z",
       "created": "2025-07-16T16:39:27.000Z",
-      "views": 9663,
+      "views": 9682,
       "url": "https://data.cityofnewyork.us/d/im9z-53hg"
-    },
-    {
-      "id": "fpeh-f7ci",
-      "name": "Dining Out NYC Locations",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T13:30:48.000Z",
-      "created": "2025-05-14T18:21:48.000Z",
-      "views": 11182,
-      "url": "https://data.cityofnewyork.us/d/fpeh-f7ci"
     },
     {
       "id": "dg92-zbpx",
       "name": "City Record Online",
       "category": "Procurement & Contracts",
       "agency": "Department of Citywide Administrative Services (DCAS)",
-      "updated": "2026-12-19T13:29:54.000Z",
+      "updated": "2026-12-20T13:47:21.000Z",
       "created": "2015-04-15T16:29:36.000Z",
-      "views": 379039,
+      "views": 379196,
       "url": "https://data.cityofnewyork.us/d/dg92-zbpx"
     },
     {
@@ -147,9 +187,9 @@
       "name": "Recent Contract Awards",
       "category": "Procurement & Contracts",
       "agency": "Department of Citywide Administrative Services (DCAS)",
-      "updated": "2026-12-19T13:29:54.000Z",
+      "updated": "2026-12-20T13:47:21.000Z",
       "created": "2015-12-29T21:50:15.000Z",
-      "views": 124697,
+      "views": 124759,
       "url": "https://data.cityofnewyork.us/d/qyyg-4tf5"
     },
     {
@@ -157,19 +197,29 @@
       "name": "Current Solicitations",
       "category": "Procurement & Contracts",
       "agency": "Department of Citywide Administrative Services (DCAS)",
-      "updated": "2026-12-19T13:29:54.000Z",
+      "updated": "2026-12-20T13:47:21.000Z",
       "created": "2015-12-29T21:47:53.000Z",
-      "views": 44548,
+      "views": 44583,
       "url": "https://data.cityofnewyork.us/d/3khw-qi8f"
+    },
+    {
+      "id": "fpeh-f7ci",
+      "name": "Dining Out NYC Locations",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-12-20T13:30:48.000Z",
+      "created": "2025-05-14T18:21:48.000Z",
+      "views": 11255,
+      "url": "https://data.cityofnewyork.us/d/fpeh-f7ci"
     },
     {
       "id": "ct66-47at",
       "name": "Bicycle and Pedestrian Counts",
       "category": "Transportation",
       "agency": "No agency listed",
-      "updated": "2026-12-19T13:10:31.000Z",
+      "updated": "2026-12-20T13:10:07.000Z",
       "created": "2025-12-30T18:46:52.000Z",
-      "views": 6929,
+      "views": 6956,
       "url": "https://data.cityofnewyork.us/d/ct66-47at"
     },
     {
@@ -177,9 +227,9 @@
       "name": "Bicycle and Pedestrian Count Sensors",
       "category": "Transportation",
       "agency": "No agency listed",
-      "updated": "2026-12-19T13:00:15.000Z",
+      "updated": "2026-12-20T13:00:12.000Z",
       "created": "2025-12-26T22:14:25.000Z",
-      "views": 2936,
+      "views": 2951,
       "url": "https://data.cityofnewyork.us/d/6up2-gnw8"
     },
     {
@@ -187,49 +237,39 @@
       "name": "Evictions",
       "category": "Government Operations",
       "agency": "Department of Investigation (DOI)",
-      "updated": "2026-12-19T12:46:37.000Z",
+      "updated": "2026-12-20T12:44:37.000Z",
       "created": "2016-08-01T20:09:44.000Z",
-      "views": 270407,
+      "views": 270549,
       "url": "https://data.cityofnewyork.us/d/6z8x-wfk4"
-    },
-    {
-      "id": "ge3f-inui",
-      "name": "Bridge Hold Location Stipulations",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T12:01:21.000Z",
-      "created": "2018-10-11T15:36:26.000Z",
-      "views": 2418,
-      "url": "https://data.cityofnewyork.us/d/ge3f-inui"
-    },
-    {
-      "id": "ez4e-fazm",
-      "name": "Bus Breakdown and Delays",
-      "category": "Transportation",
-      "agency": "Department of Education (DOE)",
-      "updated": "2026-12-19T11:43:07.000Z",
-      "created": "2015-09-30T17:08:23.000Z",
-      "views": 57426,
-      "url": "https://data.cityofnewyork.us/d/ez4e-fazm"
     },
     {
       "id": "cj3v-xdpd",
       "name": "Street Construction Permits - Related Agency",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T11:37:18.000Z",
+      "updated": "2026-12-20T12:17:06.000Z",
       "created": "2018-12-27T17:42:24.000Z",
-      "views": 4518,
+      "views": 4527,
       "url": "https://data.cityofnewyork.us/d/cj3v-xdpd"
+    },
+    {
+      "id": "ge3f-inui",
+      "name": "Bridge Hold Location Stipulations",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-12-20T12:00:33.000Z",
+      "created": "2018-10-11T15:36:26.000Z",
+      "views": 2419,
+      "url": "https://data.cityofnewyork.us/d/ge3f-inui"
     },
     {
       "id": "hcv3-zacv",
       "name": "Street Construction Permits - Cranes",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T11:35:39.000Z",
+      "updated": "2026-12-20T12:00:28.000Z",
       "created": "2018-12-18T19:22:11.000Z",
-      "views": 5681,
+      "views": 5689,
       "url": "https://data.cityofnewyork.us/d/hcv3-zacv"
     },
     {
@@ -237,89 +277,29 @@
       "name": "Street Construction Permits - Fee",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T11:35:16.000Z",
+      "updated": "2026-12-20T11:59:46.000Z",
       "created": "2018-12-18T19:58:58.000Z",
-      "views": 6207,
+      "views": 6211,
       "url": "https://data.cityofnewyork.us/d/9fnm-j6if"
     },
     {
-      "id": "2kdb-mfqb",
-      "name": "DSNY Garages (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:22:42.000Z",
-      "created": "2020-07-23T20:32:15.000Z",
-      "views": 12482,
-      "url": "https://data.cityofnewyork.us/d/2kdb-mfqb"
-    },
-    {
-      "id": "xw3j-2yxf",
-      "name": "DSNY Garages",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:22:42.000Z",
-      "created": "2020-07-23T15:06:34.000Z",
-      "views": 7489,
-      "url": "https://data.cityofnewyork.us/d/xw3j-2yxf"
-    },
-    {
-      "id": "edk2-vkjh",
-      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:17:30.000Z",
-      "created": "2019-10-21T17:36:57.000Z",
-      "views": 6193,
-      "url": "https://data.cityofnewyork.us/d/edk2-vkjh"
-    },
-    {
-      "id": "g9pi-q9mx",
-      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:17:30.000Z",
-      "created": "2019-10-21T18:21:44.000Z",
-      "views": 2759,
-      "url": "https://data.cityofnewyork.us/d/g9pi-q9mx"
-    },
-    {
-      "id": "242c-ru4i",
-      "name": "DSNY Special Waste Drop-off Sites",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:15:34.000Z",
-      "created": "2020-07-24T02:27:10.000Z",
-      "views": 8833,
-      "url": "https://data.cityofnewyork.us/d/242c-ru4i"
-    },
-    {
-      "id": "68qr-38va",
-      "name": "Special Waste Drop-Off Sites (Map)",
-      "category": "Environment",
-      "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:15:34.000Z",
-      "created": "2020-07-24T03:14:11.000Z",
-      "views": 4060,
-      "url": "https://data.cityofnewyork.us/d/68qr-38va"
-    },
-    {
-      "id": "gsgx-6efw",
-      "name": "Street Construction Permits - Stipulations (2020 - Present)",
+      "id": "ez4e-fazm",
+      "name": "Bus Breakdown and Delays",
       "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T11:11:56.000Z",
-      "created": "2018-12-19T19:33:11.000Z",
-      "views": 6684,
-      "url": "https://data.cityofnewyork.us/d/gsgx-6efw"
+      "agency": "Department of Education (DOE)",
+      "updated": "2026-12-20T11:42:57.000Z",
+      "created": "2015-09-30T17:08:23.000Z",
+      "views": 57491,
+      "url": "https://data.cityofnewyork.us/d/ez4e-fazm"
     },
     {
       "id": "wshr-5vic",
       "name": "Electronics Drop Off Locations in NYC",
       "category": "Environment",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:11:43.000Z",
+      "updated": "2026-12-20T11:07:38.000Z",
       "created": "2019-10-21T15:58:03.000Z",
-      "views": 22087,
+      "views": 22112,
       "url": "https://data.cityofnewyork.us/d/wshr-5vic"
     },
     {
@@ -327,39 +307,19 @@
       "name": "Electronics Drop Off Locations in NYC (Map)",
       "category": "Environment",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:11:43.000Z",
+      "updated": "2026-12-20T11:07:38.000Z",
       "created": "2019-10-21T16:45:10.000Z",
-      "views": 9995,
+      "views": 10000,
       "url": "https://data.cityofnewyork.us/d/9wzr-uhik"
-    },
-    {
-      "id": "p32s-yqxq",
-      "name": "Historical Driver Application Status",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-12-19T11:03:32.000Z",
-      "created": "2016-06-16T18:07:19.000Z",
-      "views": 21357,
-      "url": "https://data.cityofnewyork.us/d/p32s-yqxq"
-    },
-    {
-      "id": "dpec-ucu7",
-      "name": "TLC New Driver Application Status",
-      "category": "Transportation",
-      "agency": "Taxi and Limousine Commission (TLC)",
-      "updated": "2026-12-19T11:03:28.000Z",
-      "created": "2016-05-17T18:43:43.000Z",
-      "views": 1764941,
-      "url": "https://data.cityofnewyork.us/d/dpec-ucu7"
     },
     {
       "id": "a7bv-5698",
       "name": "DSNY Commercial Waste Zones (Map)",
       "category": "Procurement & Contracts",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:03:06.000Z",
+      "updated": "2026-12-20T11:07:26.000Z",
       "created": "2020-07-28T19:08:15.000Z",
-      "views": 11661,
+      "views": 11666,
       "url": "https://data.cityofnewyork.us/d/a7bv-5698"
     },
     {
@@ -367,29 +327,109 @@
       "name": "DSNY Commercial Waste Zones",
       "category": "Procurement & Contracts",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T11:03:06.000Z",
+      "updated": "2026-12-20T11:07:26.000Z",
       "created": "2020-07-28T18:57:33.000Z",
-      "views": 8410,
+      "views": 8419,
       "url": "https://data.cityofnewyork.us/d/8ev8-jjxq"
+    },
+    {
+      "id": "gsgx-6efw",
+      "name": "Street Construction Permits - Stipulations (2020 - Present)",
+      "category": "Transportation",
+      "agency": "Department of Transportation (DOT)",
+      "updated": "2026-12-20T11:06:39.000Z",
+      "created": "2018-12-19T19:33:11.000Z",
+      "views": 6694,
+      "url": "https://data.cityofnewyork.us/d/gsgx-6efw"
     },
     {
       "id": "nfid-uabd",
       "name": "Parking Regulation Locations and Signs",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T11:02:16.000Z",
+      "updated": "2026-12-20T11:05:17.000Z",
       "created": "2022-03-14T13:52:58.000Z",
-      "views": 37216,
+      "views": 37293,
       "url": "https://data.cityofnewyork.us/d/nfid-uabd"
+    },
+    {
+      "id": "edk2-vkjh",
+      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-20T11:04:56.000Z",
+      "created": "2019-10-21T17:36:57.000Z",
+      "views": 6203,
+      "url": "https://data.cityofnewyork.us/d/edk2-vkjh"
+    },
+    {
+      "id": "g9pi-q9mx",
+      "name": "Pharmaceutical and Syringe Drop-Off Locations in NYC (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-20T11:04:56.000Z",
+      "created": "2019-10-21T18:21:44.000Z",
+      "views": 2766,
+      "url": "https://data.cityofnewyork.us/d/g9pi-q9mx"
+    },
+    {
+      "id": "2kdb-mfqb",
+      "name": "DSNY Garages (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-20T11:01:35.000Z",
+      "created": "2020-07-23T20:32:15.000Z",
+      "views": 12506,
+      "url": "https://data.cityofnewyork.us/d/2kdb-mfqb"
+    },
+    {
+      "id": "242c-ru4i",
+      "name": "DSNY Special Waste Drop-off Sites",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-20T11:01:35.000Z",
+      "created": "2020-07-24T02:27:10.000Z",
+      "views": 8855,
+      "url": "https://data.cityofnewyork.us/d/242c-ru4i"
+    },
+    {
+      "id": "xw3j-2yxf",
+      "name": "DSNY Garages",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-20T11:01:35.000Z",
+      "created": "2020-07-23T15:06:34.000Z",
+      "views": 7510,
+      "url": "https://data.cityofnewyork.us/d/xw3j-2yxf"
+    },
+    {
+      "id": "68qr-38va",
+      "name": "Special Waste Drop-Off Sites (Map)",
+      "category": "Environment",
+      "agency": "Department of Sanitation (DSNY)",
+      "updated": "2026-12-20T11:01:35.000Z",
+      "created": "2020-07-24T03:14:11.000Z",
+      "views": 4064,
+      "url": "https://data.cityofnewyork.us/d/68qr-38va"
+    },
+    {
+      "id": "p937-wjvj",
+      "name": "Rodent Inspection",
+      "category": "Health",
+      "agency": "Department of Health and Mental Hygiene (DOHMH)",
+      "updated": "2026-12-20T10:46:25.000Z",
+      "created": "2015-11-23T16:34:42.000Z",
+      "views": 90926,
+      "url": "https://data.cityofnewyork.us/d/p937-wjvj"
     },
     {
       "id": "gkgs-za6m",
       "name": "DSNY DonateNYC Directory",
       "category": "Environment",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T10:34:30.000Z",
+      "updated": "2026-12-20T10:37:38.000Z",
       "created": "2020-08-20T19:05:54.000Z",
-      "views": 8416,
+      "views": 8440,
       "url": "https://data.cityofnewyork.us/d/gkgs-za6m"
     },
     {
@@ -397,39 +437,19 @@
       "name": "DSNY DonateNYC Directory (Map)",
       "category": "Environment",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-19T10:34:30.000Z",
+      "updated": "2026-12-20T10:37:38.000Z",
       "created": "2020-08-20T19:53:04.000Z",
-      "views": 2469,
+      "views": 2477,
       "url": "https://data.cityofnewyork.us/d/qtrb-nhaa"
-    },
-    {
-      "id": "p937-wjvj",
-      "name": "Rodent Inspection",
-      "category": "Health",
-      "agency": "Department of Health and Mental Hygiene (DOHMH)",
-      "updated": "2026-12-19T10:27:01.000Z",
-      "created": "2015-11-23T16:34:42.000Z",
-      "views": 89818,
-      "url": "https://data.cityofnewyork.us/d/p937-wjvj"
-    },
-    {
-      "id": "nc67-uf89",
-      "name": "Open Parking and Camera Violations",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-19T10:23:32.000Z",
-      "created": "2016-01-04T16:08:38.000Z",
-      "views": 376604,
-      "url": "https://data.cityofnewyork.us/d/nc67-uf89"
     },
     {
       "id": "i2y3-sx2e",
       "name": "Curb Metal Protruding Data",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T09:00:16.000Z",
+      "updated": "2026-12-20T09:00:39.000Z",
       "created": "2019-12-23T15:26:46.000Z",
-      "views": 2397,
+      "views": 2398,
       "url": "https://data.cityofnewyork.us/d/i2y3-sx2e"
     },
     {
@@ -437,9 +457,9 @@
       "name": "EZ Pass Readers 2026",
       "category": "Transportation",
       "agency": "No agency listed",
-      "updated": "2026-12-19T08:07:38.000Z",
+      "updated": "2026-12-20T08:09:50.000Z",
       "created": "2026-09-24T20:37:46.000Z",
-      "views": 8851,
+      "views": 8862,
       "url": "https://data.cityofnewyork.us/d/6a2s-2t65"
     },
     {
@@ -447,29 +467,19 @@
       "name": "Commissioner's Correspondence",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T07:43:32.000Z",
+      "updated": "2026-12-20T07:51:23.000Z",
       "created": "2018-10-10T20:06:16.000Z",
-      "views": 5404,
+      "views": 5406,
       "url": "https://data.cityofnewyork.us/d/b4mf-rg6h"
-    },
-    {
-      "id": "9n6h-pt9g",
-      "name": "Speed Reducer Tracking System (SRTS)",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T07:00:36.000Z",
-      "created": "2019-12-20T17:22:04.000Z",
-      "views": 6998,
-      "url": "https://data.cityofnewyork.us/d/9n6h-pt9g"
     },
     {
       "id": "i642-2fxq",
       "name": "Sidewalk Management Database - Lot Info",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T05:05:06.000Z",
+      "updated": "2026-12-20T05:05:20.000Z",
       "created": "2025-01-17T18:56:43.000Z",
-      "views": 3333,
+      "views": 3340,
       "url": "https://data.cityofnewyork.us/d/i642-2fxq"
     },
     {
@@ -477,9 +487,9 @@
       "name": "Sidewalk Management Database - Violations",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T05:04:32.000Z",
+      "updated": "2026-12-20T05:03:11.000Z",
       "created": "2023-09-28T18:55:03.000Z",
-      "views": 36742,
+      "views": 36794,
       "url": "https://data.cityofnewyork.us/d/6kbp-uz6m"
     },
     {
@@ -487,20 +497,10 @@
       "name": "Sidewalk Management Database - Inspection",
       "category": "Transportation",
       "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T05:02:47.000Z",
+      "updated": "2026-12-20T05:02:43.000Z",
       "created": "2023-09-28T14:03:06.000Z",
-      "views": 5861,
+      "views": 5868,
       "url": "https://data.cityofnewyork.us/d/dntt-gqwq"
-    },
-    {
-      "id": "gx72-kirf",
-      "name": "Sidewalk Management Database - ReInspection",
-      "category": "Transportation",
-      "agency": "Department of Transportation (DOT)",
-      "updated": "2026-12-19T05:01:40.000Z",
-      "created": "2023-09-28T17:57:24.000Z",
-      "views": 1883,
-      "url": "https://data.cityofnewyork.us/d/gx72-kirf"
     }
   ]
 }
