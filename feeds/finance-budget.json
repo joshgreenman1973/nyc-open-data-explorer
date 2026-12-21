@@ -1,7 +1,77 @@
 {
   "title": "NYC Open Data — Finance & Budget (recently updated)",
-  "generated": "2026-12-20T15:13:24+00:00",
+  "generated": "2026-12-21T18:53:14+00:00",
   "items": [
+    {
+      "id": "95tx-snak",
+      "name": "Capital Projects Dashboard - Citywide Schedule History and Variance",
+      "category": "Finance & Budget",
+      "agency": "Mayor's Office of Operations (OPS)",
+      "updated": "2026-12-21T14:39:42.000Z",
+      "created": "2024-03-25T16:09:37.000Z",
+      "views": 3743,
+      "url": "https://data.cityofnewyork.us/d/95tx-snak"
+    },
+    {
+      "id": "qj5n-h5qp",
+      "name": "Capital Projects Dashboard - Citywide Budget Spend History and Variance",
+      "category": "Finance & Budget",
+      "agency": "Mayor's Office of Operations (OPS)",
+      "updated": "2026-12-21T14:29:08.000Z",
+      "created": "2024-03-25T16:33:23.000Z",
+      "views": 3889,
+      "url": "https://data.cityofnewyork.us/d/qj5n-h5qp"
+    },
+    {
+      "id": "gyhf-rsr3",
+      "name": "Capital Projects Dashboard - Citywide Budget and Spend by Fiscal Year",
+      "category": "Finance & Budget",
+      "agency": "Mayor's Office of Operations (OPS)",
+      "updated": "2026-12-21T14:24:26.000Z",
+      "created": "2023-12-18T19:32:30.000Z",
+      "views": 5535,
+      "url": "https://data.cityofnewyork.us/d/gyhf-rsr3"
+    },
+    {
+      "id": "fb86-vt7u",
+      "name": "Capital Projects Dashboard - Citywide Budget and Schedule",
+      "category": "Finance & Budget",
+      "agency": "Mayor's Office of Operations (OPS)",
+      "updated": "2026-12-21T14:22:05.000Z",
+      "created": "2023-12-18T19:18:45.000Z",
+      "views": 11152,
+      "url": "https://data.cityofnewyork.us/d/fb86-vt7u"
+    },
+    {
+      "id": "vx8i-nprf",
+      "name": "Civil Service List (Active)",
+      "category": "Finance & Budget",
+      "agency": "Department of Citywide Administrative Services (DCAS)",
+      "updated": "2026-12-21T14:12:21.000Z",
+      "created": "2016-06-14T21:12:15.000Z",
+      "views": 3683797,
+      "url": "https://data.cityofnewyork.us/d/vx8i-nprf"
+    },
+    {
+      "id": "a9md-ynri",
+      "name": "Civil Service List Certification",
+      "category": "Finance & Budget",
+      "agency": "Department of Citywide Administrative Services (DCAS)",
+      "updated": "2026-12-21T14:05:44.000Z",
+      "created": "2016-11-16T19:24:56.000Z",
+      "views": 1139982,
+      "url": "https://data.cityofnewyork.us/d/a9md-ynri"
+    },
+    {
+      "id": "qmh3-uvgq",
+      "name": "DOF Scofftow Case Information",
+      "category": "Finance & Budget",
+      "agency": "Department of Finance (DOF)",
+      "updated": "2026-12-21T13:18:39.000Z",
+      "created": "2018-12-12T21:07:57.000Z",
+      "views": 8662,
+      "url": "https://data.cityofnewyork.us/d/qmh3-uvgq"
+    },
     {
       "id": "nc67-uf89",
       "name": "Open Parking and Camera Violations",
@@ -9,18 +79,8 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-20T03:05:02.000Z",
       "created": "2016-01-04T16:08:38.000Z",
-      "views": 376701,
+      "views": 376843,
       "url": "https://data.cityofnewyork.us/d/nc67-uf89"
-    },
-    {
-      "id": "mdcw-n682",
-      "name": "Greenbook",
-      "category": "Finance & Budget",
-      "agency": "Department of Citywide Administrative Services (DCAS)",
-      "updated": "2026-12-18T20:48:25.000Z",
-      "created": "2015-04-27T21:26:31.000Z",
-      "views": 69066,
-      "url": "https://data.cityofnewyork.us/d/mdcw-n682"
     },
     {
       "id": "5hjv-bjbv",
@@ -29,18 +89,8 @@
       "agency": "Mayor's Office of Management & Budgets (OMB)",
       "updated": "2026-12-18T16:42:53.000Z",
       "created": "2018-07-12T21:16:04.000Z",
-      "views": 9492,
+      "views": 9513,
       "url": "https://data.cityofnewyork.us/d/5hjv-bjbv"
-    },
-    {
-      "id": "a9md-ynri",
-      "name": "Civil Service List Certification",
-      "category": "Finance & Budget",
-      "agency": "Department of Citywide Administrative Services (DCAS)",
-      "updated": "2026-12-18T14:12:18.000Z",
-      "created": "2016-11-16T19:24:56.000Z",
-      "views": 1139703,
-      "url": "https://data.cityofnewyork.us/d/a9md-ynri"
     },
     {
       "id": "x4w5-m7uh",
@@ -49,7 +99,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T21:13:05.000Z",
       "created": "2024-07-01T17:54:09.000Z",
-      "views": 1555,
+      "views": 1559,
       "url": "https://data.cityofnewyork.us/d/x4w5-m7uh"
     },
     {
@@ -59,7 +109,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:50:11.000Z",
       "created": "2024-07-02T14:57:46.000Z",
-      "views": 1772,
+      "views": 1778,
       "url": "https://data.cityofnewyork.us/d/xrxs-qn95"
     },
     {
@@ -69,7 +119,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:38:36.000Z",
       "created": "2025-12-19T16:41:38.000Z",
-      "views": 6718,
+      "views": 6743,
       "url": "https://data.cityofnewyork.us/d/rixx-fc37"
     },
     {
@@ -79,7 +129,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:28:43.000Z",
       "created": "2023-12-27T20:09:43.000Z",
-      "views": 857,
+      "views": 861,
       "url": "https://data.cityofnewyork.us/d/7f4s-uwi7"
     },
     {
@@ -89,7 +139,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:28:36.000Z",
       "created": "2023-12-27T19:51:44.000Z",
-      "views": 803,
+      "views": 804,
       "url": "https://data.cityofnewyork.us/d/ups9-zwkm"
     },
     {
@@ -99,7 +149,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:23:16.000Z",
       "created": "2021-03-08T13:26:49.000Z",
-      "views": 938,
+      "views": 940,
       "url": "https://data.cityofnewyork.us/d/cgcg-w2ys"
     },
     {
@@ -109,7 +159,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:19:50.000Z",
       "created": "2021-03-08T13:19:29.000Z",
-      "views": 1044,
+      "views": 1053,
       "url": "https://data.cityofnewyork.us/d/kgzj-pjna"
     },
     {
@@ -119,7 +169,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:18:30.000Z",
       "created": "2021-03-08T13:12:55.000Z",
-      "views": 1034,
+      "views": 1035,
       "url": "https://data.cityofnewyork.us/d/yqhh-93zq"
     },
     {
@@ -129,7 +179,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:15:32.000Z",
       "created": "2021-02-16T00:34:49.000Z",
-      "views": 1336,
+      "views": 1339,
       "url": "https://data.cityofnewyork.us/d/tcwb-nry3"
     },
     {
@@ -139,7 +189,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:08:58.000Z",
       "created": "2021-02-26T17:49:49.000Z",
-      "views": 2391,
+      "views": 2404,
       "url": "https://data.cityofnewyork.us/d/m3tj-a2pb"
     },
     {
@@ -149,7 +199,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T20:02:46.000Z",
       "created": "2021-03-04T03:32:29.000Z",
-      "views": 1836,
+      "views": 1840,
       "url": "https://data.cityofnewyork.us/d/u69g-mvrb"
     },
     {
@@ -159,7 +209,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T19:58:55.000Z",
       "created": "2021-02-16T01:00:17.000Z",
-      "views": 2829,
+      "views": 2841,
       "url": "https://data.cityofnewyork.us/d/qxzj-vkn2"
     },
     {
@@ -169,7 +219,7 @@
       "agency": "Campaign Finance Board (CFB)",
       "updated": "2026-12-17T19:38:53.000Z",
       "created": "2021-02-16T00:52:16.000Z",
-      "views": 5111,
+      "views": 5139,
       "url": "https://data.cityofnewyork.us/d/rjkp-yttg"
     },
     {
@@ -179,8 +229,18 @@
       "agency": "City Council (NYCC)",
       "updated": "2026-12-15T21:58:34.000Z",
       "created": "2024-12-12T16:46:43.000Z",
-      "views": 3003,
+      "views": 3011,
       "url": "https://data.cityofnewyork.us/d/t474-a92g"
+    },
+    {
+      "id": "kpav-sd4t",
+      "name": "Jobs NYC Postings",
+      "category": "Finance & Budget",
+      "agency": "Department of Citywide Administrative Services (DCAS)",
+      "updated": "2026-12-15T20:01:15.000Z",
+      "created": "2013-04-18T17:40:16.000Z",
+      "views": 173041,
+      "url": "https://data.cityofnewyork.us/d/kpav-sd4t"
     },
     {
       "id": "pvqr-7yc4",
@@ -189,18 +249,8 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-15T19:59:51.000Z",
       "created": "2016-07-22T19:06:16.000Z",
-      "views": 152730,
+      "views": 152812,
       "url": "https://data.cityofnewyork.us/d/pvqr-7yc4"
-    },
-    {
-      "id": "qmh3-uvgq",
-      "name": "DOF Scofftow Case Information",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-14T13:11:39.000Z",
-      "created": "2018-12-12T21:07:57.000Z",
-      "views": 8645,
-      "url": "https://data.cityofnewyork.us/d/qmh3-uvgq"
     },
     {
       "id": "7zb8-7bpk",
@@ -209,7 +259,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-11T19:26:10.000Z",
       "created": "2015-12-29T19:36:31.000Z",
-      "views": 54498,
+      "views": 54597,
       "url": "https://data.cityofnewyork.us/d/7zb8-7bpk"
     },
     {
@@ -219,7 +269,7 @@
       "agency": "Mayor's Office of Management and Budget (OMB)",
       "updated": "2026-12-10T17:22:09.000Z",
       "created": "2020-10-07T16:22:24.000Z",
-      "views": 2020,
+      "views": 2028,
       "url": "https://data.cityofnewyork.us/d/fpfg-qx2w"
     },
     {
@@ -229,7 +279,7 @@
       "agency": "Mayor's Office of Management and Budget (OMB)",
       "updated": "2026-12-10T17:22:02.000Z",
       "created": "2020-10-07T16:14:33.000Z",
-      "views": 2718,
+      "views": 2727,
       "url": "https://data.cityofnewyork.us/d/g2t5-u7v8"
     },
     {
@@ -239,7 +289,7 @@
       "agency": "Mayor's Office of Management and Budget (OMB)",
       "updated": "2026-12-10T17:21:55.000Z",
       "created": "2020-10-07T15:49:21.000Z",
-      "views": 1574,
+      "views": 1579,
       "url": "https://data.cityofnewyork.us/d/nhtw-fjuj"
     },
     {
@@ -249,7 +299,7 @@
       "agency": "Mayor's Office of Management and Budget (OMB)",
       "updated": "2026-12-10T17:21:47.000Z",
       "created": "2020-10-07T15:35:36.000Z",
-      "views": 1535,
+      "views": 1536,
       "url": "https://data.cityofnewyork.us/d/hjjq-k984"
     },
     {
@@ -259,7 +309,7 @@
       "agency": "Mayor's Office of Management and Budget (OMB)",
       "updated": "2026-12-10T17:21:36.000Z",
       "created": "2020-10-07T15:26:30.000Z",
-      "views": 2744,
+      "views": 2747,
       "url": "https://data.cityofnewyork.us/d/4ubz-8kkx"
     },
     {
@@ -269,7 +319,7 @@
       "agency": "Mayor's Office of Management and Budget (OMB)",
       "updated": "2026-12-10T17:21:26.000Z",
       "created": "2020-10-06T14:42:39.000Z",
-      "views": 1506,
+      "views": 1508,
       "url": "https://data.cityofnewyork.us/d/4xfc-mzbg"
     },
     {
@@ -279,7 +329,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:57:45.000Z",
       "created": "2013-09-23T13:14:55.000Z",
-      "views": 27789,
+      "views": 27801,
       "url": "https://data.cityofnewyork.us/d/uqqa-hym2"
     },
     {
@@ -289,7 +339,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:56:55.000Z",
       "created": "2013-09-23T13:02:32.000Z",
-      "views": 24069,
+      "views": 24086,
       "url": "https://data.cityofnewyork.us/d/nbbg-wtuz"
     },
     {
@@ -299,7 +349,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:54:35.000Z",
       "created": "2013-09-23T13:03:37.000Z",
-      "views": 28081,
+      "views": 28102,
       "url": "https://data.cityofnewyork.us/d/sv7x-dduq"
     },
     {
@@ -309,7 +359,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:50:59.000Z",
       "created": "2013-09-23T12:44:48.000Z",
-      "views": 1987026,
+      "views": 1987420,
       "url": "https://data.cityofnewyork.us/d/bnx9-e6tj"
     },
     {
@@ -319,7 +369,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:48:51.000Z",
       "created": "2013-09-23T13:10:32.000Z",
-      "views": 10819,
+      "views": 10827,
       "url": "https://data.cityofnewyork.us/d/fuzi-5ks9"
     },
     {
@@ -329,7 +379,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:46:51.000Z",
       "created": "2013-09-23T13:13:30.000Z",
-      "views": 28742,
+      "views": 28752,
       "url": "https://data.cityofnewyork.us/d/6y3e-jcrc"
     },
     {
@@ -339,7 +389,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:45:28.000Z",
       "created": "2013-09-23T13:11:54.000Z",
-      "views": 27905,
+      "views": 27915,
       "url": "https://data.cityofnewyork.us/d/9p4w-7npp"
     },
     {
@@ -349,7 +399,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:43:58.000Z",
       "created": "2017-01-31T20:25:55.000Z",
-      "views": 23999,
+      "views": 24035,
       "url": "https://data.cityofnewyork.us/d/pwkr-dpni"
     },
     {
@@ -359,7 +409,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:39:42.000Z",
       "created": "2013-09-23T12:57:54.000Z",
-      "views": 96903,
+      "views": 97034,
       "url": "https://data.cityofnewyork.us/d/636b-3b5g"
     },
     {
@@ -369,7 +419,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-09T14:37:41.000Z",
       "created": "2013-09-23T12:55:27.000Z",
-      "views": 96963,
+      "views": 97116,
       "url": "https://data.cityofnewyork.us/d/8h5j-fqxa"
     },
     {
@@ -379,7 +429,7 @@
       "agency": "Office of Administrative Trials and Hearings (OATH)",
       "updated": "2026-12-05T14:00:44.000Z",
       "created": "2019-02-01T17:59:46.000Z",
-      "views": 13847,
+      "views": 13859,
       "url": "https://data.cityofnewyork.us/d/y3hw-z6bm"
     },
     {
@@ -389,7 +439,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-02T07:43:13.000Z",
       "created": "2024-10-16T20:29:39.000Z",
-      "views": 1746,
+      "views": 1753,
       "url": "https://data.cityofnewyork.us/d/sif6-3bej"
     },
     {
@@ -399,7 +449,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-02T07:43:13.000Z",
       "created": "2024-10-16T20:30:14.000Z",
-      "views": 1544,
+      "views": 1560,
       "url": "https://data.cityofnewyork.us/d/hbxj-x5sm"
     },
     {
@@ -409,7 +459,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-02T03:45:07.000Z",
       "created": "2024-10-16T19:54:20.000Z",
-      "views": 1945,
+      "views": 1946,
       "url": "https://data.cityofnewyork.us/d/dt48-h9kx"
     },
     {
@@ -419,7 +469,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-02T03:45:07.000Z",
       "created": "2024-10-16T19:54:16.000Z",
-      "views": 1832,
+      "views": 1835,
       "url": "https://data.cityofnewyork.us/d/akq4-haa2"
     },
     {
@@ -429,7 +479,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-01T15:53:44.000Z",
       "created": "2019-09-23T16:10:19.000Z",
-      "views": 7587,
+      "views": 7603,
       "url": "https://data.cityofnewyork.us/d/w5ea-ydu3"
     },
     {
@@ -439,7 +489,7 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-01T15:39:33.000Z",
       "created": "2021-05-12T13:07:45.000Z",
-      "views": 9999,
+      "views": 10006,
       "url": "https://data.cityofnewyork.us/d/x3n4-h56k"
     },
     {
@@ -449,58 +499,8 @@
       "agency": "Department of Finance (DOF)",
       "updated": "2026-12-01T15:09:29.000Z",
       "created": "2024-12-13T21:48:49.000Z",
-      "views": 2211,
+      "views": 2219,
       "url": "https://data.cityofnewyork.us/d/xsf7-3x9j"
-    },
-    {
-      "id": "p8u6-a6it",
-      "name": "Digital Tax Map: Condominiums",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-01T15:08:18.000Z",
-      "created": "2024-12-13T15:12:49.000Z",
-      "views": 5048,
-      "url": "https://data.cityofnewyork.us/d/p8u6-a6it"
-    },
-    {
-      "id": "eguu-7ie3",
-      "name": "Digital Tax Map: Condominium Units",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-01T15:07:32.000Z",
-      "created": "2024-12-13T17:17:18.000Z",
-      "views": 6224,
-      "url": "https://data.cityofnewyork.us/d/eguu-7ie3"
-    },
-    {
-      "id": "f264-qcv3",
-      "name": "Other Tobacco Products License",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-01T14:26:08.000Z",
-      "created": "2019-02-08T17:52:04.000Z",
-      "views": 5262,
-      "url": "https://data.cityofnewyork.us/d/f264-qcv3"
-    },
-    {
-      "id": "i38t-6if2",
-      "name": "TAX_LOT_POLYGON",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-01T14:18:12.000Z",
-      "created": "2024-10-16T20:04:47.000Z",
-      "views": 9522,
-      "url": "https://data.cityofnewyork.us/d/i38t-6if2"
-    },
-    {
-      "id": "7qs7-yv7y",
-      "name": "TAX_LOT_POLYGON",
-      "category": "Finance & Budget",
-      "agency": "Department of Finance (DOF)",
-      "updated": "2026-12-01T14:18:12.000Z",
-      "created": "2024-10-16T20:05:02.000Z",
-      "views": 3369,
-      "url": "https://data.cityofnewyork.us/d/7qs7-yv7y"
     }
   ]
 }

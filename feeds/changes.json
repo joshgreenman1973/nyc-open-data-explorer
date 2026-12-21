@@ -1,7 +1,22 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-20T15:13:24+00:00",
+ "generated": "2026-12-21T18:53:14+00:00",
  "items": [
+  {
+   "id": "5tgd-xk3z",
+   "name": "Hepatitis B & C Surveillance Registry",
+   "agency": "Department of Health and Mental Hygiene (DOHMH)",
+   "category": "Health",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/5tgd-xk3z",
+   "kind": "description_changed",
+   "date": "2026-12-21",
+   "before": "...and C. This surveillance data includes all confirmed and probable cases. NYC Heath Code §11.03(a) and §13.03(b) require that clinical laboratories electronically report positive hepatitis B and hepatitis C test results, as...",
+   "after": "...and C. This surveillance data includes all confirmed and probable cases.",
+   "before_len": 1141,
+   "after_len": 134,
+   "diff_at": 134
+  },
   {
    "id": "a94k-kjys",
    "name": "Capacity Projects by School",
@@ -1385,21 +1400,6 @@
    "before_len": 645,
    "after_len": 645,
    "diff_at": 644
-  },
-  {
-   "id": "gthc-hcne",
-   "name": "Borough Boundaries",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "dataset",
-   "url": "https://data.cityofnewyork.us/d/gthc-hcne",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 172,
-   "after_len": 172,
-   "diff_at": 171
   }
  ]
 }
