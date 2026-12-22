@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:57:27+00:00",
+ "generated": "2026-12-22T16:46:44+00:00",
  "indicators": [
   {
    "id": "major-felonies",
@@ -275,14 +275,14 @@
    ],
    "start": "2012-07",
    "end": "2026-12",
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "gaps": [],
    "share_in_districts": 0.8723,
    "share_no_location": 0.112,
    "share_in_precincts": 0.8912,
    "share_in_council": 0.8912,
    "geo_version": 2,
-   "total": 2314274,
+   "total": 2314496,
    "sources": [
     {
      "dataset": "h9gi-nx95",
@@ -290,12 +290,12 @@
      "date": "crash_date",
      "from": "2012-07-01",
      "to": null,
-     "latest": "2026-12-18",
-     "rows_updated": 1797863168,
+     "latest": "2026-12-19",
+     "rows_updated": 1797949659,
      "geo": "points"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "crash-injuries",
@@ -309,14 +309,14 @@
    ],
    "start": "2012-07",
    "end": "2026-12",
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "gaps": [],
    "share_in_districts": 0.8751,
    "share_no_location": 0.1047,
    "share_in_precincts": 0.8989,
    "share_in_council": 0.8989,
    "geo_version": 2,
-   "total": 784795,
+   "total": 784911,
    "sources": [
     {
      "dataset": "h9gi-nx95",
@@ -324,12 +324,12 @@
      "date": "crash_date",
      "from": "2012-07-01",
      "to": null,
-     "latest": "2026-12-18",
-     "rows_updated": 1797863168,
+     "latest": "2026-12-19",
+     "rows_updated": 1797949659,
      "geo": "points"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "crash-deaths",
@@ -345,14 +345,14 @@
    ],
    "start": "2012-07",
    "end": "2026-12",
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-19",
    "gaps": [],
    "share_in_districts": 0.8426,
    "share_no_location": 0.1287,
-   "share_in_precincts": 0.875,
-   "share_in_council": 0.875,
+   "share_in_precincts": 0.8751,
+   "share_in_council": 0.8751,
    "geo_version": 2,
-   "total": 3761,
+   "total": 3762,
    "sources": [
     {
      "dataset": "h9gi-nx95",
@@ -360,12 +360,12 @@
      "date": "crash_date",
      "from": "2012-07-01",
      "to": null,
-     "latest": "2026-12-18",
-     "rows_updated": 1797863168,
+     "latest": "2026-12-19",
+     "rows_updated": 1797949659,
      "geo": "points"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "illegal-parking-311",
@@ -381,14 +381,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9915,
    "share_no_location": 0.007,
    "share_in_precincts": 0.9931,
    "share_in_council": 0.9931,
    "geo_version": 2,
-   "total": 3099941,
+   "total": 3101580,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -396,12 +396,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "blocked-driveway-311",
@@ -416,14 +416,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9982,
    "share_no_location": 0.0016,
    "share_in_precincts": 0.9985,
    "share_in_council": 0.9985,
    "geo_version": 2,
-   "total": 1126008,
+   "total": 1126523,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -431,12 +431,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "abandoned-vehicles-311",
@@ -451,14 +451,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
-   "share_in_districts": 0.9557,
+   "share_in_districts": 0.9558,
    "share_no_location": 0.043,
    "share_in_precincts": 0.9571,
    "share_in_council": 0.9571,
    "geo_version": 2,
-   "total": 723379,
+   "total": 723585,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -466,12 +466,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "street-condition-311",
@@ -488,14 +488,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.7455,
    "share_no_location": 0.2481,
    "share_in_precincts": 0.7525,
    "share_in_council": 0.7525,
    "geo_version": 2,
-   "total": 534763,
+   "total": 534879,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -503,12 +503,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "noise-311",
@@ -523,14 +523,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9913,
    "share_no_location": 0.005,
    "share_in_precincts": 0.9952,
    "share_in_council": 0.9952,
    "geo_version": 2,
-   "total": 5141837,
+   "total": 5143697,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -538,12 +538,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "rodents-311",
@@ -558,14 +558,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9928,
    "share_no_location": 0.0066,
    "share_in_precincts": 0.9935,
    "share_in_council": 0.9935,
    "geo_version": 2,
-   "total": 247614,
+   "total": 247670,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -573,12 +573,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "homeless-311",
@@ -593,14 +593,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9809,
    "share_no_location": 0.0135,
    "share_in_precincts": 0.9867,
    "share_in_council": 0.9867,
    "geo_version": 2,
-   "total": 491810,
+   "total": 492048,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -608,12 +608,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "dirty-conditions-311",
@@ -629,14 +629,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9731,
    "share_no_location": 0.0257,
    "share_in_precincts": 0.9744,
    "share_in_council": 0.9744,
    "geo_version": 2,
-   "total": 612645,
+   "total": 612859,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -644,12 +644,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "graffiti-311",
@@ -664,14 +664,14 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.967,
    "share_no_location": 0.0324,
    "share_in_precincts": 0.9677,
    "share_in_council": 0.9677,
    "geo_version": 2,
-   "total": 103995,
+   "total": 104024,
    "sources": [
     {
      "dataset": "erm2-nwe9",
@@ -679,12 +679,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "rat-inspections",
@@ -707,7 +707,7 @@
    "share_in_precincts": 0.9733,
    "share_in_council": 0.9733,
    "geo_version": 2,
-   "total": 339118,
+   "total": 339120,
    "sources": [
     {
      "dataset": "p937-wjvj",
@@ -716,11 +716,11 @@
      "from": "2010-01-01",
      "to": null,
      "latest": "2026-12-17",
-     "rows_updated": 1797848929,
+     "rows_updated": 1797935662,
      "geo": "points"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "heat-311",
@@ -736,7 +736,7 @@
    ],
    "start": "2020-01",
    "end": "2026-12",
-   "latest_date": "2026-12-20",
+   "latest_date": "2026-12-21",
    "gaps": [],
    "share_in_districts": 0.9998,
    "share_no_location": 0.0001,
@@ -751,12 +751,12 @@
      "date": "created_date",
      "from": "2020-01-01",
      "to": null,
-     "latest": "2026-12-20",
-     "rows_updated": 1797820339,
+     "latest": "2026-12-21",
+     "rows_updated": 1797906738,
      "geo": "region"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "hpd-class-c",
@@ -771,14 +771,14 @@
    ],
    "start": "2010-01",
    "end": "2026-12",
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-21",
    "gaps": [],
-   "share_in_districts": 0.9998,
+   "share_in_districts": 0.9999,
    "share_no_location": 0.0,
    "share_in_precincts": 0.9999,
    "share_in_council": 0.9999,
    "geo_version": 2,
-   "total": 2453242,
+   "total": 2455675,
    "sources": [
     {
      "dataset": "wvxf-dwi5",
@@ -786,12 +786,12 @@
      "date": "novissueddate",
      "from": "2010-01-01",
      "to": null,
-     "latest": "2026-12-18",
-     "rows_updated": 1797868589,
+     "latest": "2026-12-21",
+     "rows_updated": 1797954799,
      "geo": "board"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "evictions",
@@ -808,12 +808,12 @@
    "end": "2026-12",
    "latest_date": "2026-12-18",
    "gaps": [],
-   "share_in_districts": 0.9354,
+   "share_in_districts": 0.9357,
    "share_no_location": 0.0,
-   "share_in_precincts": 0.9354,
-   "share_in_council": 0.9354,
+   "share_in_precincts": 0.9357,
+   "share_in_council": 0.9357,
    "geo_version": 2,
-   "total": 125115,
+   "total": 126929,
    "sources": [
     {
      "dataset": "6z8x-wfk4",
@@ -822,11 +822,11 @@
      "from": "2017-01-01",
      "to": null,
      "latest": "2026-12-18",
-     "rows_updated": 1797856871,
+     "rows_updated": 1797943611,
      "geo": "board"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "affordable-units",
