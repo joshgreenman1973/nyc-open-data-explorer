@@ -1,7 +1,32 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-23T16:32:36+00:00",
+ "generated": "2026-12-24T16:26:24+00:00",
  "items": [
+  {
+   "id": "tbgj-tdd6",
+   "name": "Mobile Telecommunications Franchise Pole Reservation Locations",
+   "agency": "Office of Technology and Innovation (OTI)",
+   "category": "Government Operations",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/tbgj-tdd6",
+   "kind": "columns_changed",
+   "date": "2026-12-24",
+   "columns_added": [
+    "Individual Landmark Advisory",
+    "Reservation ID",
+    "Reservation Status",
+    "X Coordinate",
+    "Y Coordinate",
+    "Zip Code"
+   ],
+   "columns_removed": [
+    "Id",
+    "Status",
+    "X Coord.",
+    "Y Coord.",
+    "Zipcode"
+   ]
+  },
   {
    "id": "5tgd-xk3z",
    "name": "Hepatitis B & C Surveillance Registry",
@@ -1385,21 +1410,6 @@
    "before_len": 425,
    "after_len": 425,
    "diff_at": 424
-  },
-  {
-   "id": "2v4z-66xt",
-   "name": "LION",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Maps & Geography",
-   "type": "file",
-   "url": "https://data.cityofnewyork.us/d/2v4z-66xt",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 645,
-   "after_len": 645,
-   "diff_at": 644
   }
  ]
 }

@@ -1,6 +1,31 @@
 {
- "generated_at": "2026-12-23T16:32:35+00:00",
+ "generated_at": "2026-12-24T16:26:24+00:00",
  "events": [
+  {
+   "id": "tbgj-tdd6",
+   "name": "Mobile Telecommunications Franchise Pole Reservation Locations",
+   "agency": "Office of Technology and Innovation (OTI)",
+   "category": "Government Operations",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/tbgj-tdd6",
+   "kind": "columns_changed",
+   "date": "2026-12-24",
+   "columns_added": [
+    "Individual Landmark Advisory",
+    "Reservation ID",
+    "Reservation Status",
+    "X Coordinate",
+    "Y Coordinate",
+    "Zip Code"
+   ],
+   "columns_removed": [
+    "Id",
+    "Status",
+    "X Coord.",
+    "Y Coord.",
+    "Zipcode"
+   ]
+  },
   {
    "id": "5tgd-xk3z",
    "name": "Hepatitis B & C Surveillance Registry",
@@ -5627,8 +5652,8 @@
   }
  ],
  "counts": {
+  "columns_changed": 46,
   "description_changed": 237,
-  "columns_changed": 45,
   "renamed": 45,
   "added": 51,
   "agency_changed": 4
