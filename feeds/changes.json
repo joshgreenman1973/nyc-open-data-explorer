@@ -1,7 +1,31 @@
 {
  "title": "NYC Open Data — catalog changes",
- "generated": "2026-12-24T16:26:24+00:00",
+ "generated": "2026-12-25T16:31:03+00:00",
  "items": [
+  {
+   "id": "82zj-84is",
+   "name": "Forestry Planting Spaces",
+   "agency": "Department of Parks and Recreation (DPR)",
+   "category": "Environment",
+   "type": "dataset",
+   "url": "https://data.cityofnewyork.us/d/82zj-84is",
+   "kind": "columns_changed",
+   "date": "2026-12-25",
+   "columns_added": [
+    "Borough Boundaries 2 2",
+    "City Council Districts 2 2",
+    "Community Districts 2 2",
+    "Police Precincts 2 2",
+    "Zip Codes 2 2"
+   ],
+   "columns_removed": [
+    "Borough Boundaries 2",
+    "City Council Districts 2",
+    "Community Districts 2",
+    "Police Precincts 2",
+    "Zip Codes 2"
+   ]
+  },
   {
    "id": "tbgj-tdd6",
    "name": "Mobile Telecommunications Franchise Pole Reservation Locations",
@@ -1395,21 +1419,6 @@
    "kind": "added",
    "date": "2026-11-04",
    "summary": "This data consists of incoming correspondence to the Commissioner's Office pertaining to a variety of topics from constituents, organizations and elected officials."
-  },
-  {
-   "id": "bc8t-ecyu",
-   "name": "Property Address Directory",
-   "agency": "Department of City Planning (DCP)",
-   "category": "Finance & Budget",
-   "type": "file",
-   "url": "https://data.cityofnewyork.us/d/bc8t-ecyu",
-   "kind": "description_changed",
-   "date": "2026-11-03",
-   "before": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26b",
-   "after": "...available on the DCP Website: BYTES of the BIG APPLE . Current version: 26c",
-   "before_len": 425,
-   "after_len": 425,
-   "diff_at": 424
   }
  ]
 }
