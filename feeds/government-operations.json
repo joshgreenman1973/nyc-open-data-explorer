@@ -1,45 +1,75 @@
 {
   "title": "NYC Open Data — Government Operations (recently updated)",
-  "generated": "2026-12-28T19:58:44+00:00",
+  "generated": "2026-12-29T17:11:36+00:00",
   "items": [
     {
-      "id": "n6c5-95xh",
-      "name": "LinkNYC Kiosk Status",
+      "id": "6ctv-n46c",
+      "name": "City Council Legislation: Bills and Local Laws",
       "category": "Government Operations",
-      "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-28T19:55:31.000Z",
-      "created": "2018-11-20T19:54:39.000Z",
-      "views": 16364,
-      "url": "https://data.cityofnewyork.us/d/n6c5-95xh"
+      "agency": "New York City Council (NYCC)",
+      "updated": "2026-12-29T17:03:15.000Z",
+      "created": "2015-02-17T18:38:29.000Z",
+      "views": 21765,
+      "url": "https://data.cityofnewyork.us/d/6ctv-n46c"
     },
     {
       "id": "t3jq-9nkf",
       "name": "NYC Agencies and Governance Organizations",
       "category": "Government Operations",
       "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-28T19:45:33.000Z",
+      "updated": "2026-12-29T17:00:10.000Z",
       "created": "2025-09-05T13:06:28.000Z",
-      "views": 9644,
+      "views": 9712,
       "url": "https://data.cityofnewyork.us/d/t3jq-9nkf"
+    },
+    {
+      "id": "n6c5-95xh",
+      "name": "LinkNYC Kiosk Status",
+      "category": "Government Operations",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "updated": "2026-12-29T16:52:16.000Z",
+      "created": "2018-11-20T19:54:39.000Z",
+      "views": 16416,
+      "url": "https://data.cityofnewyork.us/d/n6c5-95xh"
     },
     {
       "id": "rn6p-xvjd",
       "name": "Inspections of Municipal Solid Waste Disposal Locations (No Longer Maintained)",
       "category": "Government Operations",
       "agency": "Department of Sanitation (DSNY)",
-      "updated": "2026-12-28T16:14:40.000Z",
+      "updated": "2026-12-29T16:02:22.000Z",
       "created": "2017-01-04T21:14:26.000Z",
-      "views": 4987,
+      "views": 4991,
       "url": "https://data.cityofnewyork.us/d/rn6p-xvjd"
+    },
+    {
+      "id": "did2-qzw3",
+      "name": "CEQR Project Locations",
+      "category": "Government Operations",
+      "agency": "Mayor’s Office of Environmental Coordination (MOEC)",
+      "updated": "2026-12-29T15:06:47.000Z",
+      "created": "2015-11-25T20:58:08.000Z",
+      "views": 3919,
+      "url": "https://data.cityofnewyork.us/d/did2-qzw3"
+    },
+    {
+      "id": "gezn-7mgk",
+      "name": "CEQR Projects",
+      "category": "Government Operations",
+      "agency": "Mayor’s Office of Environmental Coordination (MOEC)",
+      "updated": "2026-12-29T15:06:23.000Z",
+      "created": "2015-11-25T20:53:18.000Z",
+      "views": 6046,
+      "url": "https://data.cityofnewyork.us/d/gezn-7mgk"
     },
     {
       "id": "cwy2-px8b",
       "name": "Local Law 8 of 2020 – Complaints of Illegal Parking of Vehicles Operated on Behalf of the City",
       "category": "Government Operations",
       "agency": "311",
-      "updated": "2026-12-28T14:42:22.000Z",
+      "updated": "2026-12-29T14:35:33.000Z",
       "created": "2020-04-10T17:24:14.000Z",
-      "views": 5520,
+      "views": 5524,
       "url": "https://data.cityofnewyork.us/d/cwy2-px8b"
     },
     {
@@ -47,19 +77,29 @@
       "name": "Deed Restriction Database",
       "category": "Government Operations",
       "agency": "No agency listed",
-      "updated": "2026-12-28T14:22:38.000Z",
+      "updated": "2026-12-29T14:30:48.000Z",
       "created": "2017-11-13T15:42:13.000Z",
-      "views": 23190,
+      "views": 23219,
       "url": "https://data.cityofnewyork.us/d/rfu7-paqe"
+    },
+    {
+      "id": "8u85-k342",
+      "name": "Capital Commitment Actuals",
+      "category": "Government Operations",
+      "agency": "No agency listed",
+      "updated": "2026-12-29T14:16:23.000Z",
+      "created": "2017-12-01T20:47:43.000Z",
+      "views": 1917,
+      "url": "https://data.cityofnewyork.us/d/8u85-k342"
     },
     {
       "id": "kz4v-8ai2",
       "name": "Greenbelt Native Plant Center Inventory",
       "category": "Government Operations",
       "agency": "No agency listed",
-      "updated": "2026-12-28T14:01:44.000Z",
+      "updated": "2026-12-29T14:01:45.000Z",
       "created": "2021-07-23T20:16:35.000Z",
-      "views": 2611,
+      "views": 2613,
       "url": "https://data.cityofnewyork.us/d/kz4v-8ai2"
     },
     {
@@ -67,10 +107,200 @@
       "name": "Evictions",
       "category": "Government Operations",
       "agency": "Department of Investigation (DOI)",
-      "updated": "2026-12-28T12:40:32.000Z",
+      "updated": "2026-12-29T12:39:45.000Z",
       "created": "2016-08-01T20:09:44.000Z",
-      "views": 271936,
+      "views": 272088,
       "url": "https://data.cityofnewyork.us/d/6z8x-wfk4"
+    },
+    {
+      "id": "jz4z-kudi",
+      "name": "OATH Hearings Division Case Status",
+      "category": "Government Operations",
+      "agency": "Office of Administrative Trials and Hearings (OATH)",
+      "updated": "2026-12-29T05:35:45.000Z",
+      "created": "2013-08-19T14:01:01.000Z",
+      "views": 460276,
+      "url": "https://data.cityofnewyork.us/d/jz4z-kudi"
+    },
+    {
+      "id": "wewp-mm3p",
+      "name": "311 Call Center Inquiry",
+      "category": "Government Operations",
+      "agency": "311",
+      "updated": "2026-12-29T02:06:01.000Z",
+      "created": "2016-05-12T22:58:27.000Z",
+      "views": 22109,
+      "url": "https://data.cityofnewyork.us/d/wewp-mm3p"
+    },
+    {
+      "id": "5zhs-2jue",
+      "name": "BUILDING",
+      "category": "Government Operations",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "updated": "2026-12-29T00:39:19.000Z",
+      "created": "2024-11-13T15:53:10.000Z",
+      "views": 72345,
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue"
+    },
+    {
+      "id": "jh45-qr5r",
+      "name": "Building Footprints (Map)",
+      "category": "Government Operations",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "updated": "2026-12-29T00:39:19.000Z",
+      "created": "2025-05-29T18:06:09.000Z",
+      "views": 16920,
+      "url": "https://data.cityofnewyork.us/d/jh45-qr5r"
+    },
+    {
+      "id": "dm9a-ab7w",
+      "name": "DOB NOW: Electrical Permit Applications",
+      "category": "Government Operations",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-28T23:43:50.000Z",
+      "created": "2019-04-17T16:07:21.000Z",
+      "views": 38621,
+      "url": "https://data.cityofnewyork.us/d/dm9a-ab7w"
+    },
+    {
+      "id": "ipkp-snf6",
+      "name": "BUILDING_HISTORIC",
+      "category": "Government Operations",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "updated": "2026-12-28T23:20:38.000Z",
+      "created": "2022-01-03T19:02:48.000Z",
+      "views": 7485,
+      "url": "https://data.cityofnewyork.us/d/ipkp-snf6"
+    },
+    {
+      "id": "x7wt-jhdr",
+      "name": "Building Footprints Historic (Map)",
+      "category": "Government Operations",
+      "agency": "Office of Technology and Innovation (OTI)",
+      "updated": "2026-12-28T23:20:38.000Z",
+      "created": "2025-05-29T18:09:53.000Z",
+      "views": 2163,
+      "url": "https://data.cityofnewyork.us/d/x7wt-jhdr"
+    },
+    {
+      "id": "7vpq-4bh4",
+      "name": "Municipal Court Districts",
+      "category": "Government Operations",
+      "agency": "Department of City Planning (DCP)",
+      "updated": "2026-12-28T23:12:55.000Z",
+      "created": "2013-01-29T22:58:23.000Z",
+      "views": 24361,
+      "url": "https://data.cityofnewyork.us/d/7vpq-4bh4"
+    },
+    {
+      "id": "k2r4-n9ax",
+      "name": "2010 Public Use Microdata Areas (PUMAs)",
+      "category": "Government Operations",
+      "agency": "Department of City Planning (DCP)",
+      "updated": "2026-12-28T22:04:46.000Z",
+      "created": "2024-07-30T02:10:13.000Z",
+      "views": 500,
+      "url": "https://data.cityofnewyork.us/d/k2r4-n9ax"
+    },
+    {
+      "id": "v9xd-tt3e",
+      "name": "2010 Census Blocks (water areas included)",
+      "category": "Government Operations",
+      "agency": "Department of City Planning (DCP)",
+      "updated": "2026-12-28T21:54:41.000Z",
+      "created": "2013-01-23T22:36:26.000Z",
+      "views": 2166,
+      "url": "https://data.cityofnewyork.us/d/v9xd-tt3e"
+    },
+    {
+      "id": "xmmq-y7za",
+      "name": "DOB NOW: Electrical Permit Details",
+      "category": "Government Operations",
+      "agency": "Department of Buildings (DOB)",
+      "updated": "2026-12-28T21:10:56.000Z",
+      "created": "2019-04-17T16:43:07.000Z",
+      "views": 14035,
+      "url": "https://data.cityofnewyork.us/d/xmmq-y7za"
+    },
+    {
+      "id": "cspg-yi7g",
+      "name": "Construction Demolition Registrants",
+      "category": "Government Operations",
+      "agency": "Business Integrity Commission (BIC)",
+      "updated": "2026-12-28T20:37:39.000Z",
+      "created": "2017-03-10T20:42:45.000Z",
+      "views": 36780,
+      "url": "https://data.cityofnewyork.us/d/cspg-yi7g"
+    },
+    {
+      "id": "a8wp-rerh",
+      "name": "Self Hauler Registrants",
+      "category": "Government Operations",
+      "agency": "Business Integrity Commission (BIC)",
+      "updated": "2026-12-28T20:33:54.000Z",
+      "created": "2017-03-10T21:05:31.000Z",
+      "views": 35396,
+      "url": "https://data.cityofnewyork.us/d/a8wp-rerh"
+    },
+    {
+      "id": "krx7-u82t",
+      "name": "Trade Waste Broker Registrants",
+      "category": "Government Operations",
+      "agency": "Business Integrity Commission (BIC)",
+      "updated": "2026-12-28T20:33:50.000Z",
+      "created": "2017-03-28T18:10:06.000Z",
+      "views": 27373,
+      "url": "https://data.cityofnewyork.us/d/krx7-u82t"
+    },
+    {
+      "id": "867j-5pgi",
+      "name": "Trade Waste Hauler Licensees",
+      "category": "Government Operations",
+      "agency": "Business Integrity Commission (BIC)",
+      "updated": "2026-12-28T20:33:45.000Z",
+      "created": "2017-03-09T22:33:41.000Z",
+      "views": 82701,
+      "url": "https://data.cityofnewyork.us/d/867j-5pgi"
+    },
+    {
+      "id": "87fx-28ei",
+      "name": "Wholesale Markets",
+      "category": "Government Operations",
+      "agency": "Business Integrity Commission (BIC)",
+      "updated": "2026-12-28T20:33:41.000Z",
+      "created": "2017-03-10T21:14:47.000Z",
+      "views": 27642,
+      "url": "https://data.cityofnewyork.us/d/87fx-28ei"
+    },
+    {
+      "id": "tg4x-b46p",
+      "name": "Film Permits",
+      "category": "Government Operations",
+      "agency": "Mayor’s Office of Media and Entertainment (MOME)",
+      "updated": "2026-12-28T20:30:32.000Z",
+      "created": "2015-07-27T16:07:21.000Z",
+      "views": 583501,
+      "url": "https://data.cityofnewyork.us/d/tg4x-b46p"
+    },
+    {
+      "id": "tvpp-9vvx",
+      "name": "NYC Permitted Event Information",
+      "category": "Government Operations",
+      "agency": "Office of Citywide Event Coordination and Management (CECM)",
+      "updated": "2026-12-28T20:20:10.000Z",
+      "created": "2013-11-06T18:26:59.000Z",
+      "views": 66183,
+      "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
+    },
+    {
+      "id": "5tqd-u88y",
+      "name": "Local Law 251 of 2017: Published Data Asset Inventory",
+      "category": "Government Operations",
+      "agency": "No agency listed",
+      "updated": "2026-12-28T19:06:46.000Z",
+      "created": "2020-11-08T03:11:44.000Z",
+      "views": 22492,
+      "url": "https://data.cityofnewyork.us/d/5tqd-u88y"
     },
     {
       "id": "inkn-q76z",
@@ -79,7 +309,7 @@
       "agency": "Office of Technology and Innovation (OTI)",
       "updated": "2026-12-28T05:40:32.000Z",
       "created": "2024-12-24T18:05:11.000Z",
-      "views": 20201,
+      "views": 20376,
       "url": "https://data.cityofnewyork.us/d/inkn-q76z"
     },
     {
@@ -89,78 +319,8 @@
       "agency": "Office of Technology and Innovation (OTI)",
       "updated": "2026-12-28T05:40:32.000Z",
       "created": "2024-12-24T18:25:50.000Z",
-      "views": 15771,
+      "views": 15800,
       "url": "https://data.cityofnewyork.us/d/3mf9-qshr"
-    },
-    {
-      "id": "jz4z-kudi",
-      "name": "OATH Hearings Division Case Status",
-      "category": "Government Operations",
-      "agency": "Office of Administrative Trials and Hearings (OATH)",
-      "updated": "2026-12-28T05:34:08.000Z",
-      "created": "2013-08-19T14:01:01.000Z",
-      "views": 459724,
-      "url": "https://data.cityofnewyork.us/d/jz4z-kudi"
-    },
-    {
-      "id": "wewp-mm3p",
-      "name": "311 Call Center Inquiry",
-      "category": "Government Operations",
-      "agency": "311",
-      "updated": "2026-12-28T02:14:04.000Z",
-      "created": "2016-05-12T22:58:27.000Z",
-      "views": 22091,
-      "url": "https://data.cityofnewyork.us/d/wewp-mm3p"
-    },
-    {
-      "id": "dm9a-ab7w",
-      "name": "DOB NOW: Electrical Permit Applications",
-      "category": "Government Operations",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-27T22:56:32.000Z",
-      "created": "2019-04-17T16:07:21.000Z",
-      "views": 38458,
-      "url": "https://data.cityofnewyork.us/d/dm9a-ab7w"
-    },
-    {
-      "id": "xmmq-y7za",
-      "name": "DOB NOW: Electrical Permit Details",
-      "category": "Government Operations",
-      "agency": "Department of Buildings (DOB)",
-      "updated": "2026-12-27T21:19:55.000Z",
-      "created": "2019-04-17T16:43:07.000Z",
-      "views": 14021,
-      "url": "https://data.cityofnewyork.us/d/xmmq-y7za"
-    },
-    {
-      "id": "tg4x-b46p",
-      "name": "Film Permits",
-      "category": "Government Operations",
-      "agency": "Mayor’s Office of Media and Entertainment (MOME)",
-      "updated": "2026-12-27T20:30:30.000Z",
-      "created": "2015-07-27T16:07:21.000Z",
-      "views": 583378,
-      "url": "https://data.cityofnewyork.us/d/tg4x-b46p"
-    },
-    {
-      "id": "tvpp-9vvx",
-      "name": "NYC Permitted Event Information",
-      "category": "Government Operations",
-      "agency": "Office of Citywide Event Coordination and Management (CECM)",
-      "updated": "2026-12-27T20:20:12.000Z",
-      "created": "2013-11-06T18:26:59.000Z",
-      "views": 65916,
-      "url": "https://data.cityofnewyork.us/d/tvpp-9vvx"
-    },
-    {
-      "id": "5tqd-u88y",
-      "name": "Local Law 251 of 2017: Published Data Asset Inventory",
-      "category": "Government Operations",
-      "agency": "No agency listed",
-      "updated": "2026-12-27T19:09:26.000Z",
-      "created": "2020-11-08T03:11:44.000Z",
-      "views": 22477,
-      "url": "https://data.cityofnewyork.us/d/5tqd-u88y"
     },
     {
       "id": "63us-eqtq",
@@ -169,7 +329,7 @@
       "agency": "NYC Open Data Team",
       "updated": "2026-12-25T21:16:28.000Z",
       "created": "2017-07-13T21:10:05.000Z",
-      "views": 11190,
+      "views": 11201,
       "url": "https://data.cityofnewyork.us/d/63us-eqtq"
     },
     {
@@ -179,78 +339,8 @@
       "agency": "NYC Open Data Team",
       "updated": "2026-12-25T21:15:59.000Z",
       "created": "2018-05-11T15:44:37.000Z",
-      "views": 4207,
+      "views": 4220,
       "url": "https://data.cityofnewyork.us/d/r67x-e97r"
-    },
-    {
-      "id": "cspg-yi7g",
-      "name": "Construction Demolition Registrants",
-      "category": "Government Operations",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-12-25T20:34:51.000Z",
-      "created": "2017-03-10T20:42:45.000Z",
-      "views": 36760,
-      "url": "https://data.cityofnewyork.us/d/cspg-yi7g"
-    },
-    {
-      "id": "a8wp-rerh",
-      "name": "Self Hauler Registrants",
-      "category": "Government Operations",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-12-25T20:34:46.000Z",
-      "created": "2017-03-10T21:05:31.000Z",
-      "views": 35377,
-      "url": "https://data.cityofnewyork.us/d/a8wp-rerh"
-    },
-    {
-      "id": "krx7-u82t",
-      "name": "Trade Waste Broker Registrants",
-      "category": "Government Operations",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-12-25T20:34:39.000Z",
-      "created": "2017-03-28T18:10:06.000Z",
-      "views": 27360,
-      "url": "https://data.cityofnewyork.us/d/krx7-u82t"
-    },
-    {
-      "id": "867j-5pgi",
-      "name": "Trade Waste Hauler Licensees",
-      "category": "Government Operations",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-12-25T20:34:35.000Z",
-      "created": "2017-03-09T22:33:41.000Z",
-      "views": 82671,
-      "url": "https://data.cityofnewyork.us/d/867j-5pgi"
-    },
-    {
-      "id": "87fx-28ei",
-      "name": "Wholesale Markets",
-      "category": "Government Operations",
-      "agency": "Business Integrity Commission (BIC)",
-      "updated": "2026-12-25T20:30:32.000Z",
-      "created": "2017-03-10T21:14:47.000Z",
-      "views": 27621,
-      "url": "https://data.cityofnewyork.us/d/87fx-28ei"
-    },
-    {
-      "id": "did2-qzw3",
-      "name": "CEQR Project Locations",
-      "category": "Government Operations",
-      "agency": "Mayor’s Office of Environmental Coordination (MOEC)",
-      "updated": "2026-12-25T15:12:18.000Z",
-      "created": "2015-11-25T20:58:08.000Z",
-      "views": 3915,
-      "url": "https://data.cityofnewyork.us/d/did2-qzw3"
-    },
-    {
-      "id": "gezn-7mgk",
-      "name": "CEQR Projects",
-      "category": "Government Operations",
-      "agency": "Mayor’s Office of Environmental Coordination (MOEC)",
-      "updated": "2026-12-25T15:12:05.000Z",
-      "created": "2015-11-25T20:53:18.000Z",
-      "views": 6041,
-      "url": "https://data.cityofnewyork.us/d/gezn-7mgk"
     },
     {
       "id": "8fj8-3sgg",
@@ -259,7 +349,7 @@
       "agency": "Mayor’s Office of Environmental Coordination (MOEC)",
       "updated": "2026-12-24T15:14:36.000Z",
       "created": "2015-11-25T20:55:48.000Z",
-      "views": 2971,
+      "views": 2973,
       "url": "https://data.cityofnewyork.us/d/8fj8-3sgg"
     },
     {
@@ -269,7 +359,7 @@
       "agency": "Department of Records and Information Services (DORIS)",
       "updated": "2026-12-24T14:35:18.000Z",
       "created": "2021-10-14T16:22:39.000Z",
-      "views": 16065,
+      "views": 16107,
       "url": "https://data.cityofnewyork.us/d/kegn-anvq"
     },
     {
@@ -279,7 +369,7 @@
       "agency": "Office of Technology and Innovation (OTI)",
       "updated": "2026-12-23T21:28:36.000Z",
       "created": "2016-07-19T19:02:38.000Z",
-      "views": 17131,
+      "views": 17144,
       "url": "https://data.cityofnewyork.us/d/tbgj-tdd6"
     },
     {
@@ -289,7 +379,7 @@
       "agency": "No agency listed",
       "updated": "2026-12-23T15:17:26.000Z",
       "created": "2021-07-16T20:19:58.000Z",
-      "views": 1530,
+      "views": 1533,
       "url": "https://data.cityofnewyork.us/d/wag2-kf63"
     },
     {
@@ -299,7 +389,7 @@
       "agency": "Office of Technology and Innovation (OTI)",
       "updated": "2026-12-23T14:05:48.000Z",
       "created": "2020-09-15T18:19:31.000Z",
-      "views": 4089,
+      "views": 4094,
       "url": "https://data.cityofnewyork.us/d/nxmt-wszr"
     },
     {
@@ -309,48 +399,8 @@
       "agency": "Department of Records and Information Services (DORIS)",
       "updated": "2026-12-22T03:40:23.000Z",
       "created": "2022-05-17T19:36:35.000Z",
-      "views": 34687,
+      "views": 34938,
       "url": "https://data.cityofnewyork.us/d/797j-9xvg"
-    },
-    {
-      "id": "5zhs-2jue",
-      "name": "BUILDING",
-      "category": "Government Operations",
-      "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-21T03:00:10.000Z",
-      "created": "2024-11-13T15:53:10.000Z",
-      "views": 71949,
-      "url": "https://data.cityofnewyork.us/d/5zhs-2jue"
-    },
-    {
-      "id": "jh45-qr5r",
-      "name": "Building Footprints (Map)",
-      "category": "Government Operations",
-      "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-21T03:00:10.000Z",
-      "created": "2025-05-29T18:06:09.000Z",
-      "views": 16870,
-      "url": "https://data.cityofnewyork.us/d/jh45-qr5r"
-    },
-    {
-      "id": "ipkp-snf6",
-      "name": "BUILDING_HISTORIC",
-      "category": "Government Operations",
-      "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-21T01:12:14.000Z",
-      "created": "2022-01-03T19:02:48.000Z",
-      "views": 7438,
-      "url": "https://data.cityofnewyork.us/d/ipkp-snf6"
-    },
-    {
-      "id": "x7wt-jhdr",
-      "name": "Building Footprints Historic (Map)",
-      "category": "Government Operations",
-      "agency": "Office of Technology and Innovation (OTI)",
-      "updated": "2026-12-21T01:12:14.000Z",
-      "created": "2025-05-29T18:09:53.000Z",
-      "views": 2154,
-      "url": "https://data.cityofnewyork.us/d/x7wt-jhdr"
     },
     {
       "id": "fq4m-vjs9",
@@ -359,7 +409,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-17T19:17:11.000Z",
       "created": "2018-09-10T16:13:46.000Z",
-      "views": 4415,
+      "views": 4422,
       "url": "https://data.cityofnewyork.us/d/fq4m-vjs9"
     },
     {
@@ -369,7 +419,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-17T19:17:07.000Z",
       "created": "2018-09-10T16:21:28.000Z",
-      "views": 6858,
+      "views": 6867,
       "url": "https://data.cityofnewyork.us/d/gqk4-hny9"
     },
     {
@@ -379,7 +429,7 @@
       "agency": "Mayor's Office of Operations (OPS)",
       "updated": "2026-12-15T16:23:16.000Z",
       "created": "2018-10-04T19:09:19.000Z",
-      "views": 5157,
+      "views": 5162,
       "url": "https://data.cityofnewyork.us/d/tap2-dwrw"
     },
     {
@@ -389,7 +439,7 @@
       "agency": "Department of Records and Information Services (DORIS)",
       "updated": "2026-12-15T14:27:55.000Z",
       "created": "2020-07-04T03:52:13.000Z",
-      "views": 2250,
+      "views": 2257,
       "url": "https://data.cityofnewyork.us/d/xip9-pe9k"
     },
     {
@@ -399,7 +449,7 @@
       "agency": "Department of Records and Information Services (DORIS)",
       "updated": "2026-12-15T14:23:38.000Z",
       "created": "2020-07-04T03:46:58.000Z",
-      "views": 3006,
+      "views": 3009,
       "url": "https://data.cityofnewyork.us/d/9azj-tmjp"
     },
     {
@@ -409,7 +459,7 @@
       "agency": "Office of Technology and Innovation (OTI)",
       "updated": "2026-12-10T15:43:18.000Z",
       "created": "2023-04-10T14:26:44.000Z",
-      "views": 3126,
+      "views": 3132,
       "url": "https://data.cityofnewyork.us/d/dzvt-6g3v"
     },
     {
@@ -429,7 +479,7 @@
       "agency": "Department of Sanitation (DSNY)",
       "updated": "2026-12-07T22:12:44.000Z",
       "created": "2013-11-22T16:41:29.000Z",
-      "views": 68681,
+      "views": 68751,
       "url": "https://data.cityofnewyork.us/d/ebb7-mvp5"
     },
     {
@@ -439,7 +489,7 @@
       "agency": "Human Resources Administration (HRA)",
       "updated": "2026-12-03T15:41:13.000Z",
       "created": "2018-09-10T18:16:11.000Z",
-      "views": 1946,
+      "views": 1952,
       "url": "https://data.cityofnewyork.us/d/pqmq-sk82"
     },
     {
@@ -449,58 +499,8 @@
       "agency": "Office of Technology and Innovation (OTI)",
       "updated": "2026-12-02T18:42:29.000Z",
       "created": "2018-09-13T15:24:24.000Z",
-      "views": 17967,
+      "views": 17991,
       "url": "https://data.cityofnewyork.us/d/qj2z-ibhs"
-    },
-    {
-      "id": "9y7k-h295",
-      "name": "Local Law 8 of 2020 Report – Monthly Complaints of Illegal Parking of Vehicles Operated on Behalf of the City",
-      "category": "Government Operations",
-      "agency": "311",
-      "updated": "2026-12-02T14:36:39.000Z",
-      "created": "2020-02-13T16:47:41.000Z",
-      "views": 2173,
-      "url": "https://data.cityofnewyork.us/d/9y7k-h295"
-    },
-    {
-      "id": "jiwc-ncpi",
-      "name": "Local Law 79/2022 and 136/2024 - Temporary Housing Assistance Usage",
-      "category": "Government Operations",
-      "agency": "Mayor's Office of Operations (OPS)",
-      "updated": "2026-12-02T14:14:31.000Z",
-      "created": "2023-06-30T13:55:14.000Z",
-      "views": 15383,
-      "url": "https://data.cityofnewyork.us/d/jiwc-ncpi"
-    },
-    {
-      "id": "8fei-z6rz",
-      "name": "Weights, Measures, and Other Tests",
-      "category": "Government Operations",
-      "agency": "Department of Consumer and Worker Protection (DCWP)",
-      "updated": "2026-12-02T13:31:13.000Z",
-      "created": "2016-07-25T16:35:59.000Z",
-      "views": 5449,
-      "url": "https://data.cityofnewyork.us/d/8fei-z6rz"
-    },
-    {
-      "id": "q5u8-89nv",
-      "name": "DARP-ROTOW Enrollment Status of Active Tow Truck Companies",
-      "category": "Government Operations",
-      "agency": "Department of Consumer and Worker Protection (DCWP)",
-      "updated": "2026-12-02T13:00:34.000Z",
-      "created": "2020-02-04T19:33:08.000Z",
-      "views": 10583,
-      "url": "https://data.cityofnewyork.us/d/q5u8-89nv"
-    },
-    {
-      "id": "4gme-r92c",
-      "name": "AIR_LOT_POLYGON",
-      "category": "Government Operations",
-      "agency": "No agency listed",
-      "updated": "2026-12-01T23:29:23.000Z",
-      "created": "2024-10-16T19:52:43.000Z",
-      "views": 391,
-      "url": "https://data.cityofnewyork.us/d/4gme-r92c"
     }
   ]
 }
